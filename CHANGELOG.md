@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Select hideouts and review discovery, loot and clearance separately.
+
 - Compare both of Bret’s deck counters and edit six additional fields for Raul.
 
 - Review challenge completions and linked counters across eight categories.
