@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 719,
-    "sha256": "5c768cc3c13a3ca3eacf5ee153e07cdc8a9d6a596d3d16086231b5781fe34c16"
+    "bytes": 809,
+    "sha256": "12775340623ad0941d79176d1b0e4ca66d2e8d1a76020e9de6fc22c794a21aac"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -6060,8 +6060,8 @@
     "sha256": "1d64d822ff04659a190567565d121c7641975bdf87bc9368247c7e5f6541204c"
   },
   "sections/inventory/README.md": {
-    "bytes": 4624,
-    "sha256": "4fd357b02a5022976a301f36f288739d604dfb111ac6e5c2faaf0c665ccb16c5"
+    "bytes": 6158,
+    "sha256": "a92270e630a5427118b18888aeb13d8b09ddcc0d324e9a1a01fa172455afc865"
   },
   "sections/map/index.json": {
     "bytes": 1347,
