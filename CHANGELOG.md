@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Transport matched all six underlying vehicle keys across 80 related snapshots from 36 sessions. Taxi already had a working key. Rental Bus uses 0df7de53 and Furrow uses 35d92731 on the Industrial page. Preserve existing legacy entries and reject conflicting counter updates. The Off-road page still needs before and after saves for natural scans seven and eight.
+
 - Edit fuel and dirt, recognize stock rims and explain trackers. Documented six-save findings and the remaining parking test.
 
 - Transfer one card pickup from matching captures. Documented clock preservation, index checks and the evidence required for a world-only transfer.
