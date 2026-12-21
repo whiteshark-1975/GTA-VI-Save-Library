@@ -5816,8 +5816,8 @@
     "sha256": "a1c6e663bb339a667a7ca0c31a7c2e778e8a28696df9aec6750030207e788e6f"
   },
   "sections/format/studio.py.txt": {
-    "bytes": 118961,
-    "sha256": "0937943b66bb69c57b54e80c9272857b94242b28776c6a6c252a5f55eb8f323f"
+    "bytes": 119947,
+    "sha256": "621b60b58fac0059e442cfe097f23fe2c59c5f3d73581d659eef297cb2253e06"
   },
   "sections/gangs/GANG-BITFLIPS.md": {
     "bytes": 10296,
@@ -6252,8 +6252,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 108879,
-    "sha256": "47411becb49c0a53cca66249b26c14e0dbf63d6ef12080972ce72e683c460323"
+    "bytes": 109999,
+    "sha256": "e4757d3c7c82130bf5753d6f1110334421538a952290e26c3303b19421cf59a8"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 104592,
