@@ -1,0 +1,11 @@
+{
+  "source": "engine/garlic.py PROXY_VARS",
+  "count": 5,
+  "data": [
+    "http_proxy",
+    "https_proxy",
+    "HTTPS_PROXY",
+    "all_proxy",
+    "ALL_PROXY"
+  ]
+}

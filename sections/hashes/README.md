@@ -1,0 +1,56 @@
+# Hash lookup and pairing methods
+
+[All topics](../README.md) · [AI file list](index.json)
+
+Start with hashes-and-pairings.tsv. Use ID and namespace together. Preserve leading zeros. Exact hash reproduction proves spelling only. Keep candidate labels separate.
+
+## Guides and data
+
+- [hashes-and-pairings.tsv](../../generated/hashes-and-pairings.tsv)
+- [lookup.md](../../sections/hashes/lookup.md)
+- [PAIRED-HASHES.md](../../sections/hashes/PAIRED-HASHES.md)
+- [english-row965.md](../../sections/hashes/english-row965.md)
+- [04-hash-identification.md](../../04-hash-identification.md)
+- [33-every-hash.md](../../33-every-hash.md)
+- [34-hash-resolving-methods.md](../../34-hash-resolving-methods.md)
+- [open-pairings-20261217.tsv](../../generated/open-pairings-20261217.tsv)
+
+## Catalogs
+
+- [NEEDS-BY-DOMAIN.json](../../generated/NEEDS-BY-DOMAIN.json)
+- [NEEDS-TRANSLATION.json](../../generated/NEEDS-TRANSLATION.json)
+
+## Reference logic
+
+- [decode_english_row965.py](../../tools/decode_english_row965.py)
+- [hashnames.py](../../engine/hashnames.py)
+- [gamelabels.py](../../engine/gamelabels.py)
+- [gamenames.py](../../engine/gamenames.py)
+- [meanings.py](../../engine/meanings.py)
+- [textlabels.py](../../engine/textlabels.py)
+
+## Constants
+
+- [gamelabels__GAME_LABELS.json](../../generated/named/full/gamelabels__GAME_LABELS.json)
+- [gamelabels__OWNER_LABELS.json](../../generated/named/full/gamelabels__OWNER_LABELS.json)
+- [gamelabels__QUALIFIER_LABELS.json](../../generated/named/full/gamelabels__QUALIFIER_LABELS.json)
+- [gamenames__COLOURWAYS.json](../../generated/named/full/gamenames__COLOURWAYS.json)
+- [gamenames__ITEMS.json](../../generated/named/full/gamenames__ITEMS.json)
+- [gamenames__VEHICLES.json](../../generated/named/full/gamenames__VEHICLES.json)
+- [hashnames__KIND_WORDS.json](../../generated/named/full/hashnames__KIND_WORDS.json)
+- [meanings__BASE.json](../../generated/named/full/meanings__BASE.json)
+- [meanings__OWNER.json](../../generated/named/full/meanings__OWNER.json)
+- [meanings__QUALIFIER.json](../../generated/named/full/meanings__QUALIFIER.json)
+- [textlabels__SUFFIX_TEXT.json](../../generated/named/full/textlabels__SUFFIX_TEXT.json)
+- [textlabels__TEXT.json](../../generated/named/full/textlabels__TEXT.json)
+
+## Editor update · 21 December 2026
+
+Skiller supplied Hashmap.txt@2893f9f6acd4. All 577,542 incoming IDs appear in the 584,959-row combined registry. The import added 1,453 IDs, filled 2,108 internal names and added 8,814 display labels to existing entries. Retain the 481 known alternate spellings with their provenance. The additions TSV lists the 12,375 changes. A display label alone does not establish an ownership field or grant.
+
+## Additional references
+
+- [dataset-comparison.md](dataset-comparison.md)
+- [research-progress.md](research-progress.md)
+- [STANDOUT-PAIRINGS.tsv](STANDOUT-PAIRINGS.tsv)
+- [triaged-names.tsv](triaged-names.tsv)

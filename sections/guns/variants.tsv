@@ -1,0 +1,131 @@
+Status	Hash	Name	Category	Internal name	Marker ID	Parent	Slot	Lucia alternate parent	Lucia alternate slot	Evidence	Parent label
+Catalog review	0xb1ac303b	Assassin Nipper .38	Weapon variant	weaponkit_pistol_civilian_excon_puzzbwsb_01		0xa0f6d6a7	0xf9c2df2e			Menu and inventory recipe	Scorpio Nipper .38
+Catalog review	0x8be3aa44	Backdoor Hobo	Weapon variant	weaponkit_shotgun_sbs_short_shop_featured_01		0xf6a49c8c	0xb0516924			Menu and inventory recipe	Shrewsbury Hobo
+Additional Lucia parent	0x65761b58	Bae-Luxe's Bat	Weapon variant	weaponkit_melee_bat_character_baelux_01		0xa856495a	0x733bbff2	0x29e48687	0x89cbc678	Inventory observations	Aluminum Bat
+Catalog review	0x9b775a81	Bae-Luxe's W-10	Weapon variant	weaponkit_smg_micro_character_dimez_02		0x241c85a2	0xfe5d2084			Menu and inventory recipe	Wortham W-10
+Catalog review	0x6dbbea37	Basher Gorse 425	Weapon variant	weaponkit_shotgun_pumpaction_short_shop_featured_01		0x73c0e6bd	0x04603bfb			Menu and inventory recipe	Fortune & Son Gorse 425
+Catalog review	0x9d09b5d0	Black Eagle Import Kalinga .50	Weapon variant	weaponkit_pistol_fiftycal_reward_puzzbew_01		0x29eb8ae0	0xe21f83c8			Menu and inventory recipe	Fairview Kalinga .50
+Catalog review	0xd6856f41	Black Eagle Import M306 TMR	Weapon variant	weaponkit_tacrifle_marksman_adv_excon_puzzbew_01		0xcf339c0d	0x15cab0cf			Menu and inventory recipe	Hillinger M306 TMR
+Catalog review	0x5a297b68	Brainwasher 1922	Weapon variant	weaponkit_pistol_service_excon_dtmku_01		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0xda248785	Brian's 1922	Weapon variant	weaponkit_pistol_service_character_brian_01		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0x4024a027	Bruiser Super400	Weapon variant	weaponkit_shotgun_combat_shop_featured_01		0xa4c51aae	0x2026ebbb			Menu and inventory recipe	Girardi Super400
+Parent rechecked	0xdb02c2bc	Buntosaurus Bat	Weapon variant	weaponkit_melee_bat_metal_excon_discodw_01		0xa856495a	0x733bbff2			Inventory observations	Aluminum Bat
+Catalog review	0xa9d4522f	CPD Moreland 850	Weapon variant	weaponkit_shotgun_pumpaction_reward_law_01		0xf238661c	0x8840974a			Menu and inventory recipe	Fortune & Son Moreland 850
+Catalog review	0x818f19bc	Caminos Signature K17	Weapon variant	weaponkit_pistol_polymer_bonus_lucia_01		0x5875b5dc	0xbe0ca251			Menu and inventory recipe	Klose K17
+New parent link	0x6267136c	Candy Suxxx Bat	Weapon variant	weaponkit_melee_bat_reward_candysuxx_01		0x29e48687	0x89cbc678			Inventory observations	BASEBALL BAT
+Catalog review	0x24708d4a	Cargo H&L .38	Weapon variant	weaponkit_revolver_civilian_excon_puzzscp1d_01		0xb0942fb7	0x27608c92			Menu and inventory recipe	Hawk & Little .38
+Catalog review	0x38065d83	Chromium W-10	Weapon variant	weaponkit_smg_micro_reward_s4s_01		0x241c85a2	0xfe5d2084			Menu and inventory recipe	Wortham W-10
+Catalog review	0x7ac01354	Chronic Vatra	Weapon variant	weaponkit_smg_heavy_cmp_indwg_01		0x5ea6e528	0x7fd4b26a			Menu and inventory recipe	BZI Vatra
+Catalog review	0x2f1c94e7	Clunker 556	Weapon variant	weaponkit_autorifle_carbine_reward_kolt_01		0x298d4e30	0x57d30765			Menu and inventory recipe	Duke 556
+Catalog review	0xd127a8df	Cockroach Xtreme 556	Weapon variant	weaponkit_autorifle_carbine_excon_discopsu_01		0x298d4e30	0x57d30765			Menu and inventory recipe	Duke 556
+Catalog review	0x62dd0d81	Cold War 556	Weapon variant	weaponkit_autorifle_carbine_excon_puzzbwsh_01		0x298d4e30	0x57d30765			Menu and inventory recipe	Duke 556
+Catalog review	0xf7d3f9b2	Conspiracist Type 9	Weapon variant	weaponkit_smg_machine_excon_discoba_01		0x817f229b	0x9aaba63a			Menu and inventory recipe	Zhang Wu Type 9
+Catalog review	0x51d3a2e9	Convict Kalinga .50	Weapon variant	weaponkit_pistol_fiftycal_excon_discopt1_01		0x29eb8ae0	0xe21f83c8			Menu and inventory recipe	Fairview Kalinga .50
+Catalog review	0x5e50e4e2	Copperheads W-14	Weapon variant	weaponkit_tacrifle_hunting_excon_puzzscp2_01		0x77080f3e	0x6afffcd6			Menu and inventory recipe	Wortham W-14
+Catalog review	0x56d31b70	Couch Potato Mustang .357	Weapon variant	weaponkit_revolver_magnum_excon_discosts_01		0x63900e61	0x31f89f84			Menu and inventory recipe	Duke Mustang .357
+Catalog review	0x9da186b7	Crabshack VF5	Weapon variant	weaponkit_smg_compact_excon_secrearo_01		0x9b877501	0xa67d2c84			Menu and inventory recipe	Vom Feuer VF5
+Catalog review	0xd1f59b29	Cruel Huntsman's SM-69	Weapon variant	weaponkit_sniper_hunter_excon_discocs2_01		0x3db03763	0xe6700882			Menu and inventory recipe	Shrewsbury SM-69
+Catalog review	0xb8c92e0f	Cursed Knife	Weapon variant	weaponkit_melee_knife_fixed_excon_secrelm3_01		0x8d6185fc	0x4e4e82c8			Menu and inventory recipe	Bushcraft Knife
+Catalog review	0x520e3438	DWNPLY's K17	Weapon variant	weaponkit_pistol_polymer_character_dwnply_01		0x5875b5dc	0xbe0ca251			Menu and inventory recipe	Klose K17
+Catalog review	0x80cdcb78	Darknite Drifter	Weapon variant	weaponkit_shotgun_sbs_shop_featured_01		0x3a7f4de1	0xf21bd861			Menu and inventory recipe	Shrewsbury Drifter
+Catalog review	0x53371ed1	Dazzler DW-9	Weapon variant	weaponkit_smg_combatpdw_shop_featured_01		0x42a2194a	0xda649db4			Menu and inventory recipe	Schlamm DW-9
+Catalog review	0xa8151ff9	Deadringer 1922	Weapon variant	weaponkit_pistol_service_excon_puzzmba2_01		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0x11a1b24a	Dirty Drifter	Weapon variant	weaponkit_shotgun_sbs_standard_excon_discomc_01		0x3a7f4de1	0xf21bd861			Menu and inventory recipe	Shrewsbury Drifter
+Catalog review	0xd6587a06	Donnie's H&L .38	Weapon variant	weaponkit_revolver_civilian_character_donnie_01		0xb0942fb7	0x27608c92			Menu and inventory recipe	Hawk & Little .38
+Catalog review	0x50f88a6e	Donnie's Knife	Weapon variant	weaponkit_melee_knife_fixed_character_donnie_01		0x8d6185fc	0x4e4e82c8			Menu and inventory recipe	Bushcraft Knife
+Catalog review	0xc40f3ec4	Double Cross Vatra	Weapon variant	weaponkit_smg_heavy_excon_puzzys_01		0x5ea6e528	0x7fd4b26a			Menu and inventory recipe	BZI Vatra
+Catalog review	0xec0bdc6a	Drug Mule KZ-59	Weapon variant	weaponkit_autorifle_assault_excon_discodps_01		0x5dd5e66d	0x055baf0c			Menu and inventory recipe	Kozlov KZ-59
+Catalog review	0x9e7557a0	Dumpster K17 MCD	Weapon variant	weaponkit_pistol_polymer_auto_ie_dump_01		0x58a6daa2	0x7e3a4ebe			Menu and inventory recipe	Klose K17 MCD
+Catalog review	0x599a84fe	Duval Signature ES9	Weapon variant	weaponkit_pistol_military_bonus_jason_01		0x362c337e	0x8fc3c407			Menu and inventory recipe	GIRARDI ES9
+Catalog review	0x4e1ccd51	EJ's K17	Weapon variant	weaponkit_pistol_polymer_excon_discodca_01		0x5875b5dc	0xbe0ca251			Menu and inventory recipe	Klose K17
+Catalog review	0x0bfab262	Eris Fresh DSG	Weapon variant	weaponkit_smg_tactical_cmp_goods_01		0x3b209582	0x7ac9b65d			Menu and inventory recipe	Deever Tech DSG
+Catalog review	0x02679e44	Explorer's Knife	Weapon variant	weaponkit_melee_knife_diver_discoapp2		0xec26da4a	0xc42b23af			Menu and inventory recipe	Diving Knife
+Catalog review	0x73196453	FIB SM-69	Weapon variant	weaponkit_sniper_hunter_excon_secresdr2_01		0x3db03763	0xe6700882			Menu and inventory recipe	Shrewsbury SM-69
+Catalog review	0x79e5735b	Final Chapter KVGA-12	Weapon variant	weaponkit_shotgun_auto_reward_fchapter_01		0x62315124	0x55c29e75			Menu and inventory recipe	Kozlov KVGA-12
+Catalog review	0xe6e3a4e2	Final Chapter Shortstraw	Weapon variant	weaponkit_shotgun_double_short_cmp_cwash_01		0xdd26fa33	0xab6e01bd			Menu and inventory recipe	Mason & Keen Shortstraw
+Catalog review	0x0369e5c7	Fincredible Laird 350	Weapon variant	weaponkit_sniper_country_shop_featured_01		0x13a8dc79	0x6a05d6bc			Menu and inventory recipe	Fortune & Son Laird 350
+Catalog review	0x1d0118bb	Firebreak SM-69	Weapon variant	weaponkit_sniper_hunter_shop_featured_01		0x3db03763	0xe6700882			Menu and inventory recipe	Shrewsbury SM-69
+Catalog review	0x9c1bf672	Francisco's LMG 6	Weapon variant	weaponkit_heavy_gpmg_character_kordell_01		0xf2fb85f4	0x44fdad6b			Menu and inventory recipe	Goodwin LMG 6
+Catalog review	0x879291fc	Furry DW-9	Weapon variant	weaponkit_smg_combatpdw_ie_furpt_01		0x42a2194a	0xda649db4			Menu and inventory recipe	Schlamm DW-9
+Catalog review	0x00e292b5	GRX 556	Weapon variant	weaponkit_autorifle_carbine_reward_cmp_wpnex_02		0x298d4e30	0x57d30765			Menu and inventory recipe	Duke 556
+Catalog review	0x64572c77	Gil's Kalinga .50	Weapon variant	weaponkit_pistol_fiftycal_character_gil_01		0x29eb8ae0	0xe21f83c8			Menu and inventory recipe	Fairview Kalinga .50
+Catalog review	0xe2d331af	Guardia Brothers FRA	Weapon variant	weaponkit_autorifle_battle_reward_guardia_01		0xd20c3144	0xce7b3dbb			Menu and inventory recipe	AdB FRA
+Catalog review	0x6856d78e	Guardia Brothers VF5	Weapon variant	weaponkit_smg_compact_reward_guardia_01		0x9b877501	0xa67d2c84			Menu and inventory recipe	Vom Feuer VF5
+Catalog review	0x9ba43839	Gun Nut SMS-01	Weapon variant	weaponkit_sniper_hunter_adv_ie_gunnt_01		0xc4e9d4ed	0xe865fab8			Menu and inventory recipe	Shrewsbury SMS-01
+Catalog review	0xa0bb0fa6	Gutterball Moreland 850	Weapon variant	weaponkit_shotgun_pumpaction_reward_kolt_01		0xf238661c	0x8840974a			Menu and inventory recipe	Fortune & Son Moreland 850
+Catalog review	0xec552a26	Hellspawn Comshot 12	Weapon variant	weaponkit_shotgun_assault_mission_dtchdt_01		0x8a47693c	0x6d6a06cf			Menu and inventory recipe	Goodwin Comshot 12
+Catalog review	0x1fff4d15	Honky Tonk Mustang .357	Weapon variant	weaponkit_revolver_magnum_shop_featured_01		0x63900e61	0x31f89f84			Menu and inventory recipe	Duke Mustang .357
+Catalog review	0x0d6f81ae	Hostile Super400	Weapon variant	weaponkit_shotgun_combat_cmp_grlab_01		0xa4c51aae	0x2026ebbb			Menu and inventory recipe	Girardi Super400
+Catalog review	0x50b817d4	Hunter's Laird 350	Weapon variant	weaponkit_sniper_country_ie_ha_01		0x13a8dc79	0x6a05d6bc			Menu and inventory recipe	Fortune & Son Laird 350
+Catalog review	0xf80bfc1e	IAA SMS-01	Weapon variant	weaponkit_sniper_hunter_adv_excon_secresdr3_01		0xc4e9d4ed	0xe865fab8			Menu and inventory recipe	Shrewsbury SMS-01
+Catalog review	0xe96513dc	Internal Affairs FF-SR	Weapon variant	weaponkit_sniper_service_excon_secresdr4_01		0x2f824957	0xa09e1e6f			Menu and inventory recipe	Fairview FF-SR
+Catalog review	0x3761eb13	Iron & Oak WCR1	Weapon variant	weaponkit_revolver_compact_shop_featured_01		0x40c2bfb8	0xa87ea342			Menu and inventory recipe	Wortham WCR1
+Hotfix review	0x811509a3	Island Poacher FF-50	Weapon variant	weaponkit_sniper_heavy_ie_murder_01		0xf6f083a9	0x3339b2cd			Menu and inventory recipe	Fairview FF-50
+Catalog review	0xe7a27cdf	Jack Sheepe H&L .38	Weapon variant	weaponkit_revolver_civilian_shop_featured_01		0xb0942fb7	0x27608c92			Menu and inventory recipe	Hawk & Little .38
+Catalog review	0xf2abae5d	Killtelligence SM-69	Weapon variant	weaponkit_sniper_hunter_mission_collehunt_01		0x3db03763	0xe6700882			Menu and inventory recipe	Shrewsbury SM-69
+Catalog review	0xcfe4614a	Kingfishers Akulus	Weapon variant	weaponkit_revolver_heavy_reward_kfish_01		0xa96d4140	0x2522b031			Menu and inventory recipe	Scorpio Akulus
+Catalog review	0x639ca278	Kingfishers Laird 350	Weapon variant	weaponkit_sniper_country_reward_kfish_01		0x13a8dc79	0x6a05d6bc			Menu and inventory recipe	Fortune & Son Laird 350
+Catalog review	0x0cb1ac53	Kingfishers W-22	Weapon variant	weaponkit_tacrifle_sporting_reward_kfish_01		0x5694b416	0xcc276ee2			Menu and inventory recipe	Wortham W-22
+Catalog review	0x4cd636ac	Kingpin Heathen	Weapon variant	weaponkit_autorifle_bullpup_cmp_drgkp_01		0x1cdd313e	0xa4dbd8ca			Menu and inventory recipe	Hillinger Heathen
+Catalog review	0x60daf863	Kolt & Associates 556	Weapon variant	weaponkit_autorifle_carbine_reward_kolt_02		0x298d4e30	0x57d30765			Menu and inventory recipe	Duke 556
+Catalog review	0x2734929a	Kolt & Associates Vatra	Weapon variant	weaponkit_smg_heavy_reward_kolt_01		0x5ea6e528	0x7fd4b26a			Menu and inventory recipe	BZI Vatra
+Catalog review	0xc487db86	La Polilla Negra KZ-59	Weapon variant	weaponkit_autorifle_assault_reward_lpn_01		0x5dd5e66d	0x055baf0c			Menu and inventory recipe	Kozlov KZ-59
+Catalog review	0x9f65abb0	La Polilla Negra VF-G1	Weapon variant	weaponkit_autorifle_special_reward_lpn_01		0xb371b958	0x28c55020			Menu and inventory recipe	VOM FEUER VF-G1
+Catalog review	0xdae3171d	Little Cuba Hind	Weapon variant	weaponkit_autorifle_assault_short_shop_featured_01		0x01b42dd9	0x20cbedc5			Menu and inventory recipe	Kozlov Hind
+Catalog review	0x555e2464	Little Friend W-10	Weapon variant	weaponkit_smg_micro_reward_excon_01		0x241c85a2	0xfe5d2084			Menu and inventory recipe	Wortham W-10
+Catalog review	0xf71dd6de	Low Point Nipper .38	Weapon variant	weaponkit_pistol_civilian_character_lucia_prologue		0xa0f6d6a7	0xf9c2df2e			Menu and inventory recipe	Scorpio Nipper .38
+Catalog review	0xb45b016e	Lyle's H&L .38	Weapon variant	weaponkit_revolver_civilian_excon_secreotrcf_01		0xb0942fb7	0x27608c92			Menu and inventory recipe	Hawk & Little .38
+Catalog review	0x3a6bbcfc	Mahi Nipper .38	Weapon variant	weaponkit_pistol_civilian_shop_featured_01		0xa0f6d6a7	0xf9c2df2e			Menu and inventory recipe	Scorpio Nipper .38
+Catalog review	0xd7979f08	Marabunta Grande Hobo	Weapon variant	weaponkit_shotgun_sbs_short_ie_tortr_01		0xf6a49c8c	0xb0516924			Menu and inventory recipe	Shrewsbury Hobo
+Catalog review	0x6ff3db61	Marabunta Grande KZ-59	Weapon variant	weaponkit_autorifle_assault_reward_m7_01		0x5dd5e66d	0x055baf0c			Menu and inventory recipe	Kozlov KZ-59
+Catalog review	0xffb3151d	Marabunta Grande Type 9	Weapon variant	weaponkit_smg_machine_reward_m7_01		0x817f229b	0x9aaba63a			Menu and inventory recipe	Zhang Wu Type 9
+Catalog review	0x017f9fed	Martha's 1922	Weapon variant	weaponkit_pistol_service_excon_secreotrbf_01		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0x0dcc553c	Mercenary LMG 6	Weapon variant	weaponkit_heavy_gpmg_puzzscp3_01		0xf2fb85f4	0x44fdad6b			Menu and inventory recipe	Goodwin LMG 6
+Catalog review	0xe0fb4976	Midlife Crisis VF5	Weapon variant	weaponkit_smg_compact_ie_psmug_01		0x9b877501	0xa67d2c84			Menu and inventory recipe	Vom Feuer VF5
+Catalog review	0x9d587f85	Mister Mangrove Laird 350	Weapon variant	weaponkit_sniper_country_css_mmgmp_01		0x13a8dc79	0x6a05d6bc			Menu and inventory recipe	Fortune & Son Laird 350
+Catalog review	0x95ce7b6c	Money Bag 1922	Weapon variant	weaponkit_pistol_service_excon_puzzmba2_02		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0x7334a196	Moneymaker W-10	Weapon variant	weaponkit_smg_micro_shop_featured_01		0x241c85a2	0xfe5d2084			Menu and inventory recipe	Wortham W-10
+Catalog review	0x95587c52	Monty's 1922	Weapon variant	weaponkit_pistol_service_character_monty_01		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0x0616263a	Mossy Mediator	Weapon variant	weaponkit_tacrifle_carbine_shop_featured_01		0xe685e32f	0x96fac192			Menu and inventory recipe	Hawk & Little Mediator
+Catalog review	0x4c727943	Neon Sunset Type 9	Weapon variant	weaponkit_smg_machine_shop_featured_01		0x817f229b	0x9aaba63a			Menu and inventory recipe	Zhang Wu Type 9
+Hotfix review	0x619a96e0	Nightmare KZ-59	Weapon variant	weaponkit_autorifle_assault_shop_featured_01		0x5dd5e66d	0x055baf0c			Menu and inventory recipe	Kozlov KZ-59
+Catalog review	0x64c5a615	Nite Raptor K17	Weapon variant	weaponkit_pistol_polymer_shop_featured_01		0x5875b5dc	0xbe0ca251			Menu and inventory recipe	Klose K17
+Catalog review	0xfe7650ac	Nitepower AZ1200	Weapon variant	weaponkit_shotgun_semiauto_shop_featured_01		0x2e40179c	0x8272885d			Menu and inventory recipe	Girardi AZ1200
+Catalog review	0x97e22c2f	PTT Youngin$ K17	Weapon variant	weaponkit_pistol_polymer_reward_ptt_01		0x5875b5dc	0xbe0ca251			Menu and inventory recipe	Klose K17
+Catalog review	0x2c65966e	Pete's KZ-59	Weapon variant	weaponkit_autorifle_assault_character_pete_01		0x5dd5e66d	0x055baf0c			Menu and inventory recipe	Kozlov KZ-59
+Hotfix review	0x21c5830f	Pocketblast DSG	Weapon variant	weaponkit_smg_tactical_shop_featured_01		0x3b209582	0x7ac9b65d			Menu and inventory recipe	Deever Tech DSG
+Catalog review	0xf823d5f4	Quarter Mile ES9	Weapon variant	weaponkit_pistol_military_reward_ccart_01		0x362c337e	0x8fc3c407			Menu and inventory recipe	GIRARDI ES9
+Catalog review	0x70c4d65d	Raul's 1922	Weapon variant	weaponkit_pistol_service_character_raul_01		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0x2d4b3165	Raul's CQB 556	Weapon variant	weaponkit_autorifle_carbine_character_raul_01		0x298d4e30	0x57d30765			Menu and inventory recipe	Duke 556
+Catalog review	0x8af6ecb7	Raul's Heist 556	Weapon variant	weaponkit_autorifle_carbine_character_raul_02		0x298d4e30	0x57d30765			Menu and inventory recipe	Duke 556
+Catalog review	0xdbcadd80	Redneck W-22	Weapon variant	weaponkit_tacrifle_sporting_excon_discotif_01		0x5694b416	0xcc276ee2			Menu and inventory recipe	Wortham W-22
+Catalog review	0xdd6a1fb3	Ride Free H&L .38	Weapon variant	weaponkit_revolver_civilian_reward_fchapter_01		0xb0942fb7	0x27608c92			Menu and inventory recipe	Hawk & Little .38
+Catalog review	0x20f85842	Rogue Alpha DRX	Weapon variant	weaponkit_pistol_tactical_shop_featured_01		0x9fcad864	0x8f9ed57c			Menu and inventory recipe	Schlamm DRX
+Catalog review	0x71500633	Roxy's W-10	Weapon variant	weaponkit_smg_micro_character_dimez_01		0x241c85a2	0xfe5d2084			Menu and inventory recipe	Wortham W-10
+Catalog review	0xe60b1c1f	Russo's 1922	Weapon variant	weaponkit_pistol_service_excon_puzzbwpb_01		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0x1eac0ce3	San4San Gorse 425	Weapon variant	weaponkit_shotgun_pumpaction_short_reward_s4s_01		0x73c0e6bd	0x04603bfb			Menu and inventory recipe	Fortune & Son Gorse 425
+Catalog review	0xc8db537a	San4San K17	Weapon variant	weaponkit_pistol_polymer_reward_s4s_01		0x5875b5dc	0xbe0ca251			Menu and inventory recipe	Klose K17
+Catalog review	0xe4e24e72	San4San KZ-59	Weapon variant	weaponkit_autorifle_assault_reward_s4s_01		0x5dd5e66d	0x055baf0c			Menu and inventory recipe	Kozlov KZ-59
+Catalog review	0x026f10c5	Sand Storm ES9	Weapon variant	weaponkit_pistol_military_shop_featured_01		0x362c337e	0x8fc3c407			Menu and inventory recipe	GIRARDI ES9
+Catalog review	0xe2e00556	Scrapper VF5C	Weapon variant	weaponkit_smg_compact_reward_kolt_short_01		0xedda1bf8	0xb548f796			Menu and inventory recipe	Vom Feuer VF5C
+Catalog review	0x6980d289	Shack Attack W-14	Weapon variant	weaponkit_tacrifle_hunting_shop_featured_01		0x77080f3e	0x6afffcd6			Menu and inventory recipe	Wortham W-14
+Catalog review	0x8d73e454	Shark Knife	Weapon variant	weaponkit_melee_knife_diver_excon_discosc_01		0xec26da4a	0xc42b23af			Menu and inventory recipe	Diving Knife
+Catalog review	0xf1652289	Smuggler Gorse 425	Weapon variant	weaponkit_shotgun_pumpaction_short_excon_discodaic_01		0x73c0e6bd	0x04603bfb			Menu and inventory recipe	Fortune & Son Gorse 425
+Catalog review	0x6e8770ba	Soldier's Combat Knife	Weapon variant	weaponkit_melee_knife_combat_excon_discohtot_01		0x4969611c	0xc486ce2b			Menu and inventory recipe	Combat Knife
+Catalog review	0x0a9f3c6b	Spangled Vatra	Weapon variant	weaponkit_smg_heavy_shop_featured_01		0x5ea6e528	0x7fd4b26a			Menu and inventory recipe	BZI Vatra
+Catalog review	0x5f754aa1	Star Spangled 556	Weapon variant	weaponkit_autorifle_carbine_shop_featured_01		0x298d4e30	0x57d30765			Menu and inventory recipe	Duke 556
+Catalog review	0x0eb9aede	Stoner K17 MCD	Weapon variant	weaponkit_pistol_polymer_auto_excon_discomdd_01		0x58a6daa2	0x7e3a4ebe			Menu and inventory recipe	Klose K17 MCD
+Catalog review	0x4b9fc780	Swamp Bait Akulus	Weapon variant	weaponkit_revolver_heavy_excon_discocs2_01		0xa96d4140	0x2522b031			Menu and inventory recipe	Scorpio Akulus
+Catalog review	0x83c4ecc5	Tallaloko Knife	Weapon variant	weaponkit_melee_knife_fixed_ie_puzzthp_01		0x8d6185fc	0x4e4e82c8			Menu and inventory recipe	Bushcraft Knife
+Catalog review	0xab657cd9	The Guardian ES18	Weapon variant	weaponkit_pistol_military_burst_reward_guardia_01		0xb46f4efe	0x8dd79903			Menu and inventory recipe	Girardi ES18
+Catalog review	0xfa45f3cf	The Patriarch DRX	Weapon variant	weaponkit_pistol_tactical_excon_discoopvc_01		0x9fcad864	0x8f9ed57c			Menu and inventory recipe	Schlamm DRX
+Catalog review	0x0094be96	The Silver 1922	Weapon variant	weaponkit_pistol_service_shop_featured_01		0x63701876	0x5ea59a44			Menu and inventory recipe	Duke 1922
+Catalog review	0x92ac39dc	Throttler Verro	Weapon variant	weaponkit_shotgun_semiauto_short_reward_fchapter_01		0x218cbd7d	0x36f489ad			Menu and inventory recipe	Girardi Verro
+Catalog review	0xe467d276	Turnt Nipper .38	Weapon variant	weaponkit_pistol_civilian_excon_discocp1_01		0xa0f6d6a7	0xf9c2df2e			Menu and inventory recipe	Scorpio Nipper .38
+Catalog review	0xb042ca80	Twin's Laird 350	Weapon variant	weaponkit_sniper_country_excon_discohs2_01		0x13a8dc79	0x6a05d6bc			Menu and inventory recipe	Fortune & Son Laird 350
+Catalog review	0x71ce2f14	Tyrone's W-10	Weapon variant	weaponkit_smg_micro_character_tyrone_01		0x241c85a2	0xfe5d2084			Menu and inventory recipe	Wortham W-10
+Catalog review	0xa634a68b	Unpacked Comshot 12	Weapon variant	weaponkit_shotgun_assault_excon_discoklmg_01		0x8a47693c	0x6d6a06cf			Menu and inventory recipe	Goodwin Comshot 12
+Catalog review	0x1cdb2cbb	Vice City Heathen	Weapon variant	weaponkit_autorifle_bullpup_shop_featured_01		0x1cdd313e	0xa4dbd8ca			Menu and inventory recipe	Hillinger Heathen
+Catalog review	0xfc3c459d	Watcher Pro Moreland 850	Weapon variant	weaponkit_shotgun_pumpaction_shop_featured_01		0xf238661c	0x8840974a			Menu and inventory recipe	Fortune & Son Moreland 850
+Catalog review	0xd93f5080	Woodhatch Longshot	Weapon variant	weaponkit_shotgun_double_shop_featured_01		0x6ee185ac	0x9f690bd6			Menu and inventory recipe	Mason & Keen Longshot
+Catalog review	0x4b76ed28	Zodiac Nipper .38	Weapon variant	weaponkit_pistol_civilian_reward_3am_01		0xa0f6d6a7	0xf9c2df2e			Menu and inventory recipe	Scorpio Nipper .38

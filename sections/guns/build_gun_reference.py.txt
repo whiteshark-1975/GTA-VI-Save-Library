@@ -1,0 +1,41 @@
+"""Compile visual slot evidence for the gun setup screen from the local library."""
+import csv
+import json
+import sys
+from pathlib import Path
+from collections import defaultdict
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(ROOT / "save-library/engine"))
+import featurelib as fl
+
+# These are visual slot names. Never use a visual slot ID as an inventory ID.
+LABELS = {
+    "barrel":"Barrel", "bolt":"Bolt", "magazine":"Magazine", "pgrip":"Pistol grip",
+    "handguard":"Handguard", "frame":"Frame", "muzzle":"Muzzle", "trigger":"Trigger",
+    "stock":"Stock", "grip":"Grip", "slide":"Slide", "receiver":"Receiver",
+    "dustcover":"Dust cover", "optic":"Optic", "mag_assist":"Magazine assist",
+    "flashlight":"Flashlight", "saddle":"Saddle", "lid":"Lid", "accs":"Accessory",
+}
+
+
+def build():
+    slots = {f"{fl.joaat(name):08x}":label for name,label in LABELS.items()}
+    records = defaultdict(list)
+    with (ROOT / "save-library/sections/guns/weapon-builds.tsv").open(encoding="utf-8-sig", newline="") as src:
+        for row in csv.DictReader(src, delimiter="\t"):
+            records[row["Spec"]].append(row)
+    out = {}
+    for spec, rows in records.items():
+        parts = defaultdict(set)
+        for r in rows:
+            if r["Component slot"] in slots and r["Model"]:
+                parts[slots[r["Component slot"]]].add(r["Model"])
+        out[spec] = dict(presets=len({r["Preset"] for r in rows if r["Preset"]}),
+                         models={label:len(ids) for label,ids in parts.items()})
+    return out
+
+
+if __name__ == "__main__":
+    (HERE/"gun-build-reference.json").write_text(json.dumps(build(), indent=2, sort_keys=True)+"\n", encoding="utf-8")

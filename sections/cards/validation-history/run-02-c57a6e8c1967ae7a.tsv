@@ -1,0 +1,16 @@
+﻿Pickup time	Slot	Card	Collectible32	Inventory32	Prop64	World GUID	X	Y	Z	Atlas label	Evidence
+10:20:26	SARC0009	iFred (Purple)	0x579de0e2	0xb239231e	0xee3295a9410c0eaa	0x4559fc4fced78f01	-2652.141846	640.256653	3.693001	iFred (Purple) · The Legends of Ratface card	Single pickup delta
+10:22:51	SARC0001	They (Red)	0x78922e61	0xe94d3e71	0x239da6fb4e0d6a52	0xd745835de2a582f6	-2824.353516	551.130493	19.953335	They (Red) · Right Wing: America's Hero card	Single pickup delta
+10:24:58	SARC0000	Rider Butler (Bronze)	0x18c5df20	0x2f319dc8	0xae5367c8327eee36	0x41dc8ce662f14d2e	-2725.175537	490.358765	3.808876	Rider Butler (Bronze) · Los Santos Pounders card	Single pickup delta
+10:26:25	SARC0002	Funny Bones (Blue)	0x6ba59690	0x424a74f9	0x00b93fb7184268d3	0x3906f138b2b106ea	-2686.777588	419.035858	3.24568	Funny Bones (Light Blue) · Ed Comics Universe card	Single pickup delta
+10:27:42	SARC0003	Badge (Pink)	0x9780fc9d	0x635ebd15	0x054b4a522a952297	0x95f80cb45b932a1f	-2657.730713	463.470581	3.593235	Badge (Dusty Pink) · Vice City Club De Fútbol card	Single pickup delta
+10:33:43	SARC0004	Louise (Gold)	0xd3a2f817	0x97ed64cf	0xd3c14432a57ffd95	0x7708e4ce8e8c18e4	-2412.975586	429.148376	25.392387	Louise (Gold) · Nine1Nine card	Single pickup delta
+10:36:05	SARC0005	Carlos Larios (Silver)	0x303b5db5	0x9b4b59b8	0x9b2ca7837e2c71b0	0x4ead2de36cc4fa6f	-2154.828125	443.286896	5.219034	Carlos Larios (Silver) · Los Santos Corkers card	Single pickup delta
+10:38:34	SARC0006	Swallow (Maroon)	0x97c73a3b	0x3942bada	0x1576b15b378e9f86	0xc6b5a6d4c208bdd5	-2208.018311	153.787582	14.529207	Swallow (Maroon) · The Legends of Ratface card	Single pickup delta
+10:40:39	SARC0007	Christel (Pink)	0x1b8aba5c	0x36c0c54d	0xc8ee3627f977ca83	0x7827506faef5effb	-1969.474976	178.707733	2.957439	Christel (Pink) · Jack of Hearts card	Single pickup delta
+10:45:13	SARC0008	Great Uncle Sam & President Blunt (Blue)	0x46288c46	0x6f5e60a2	0x9e77c3c09fde3da8	0xdabb74107af8b133	-1857.221802	445.245544	8.114263	Great Uncle Sam & President Blunt (Blue) · Right Wing: America's Hero card	Single pickup delta
+10:50:19	SARC0010	Zaria “RI RI” Luckett (Bronze)	0x165485f2	0x265c5333	0x469c7ca5b9d6a010	0x4e1ceea90b63c88d	-2011.997314	805.435303	18.467829	Zaria RI RI Luckett (Bronze) · Jack of Hearts card	Single pickup delta
+10:54:55	SARC0011	Reggie Pierce	0xc15aa621	0xc4d94ec3	0x0d1fe706665821b9	0xdd35fc3cd0683281	-1551.785278	1149.829224	17.980894	Reggie Pierce (Standard) · Vice City Manatees card	Single pickup delta
+10:58:00	SARC0012	Jacob Schneeman	0x10f2c7c7	0x4fd9f1ad	0x8407480aaa61b5c5	0x22335a073f5488bf	-1428.44519	1044.002319	22.508097	Jacob Schneeman (Standard) · Vice City Manatees card	Single pickup delta
+11:01:27	SARC0013	Side Effect (Orange)	0xce5e68e1	0x0183caf3	0x8ddd872f0fd8bb4a	0xfd75680aeaa28a4d	-1281.45105	999.622742	4.536417	Side Effect (Orange) · Ed Comics Universe card	Two pickups, distinct props and separate timestamps
+11:05:26	SARC0013	Jemila (Red)	0xb0eaa998	0x57774afe	0xf7e830f692226b57	0x709e8fc43890696c	-1275.380127	1047.257935	8.082535	Jemila (Deep Red) · Jack of Hearts card	Two pickups, distinct props and separate timestamps

@@ -1,0 +1,12 @@
+{
+  "generated/hashes-and-pairings.tsv": {
+    "sha256": "732472b4321492e523733757b10c1150660df0877d1e550a57f3cb4003c56c27",
+    "parts": [
+      "parts/hashes-and-pairings.tsv.000",
+      "parts/hashes-and-pairings.tsv.001",
+      "parts/hashes-and-pairings.tsv.002",
+      "parts/hashes-and-pairings.tsv.003",
+      "parts/hashes-and-pairings.tsv.004"
+    ]
+  }
+}

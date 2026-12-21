@@ -1,0 +1,5 @@
+# Change history
+
+## 1.0.0 · Local baseline · 2026-12-21
+
+Standalone snapshot of 27 topics through card Run 22. Includes the 584,959-row combined lookup, 41 racing aliases, clothing labels, weapon build references and model-specific component choices. Engine revision 3e7a4f2817b2e505beff3918ad7ff2e444c77b48.

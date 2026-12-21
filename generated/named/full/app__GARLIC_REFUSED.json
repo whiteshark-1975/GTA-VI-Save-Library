@@ -1,0 +1,8 @@
+{
+  "source": "engine/app.py GARLIC_REFUSED",
+  "count": 2,
+  "data": {
+    "rate_limited": "garlic_rate_limited",
+    "key_disabled": "garlic_key_disabled"
+  }
+}

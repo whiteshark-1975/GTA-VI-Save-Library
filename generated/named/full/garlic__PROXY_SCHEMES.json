@@ -1,0 +1,13 @@
+{
+  "source": "engine/garlic.py PROXY_SCHEMES",
+  "count": 7,
+  "data": [
+    "http",
+    "https",
+    "socks",
+    "socks4",
+    "socks4a",
+    "socks5",
+    "socks5h"
+  ]
+}

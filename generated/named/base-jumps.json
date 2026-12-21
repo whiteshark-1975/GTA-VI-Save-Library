@@ -1,0 +1,24 @@
+{
+  "source": "Observed course cards and saved time records",
+  "fields": [
+    "found",
+    "completionstate",
+    "numtimescompleted",
+    "partimecompleted",
+    "fastesttime",
+    "fastestspeed",
+    "farthestdist",
+    "maxairtime",
+    "mostheightgained"
+  ],
+  "fieldNotes": {
+    "completionstate": "1 landed. 3 landed under par.",
+    "partimecompleted": "Base jumps only. The par tick.",
+    "fastesttime": "Best time in milliseconds."
+  },
+  "note": "Only verified pin and hash pairs are linked.",
+  "count": 25,
+  "named": 25,
+  "unnamed": 0,
+  "records": "sections/stunts/base-jumps.tsv"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Collectible cards",
+  "entry": "sections/cards/README.md",
+  "files": [
+    "sections/cards/locations/README.md",
+    "generated/card-guid-pairings.tsv",
+    "11-collectible-cards.md",
+    "generated/card-world.tsv",
+    "generated/card-observations.tsv",
+    "sections/cards/validation-history/current.json",
+    "generated/carddata-catalog.json",
+    "generated/collectible-cards.json",
+    "generated/named/cards.json",
+    "sections/cards/card_inventory.py.txt",
+    "sections/cards/card_world.py.txt",
+    "engine/carddata.py",
+    "generated/named/full/carddata__CARDS.json",
+    "generated/named/full/carddata__TEAM_NAMES.json",
+    "sections/cards/card-family-definitions-without-exported-point.tsv",
+    "sections/cards/card-family-world-points.tsv",
+    "sections/cards/card-retest-leads.tsv"
+  ]
+}

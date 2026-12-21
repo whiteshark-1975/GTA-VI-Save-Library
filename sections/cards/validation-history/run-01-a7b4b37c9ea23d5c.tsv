@@ -1,0 +1,16 @@
+﻿Slot	Saved	Cards found	Card	Collectible32	Inventory32	Prop64	World GUID	X	Y	Z	Notes
+SARC0001	08:18:25	31	Kyle Lewicki (Silver)	0x431072a0	0xbb4f7867	0x4d4e85e36646834e	0xbedd379a0f540f98	-6423.804688	4203.001953	11.37324	prop_am_card_narcos_lewicki_silver_01a
+SARC0000	08:21:18	32	Ayokunumi Kasimu	0xcbbb99ae	0x26c82620	0x752c4d92552a0aea	0xab8a2b1969fcad49	-6841.325684	3617.612549	6.43241	prop_am_card_clbfut_kasimu_reg_01a
+SARC0002	08:24:39	33	Lexi Campbell (Gold)	0x514c6370	0x247ef803	0xfded1a68dcf6f72b					Found and in Inventory_2. Catalog prop only. Persistence changed only clock minute and second.
+SARC0003	08:28:06	34	Julian Cruz (Bronze)	0xf69a5487	0xf6c9f4cb	0x76161ca1bc099d19	0x103486301e949ffd	-6854.21875	3879.68042	4.568029	prop_am_card_flam_cruz_bronze_01a
+SARC0004	08:30:18	35	President Blunt (Blue)	0x776dea32	0x7d979b09	0x16cf98ea16569011	0xc59b48d060e0606c	-6250.712402	4745.742188	6.12622	prop_am_card_hero_blunt_blue_01a
+SARC0005	08:35:17	36	Fornicator (Pink)	0x2df1f57b	0x66f8927c	0x18e5ed73d8adf667	0x38a39c71460f251a	-7445.858398	2170.229492	3.245118	prop_am_card_eduni_fornicator_pink_01a
+SARC0006	08:41:09	37	Disastrous Duo (Maroon)	0x7a2ad505	0x7e461b9e	0xc093bbd6b404fdd0	0x67db17dfe31224ca	-6984.379395	927.002991	2.584511	prop_am_card_rtfce_duo_maroon_01a
+SARC0007	08:48:03	38	Ulysses Whitlock (Gold)	0x9bbd9a9c	0x7628b200	0x948b08c8e1a16a55	0x90ad030d038a57a3	-3261.084717	4194.593262	57.251163	prop_am_card_flam_whitlock_gold_01a
+SARC0008	08:52:41	39	Disastrous Duo (Blue)	0xe1d7e82f	0x5e2bb105	0x9ae6500570908f2f	0xc6950b13d3932bce	-3196.125488	4073.252441	36.283268	prop_am_card_rtfce_duo_blue_01a
+SARC0009	07:43:57	480	Lalo Velasco (Bronze)	0xa12d802f	0x061fac9b	0xc732a0c3949a0396					Unchanged original. Target absent from Moses run.
+SARC0010	08:56:47	40	Carl Camp	0x571f0c03	0x63628e7a	0xfef1203c705d6d8f	0x0d3f73f1d2b7d563	-2956.720703	4371.078125	24.093809	prop_am_card_panic_camp_reg_01a
+SARC0011	09:03:34	41	Diddler (Maroon)	0xb994ccef	0xd200a153	0x6af2ca04af344520	0x3ecf7fe8779054f9	-5899.490723	-67.402031	13.288642	prop_am_card_rtfce_diddler_maroon_01a
+SARC0012	09:22:15	42	Flamer (Red)	0x89826a64	0xa1c126c5	0xe6ccc67796afa20d	0xb254ecd2aef97ca4	-5600.301758	6852.552734	12.398	prop_am_card_hero_flamer_red_01a
+SARC0013	09:32:06	43	Brianna Blue (Purple)	0xb95194d0	0xadb39921	0xdeaaebf13017eda7	0x1dd7db25f28cbe80	-6543.77832	-190.847656	9.912638	prop_am_card_joh_blue_purple_01a
+SARC0014	09:47:52	44	Julian Hall	0xac7088f0	0x12790968	0xfdbc9766485c9b36	0xa5086facc857347c	-2758.104004	907.569397	4.410169	prop_am_card_flam_hall_reg_01a

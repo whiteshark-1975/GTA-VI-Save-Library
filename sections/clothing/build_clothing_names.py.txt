@@ -1,0 +1,33 @@
+"""Use Skiller's display labels when they agree with the exact catalog item."""
+from pathlib import Path
+import csv
+import json
+import re
+import sys
+
+HERE=Path(__file__).resolve().parent
+LIB=HERE.parent/"save-library"
+sys.path.insert(0,str(LIB/"engine"))
+import wardrobe_fields as wardrobe
+
+
+def build():
+    result={}
+    with (LIB/"generated/all-hashes.tsv").open(encoding="utf-8-sig",newline="") as stream:
+        for row in csv.DictReader(stream,delimiter="\t"):
+            key=row["ID"].removeprefix("0x")
+            label=row["DisplayName"].strip()
+            if not label or key not in wardrobe.CATALOG or row["Namespace"]!="Hash32":
+                continue
+            current=wardrobe.garmentnames.label(key) or ""
+            if current!=label and not current.startswith(label+", "):
+                continue
+            family=re.fullmatch(r"(.+) \(([^()]+)\)",label)
+            result[key]={"label":label,"family":family[1] if family else ""}
+    return result
+
+
+if __name__=="__main__":
+    data=build()
+    (HERE/"clothing-display-names.json").write_text(json.dumps(data,ensure_ascii=False,sort_keys=True),encoding="utf8")
+    print(len(data),"matching garment names")

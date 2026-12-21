@@ -1,0 +1,17 @@
+﻿Pickup time	Slot	Card	Collectible32	Inventory32	Prop64	World GUID	X	Y	Z	Atlas label	Evidence
+11:36:15	SARC0014	Femi-Nemesis (Gold)	0x7578d8bb	0xbdf7e361	0x17f690bbe98b8d03	0x7f5a45ca82ac6b72	-1314.139893	1195.608521	7.887816	Femi-Nemesis (Gold) · Ed Comics Universe card	Single pickup delta
+12:14:10	SARC0009	Dr. Placebo (Blue)	0x36e3667a	0xebb7da48	0x81c1c0739c0e7f88	0xa4eb6ca24d6667f7	-1180.512939	1191.187256	4.652646	Dr. Placebo (Light Blue) · Ed Comics Universe card	Single pickup delta
+12:21:01	SARC0001	Georgia (Pink)	0xed13c814	0xc2986d32	0x5d97d664a61ecb4f	0xafe6fc106c4ac88c	-1163.057739	1313.368286	4.581017	Georgia (Pink) · Nine1Nine card	Single pickup delta
+12:23:54	SARC0000	Mateo Caballero (Silver)	0xd98cf3c8	0xcfddd462	0x72309ee839b147b9	0xed6822dcda7d215e	-1125.990112	1351.581543	5.414186	Mateo Caballero (Silver) · Vice City Flamingos card	Two pickups, distinct props and separate timestamps
+12:29:18	SARC0000	Lenora (Pink)	0x86b8fb8b	0xc4b31622	0x69dcaeaa55062d2a	0xf3b367831821bc65	-995.865845	1054.500488	11.812359	Lenora (Pink) · Nine1Nine card	Two pickups, distinct props and separate timestamps
+12:30:15	SARC0002	Sione Apa (Silver)	0x93b99652	0xd4447384	0x5cb638119239a6f0	0xff56ac2cedc8f464	-998.490601	1076.464478	11.81104	Sione Apa (Silver) · Los Santos Pounders card	Single pickup delta
+12:35:31	SARC0003	Branko Roncevic	0xc9564945	0xe719b664	0x021b9d5a75533283	0x698d921bea875965	-912.305115	1218.036011	4.950445	Branko Roncevic (Standard) · Vice City Narcos card	Single pickup delta
+12:39:07	SARC0004	Lev Volkov (Bronze)	0x1be6ce57	0x675d1d14	0xaee9cb45f9d917ca	0x1518c85625560c8c	-842.721008	1394.531494	9.553506	Lev Volkov (Bronze) · Liberty City Penetrators card	Single pickup delta
+12:43:18	SARC0005	Immigrantasma (White)	0x5bb7ec56	0x7945bdcd	0x5c0e8fe6998a2e47	0x7adc9ba430c98fc0	-870.292358	1568.19873	5.789082	Immigrintasma (White) · Right Wing: America's Hero card	Single pickup delta
+12:48:13	SARC0006	Badge (Teal)	0x56932e79	0xcca7728f	0xff0e39e6ae5516ca	0x145e89078439df86	-866.511169	1584.289185	5.361719	Badge (Teal) · Vice City Club De Fútbol card	Single pickup delta
+12:52:58	SARC0007	Diagnosis (Blue)	0xc6d47706	0x0a5f276f	0x7839202952878e86	0x101a6451800b2cd8	-635.881531	1576.106079	3.99753	Diagnosis (Light Blue) · Ed Comics Universe card	Single pickup delta
+12:55:54	SARC0008	Robbie Stine (Gold)	0xe08f15a2	0x283423cb							Found, no matching new world GUID
+13:00:02	SARC0010	Alexander Avain (Silver)	0x0f489d54	0x2600ab73	0x1f17c9ccc040abc5	0x78d373cc4156ef57	-757.091187	1244.078369	8.160666	Alexander Avain (Silver) · Liberty City Penetrators card	Single pickup delta
+13:02:21	SARC0011	B'ryan Barnett (Bronze)	0x048d7be0	0xa0a753be	0x8d4e1a61ac010ad9	0xc03546b8f2304059	-631.548279	1295.108643	11.332808	B'ryan Barnett (Bronze) · Liberty City Wrath card	Single pickup delta
+13:18:58	SARC0012	Meghan (Bronze)	0x3ffcccce	0x3d6b815e	0x1107c26a40ce8c3a	0x9de58f00737bec04	-664.913757	1173.316772	6.870121	Meghan (Bronze) · Nine1Nine card	Single pickup delta
+13:35:23	SARC0013	Anthony Ross (Silver)	0xf4b78cdd	0x3ce7154a	0xc0bff534395df53f	0xcc7b5a347d0f0f3b	-623.765625	1135.692139	6.538014	Anthony Ross (Silver) · Vice City Manatees card	Single pickup delta
