@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 5916,
-    "sha256": "c674bb2bd967aef98239489e1acf376c89647f7839f282ea94592969fac62095"
+    "bytes": 6020,
+    "sha256": "65b6f19617c741d7798174c2872bb9df93cadb4d6a5f98df9b89f56ce872ff78"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5808,8 +5808,8 @@
     "sha256": "d81daa314be2791970118adffd1141952921e546a27543f230cb08e76f0eb29d"
   },
   "sections/format/progress_compare.py.txt": {
-    "bytes": 83021,
-    "sha256": "420773408f2e5910406343e85998080d5530dc7b932eeccb99f6fe56a4c643d6"
+    "bytes": 84676,
+    "sha256": "2e9b3c79af30f0f1321d91669d2107ea1a90bb7e5f25ddbdebae738c5acf444f"
   },
   "sections/format/README.md": {
     "bytes": 4689,
@@ -6256,8 +6256,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 116215,
-    "sha256": "f09a62ac8d0e16c70da977987006fbc53b2389ec145653c7cde10d6fe3a33865"
+    "bytes": 116331,
+    "sha256": "f87d5fdb0ede1b9901eb554e5a27001035629c8c400d765f7481913b0e909998"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 107852,
@@ -6384,8 +6384,8 @@
     "sha256": "fe651b0459137733d02378d3fd2e2f6642503d8d1fe45d88883e61d734d9ffb4"
   },
   "sections/story/README.md": {
-    "bytes": 4845,
-    "sha256": "7b6832ed45594bf0eb000bd9f3d961f63ce224b68f2fdc45e2b6961ffc1c0ed8"
+    "bytes": 5663,
+    "sha256": "10794b316a52f7651b68f094a4dc05f225e56cf81c99d5a16163a140def3c4be"
   },
   "sections/story/story-order.json": {
     "bytes": 1219,
@@ -6400,8 +6400,8 @@
     "sha256": "6227cca37063f55c16980421c25459541904fb152b5da929e7c34efa375a73a7"
   },
   "sections/story/story_events.py.txt": {
-    "bytes": 4459,
-    "sha256": "eb873a7e4926bb2fe67eafafe4af80bc4a7b89b0a22b0167087e6d4967ea0f79"
+    "bytes": 5171,
+    "sha256": "a2d31a4a7b43732eb0ed7dfa3638821649092db2052c870ae1d2f494b595953c"
   },
   "sections/stunts/base-jumps.tsv": {
     "bytes": 3673,

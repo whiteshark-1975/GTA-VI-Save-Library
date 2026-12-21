@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Locate replay results by chapter even without a completion record. Compare opens individual changes.
+
 - Inspect Super Jump and distinguish stored progress from current stats on four cheats.
 
 - Jump to any mapped branch and inspect twelve extra venues with separate visit and robbery counts.
