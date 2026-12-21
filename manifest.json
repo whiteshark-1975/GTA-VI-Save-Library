@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 5620,
-    "sha256": "27e7335b3af1586e0fb047b55e55bd5210684ecd2a3ab65cf8bdcd4d6b782fae"
+    "bytes": 5726,
+    "sha256": "e68587e9b23f5eecf6212b3f2ef8587f40e065edde6cea4afa9a8db16bb3a4cd"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5836,8 +5836,8 @@
     "sha256": "1ff843a434afaecd08968095e1591da2b2365753781f3516f79352cf1d70f201"
   },
   "sections/gangs/gang_fields.py.txt": {
-    "bytes": 47740,
-    "sha256": "9e4a90e31c64c875dcbdf6f3d064cc6aae5c620ce2b09222e82a55a7bedbdf39"
+    "bytes": 48248,
+    "sha256": "64387effe5c14a7f89c4c88f42a1706db19d181c8988230d362c387442b99c74"
   },
   "sections/gangs/gang_rewards.py.txt": {
     "bytes": 6967,
@@ -5860,8 +5860,8 @@
     "sha256": "85ca58bf4941bf7ff79564d2c304531605494c5d6a1b4c66cad4753e0e62fb15"
   },
   "sections/gangs/README.md": {
-    "bytes": 3464,
-    "sha256": "f4c72b5a0c09eb13ac30856f1c4a3aa69dcc834a4c696f22c8f0a98950ccd75c"
+    "bytes": 4331,
+    "sha256": "89572cb8ba878a02ac7b6abbeb5d4843b9b7b8f8b6ee61f96af1172c395b8385"
   },
   "sections/gangs/records.md": {
     "bytes": 9990,

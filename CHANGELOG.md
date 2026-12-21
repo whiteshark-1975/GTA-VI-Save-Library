@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Search recorded loot across gangs and distinguish saved status, pending edits and historical recovery.
+
 - See Randy and Tyrone’s task states and carry one draft between Bret and Animals.
 
 - Four new tracker controls show the saved Stats value alongside challenge progress.
