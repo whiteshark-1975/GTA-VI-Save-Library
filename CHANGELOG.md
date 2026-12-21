@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Review four Ocio pickups individually and open Exploration bulk actions on the selected task.
+
 - Edit photo, catch and species sales totals from Animals and review named sightings separately.
 
 - Find 31 newly named fields in Stats and Driving History. Review lethal and nonlethal gradings in Combat, water timers in Travel, and golf and pool records in All Stats. Restore a single edited value without clearing the rest of the draft.
