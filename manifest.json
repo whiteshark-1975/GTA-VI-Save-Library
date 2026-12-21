@@ -5628,8 +5628,8 @@
     "sha256": "ad05139628cf6ad8b7fb7976a45903ca816aacd4e79c0c75bbe17630778c0b8c"
   },
   "sections/characters/character_fields.py.txt": {
-    "bytes": 60158,
-    "sha256": "3d49c6a5bb12e1690520025e2282cc8443711ccab46405050b1cad1b74266bd4"
+    "bytes": 60257,
+    "sha256": "b396eec57b09846e5f5c4e1d056d18b7bb5169ab4525c6b3819f1ce6b01df692"
   },
   "sections/characters/index.json": {
     "bytes": 1927,
@@ -5780,8 +5780,8 @@
     "sha256": "d81daa314be2791970118adffd1141952921e546a27543f230cb08e76f0eb29d"
   },
   "sections/format/progress_compare.py.txt": {
-    "bytes": 81359,
-    "sha256": "cf16756caee884ed1725ab8c02276de7edd23c2ab9c8173a30c7cee2aae4c3ff"
+    "bytes": 83021,
+    "sha256": "420773408f2e5910406343e85998080d5530dc7b932eeccb99f6fe56a4c643d6"
   },
   "sections/format/README.md": {
     "bytes": 3316,
