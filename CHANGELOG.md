@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Transfer one card pickup from matching captures. Documented clock preservation, index checks and the evidence required for a world-only transfer.
+
 - Document the 14 matched card pickup replays. Includes the console-tested Gold Badge result and a mixed-capture counterexample.
 
 - Distinguish card collection from pickup evidence. Documented 312 linked sites, 177 sites without a measured link and all 16 cleanup stops.
