@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Race Challenges now show the saved map result beside Progress. Editing a best score or time updates its existing map record. Use **Sync map to Progress** to repair an older mismatch without changing Progress or the medal.
+
 - Run 23 adds 12 card locations to the atlas and developer table, bringing the pool to 324 associations. Captain Krueks (Maroon) and Leroy Rook (Silver) remain in cleanup.
 
 - Locate replay results by chapter even without a completion record. Compare opens individual changes.

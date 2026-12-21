@@ -68,8 +68,8 @@
     "sha256": "ff7ca2d2cc338831a49f64406b0d335f6368cd1185d6e21b1418139d266af165"
   },
   "17-activities-races-ranges.md": {
-    "bytes": 7248,
-    "sha256": "dcfd0c635e615462808b5ae41c1dde51e04266a33d766b4aa5551cbc8f0c8f74"
+    "bytes": 8534,
+    "sha256": "be3db0e1f770a08e2134ab15f9326cbd25c76d1c3bf0cffddc9069184da39273"
   },
   "18-gangs-robberies-radio.md": {
     "bytes": 7078,
@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 6193,
-    "sha256": "f4cf9af1e6b4d15fd81e123558b4636e045113cd734c5cc9ecfbd24440520a25"
+    "bytes": 6418,
+    "sha256": "7c252870910f3b1349b5f30cb243f5646454310c3442b2380befff61ae7c3758"
   },
   "engine/activities.py": {
     "bytes": 8856,
