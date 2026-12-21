@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Updated the Combat table index with 36 death controls, including four shared with All Stats.
+
 - Recorded wardrobe capacity checks and the difference between saved pieces and available styling options.
 
 - Documented active health, vest amounts and skill targets for both characters.

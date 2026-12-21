@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 998,
-    "sha256": "67f678824507418d1382f0e1cc65b1c6b9b7a9051cc98844ee2332af47f9f603"
+    "bytes": 1094,
+    "sha256": "39894433a53af75b34e911740db47813f659b6b08b550030017c54b578301253"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -6224,12 +6224,12 @@
     "sha256": "4757bd4fe5244d3ca2a8215488d0baefab9907ef82fda21cc14028f6fa7b165c"
   },
   "sections/stats/combat-fields.tsv": {
-    "bytes": 104051,
-    "sha256": "8ff477891fb287c704b558176116caf3f40c5979c7922b60fd56e7a5fc427a46"
+    "bytes": 104592,
+    "sha256": "4301ef503cc1f7fa57c2f12f8bbf0b711b067e42541f776a1fab8cdff6b87bc2"
   },
   "sections/stats/combat_history.py.txt": {
-    "bytes": 11745,
-    "sha256": "427c6ab4a255d4cad5aeb7febdadddab78500238770e45e24f48e9bd968f3afb"
+    "bytes": 12679,
+    "sha256": "00873eb855046844cf4e1123337461bbe4c331dc041755cc2292d107fd84af5f"
   },
   "sections/stats/consumption_records.py.txt": {
     "bytes": 6628,
@@ -6249,7 +6249,7 @@
   },
   "sections/stats/field-index.tsv": {
     "bytes": 1483,
-    "sha256": "fb541cbf9501b51826b4ba16625ff17ff5f51b3c835944e61a2d5ae98f293016"
+    "sha256": "86fbfbd7221083c0b59a518d8e9dd3ed3af3486e594499bc8bac4aea7dd8a6d9"
   },
   "sections/stats/index.json": {
     "bytes": 2424,
@@ -6268,8 +6268,8 @@
     "sha256": "2406756bf8bc48572e5fda0fd96a947c447d8dc83d1e8943a1d6a36b81967e42"
   },
   "sections/stats/README.md": {
-    "bytes": 4002,
-    "sha256": "7cc4aa28c136e87bacea2e09dd1ce440341f511ae785a4c612a4c818b2fc2f16"
+    "bytes": 4812,
+    "sha256": "c0eb2f863120d9cead15428c05c9ff7b3dec05836a81f5143e21e9d3f748da7e"
   },
   "sections/stats/shop_categories.json": {
     "bytes": 16153,
@@ -6288,8 +6288,8 @@
     "sha256": "84df491c85918b6fa5bb6070a243894b734f747d3469b0e9b6f0520d5607ad5f"
   },
   "sections/stats/stats_records.py.txt": {
-    "bytes": 7354,
-    "sha256": "a9235d332f8f11c4f38c5b9816a1cd3b6c3c384123034a9af5b2b7c224fd4a3f"
+    "bytes": 7492,
+    "sha256": "953782a4b8302b8f44e8296bfce110f609ad64cd24567fa082096fbd5dcc8a2f"
   },
   "sections/stats/studied_fields.py.txt": {
     "bytes": 5946,
