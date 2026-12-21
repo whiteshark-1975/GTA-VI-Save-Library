@@ -44,8 +44,8 @@
     "sha256": "8199aab8d270a1cb75cda0bc8cb90775367ac14cda83243bfd2b1c0f82e3487c"
   },
   "11-collectible-cards.md": {
-    "bytes": 25005,
-    "sha256": "1132725c67c163a8d2b5e3073132a41772acb82cfd1c8419fa823f3b38ff394a"
+    "bytes": 25518,
+    "sha256": "c9422d95db9cd7010bbfb0d6964729745735a420bf8c21c750aab06a8a3885da"
   },
   "12-animals.md": {
     "bytes": 13859,
@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 6020,
-    "sha256": "65b6f19617c741d7798174c2872bb9df93cadb4d6a5f98df9b89f56ce872ff78"
+    "bytes": 6193,
+    "sha256": "f4cf9af1e6b4d15fd81e123558b4636e045113cd734c5cc9ecfbd24440520a25"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -760,16 +760,16 @@
     "sha256": "86af1b785a0396b0bd97d3ab87f584cd1a298fe4ef8f8bd5e7a2931d9480700c"
   },
   "generated/card-guid-pairings.tsv": {
-    "bytes": 109064,
-    "sha256": "4547d3232fee529e440d627a71e3e4bccf4c2b39126442abb8f46f4ce1dea571"
+    "bytes": 113427,
+    "sha256": "e211609c1a6346d76105cc094c122fe384466f36816356b2db51ad66b1f14464"
   },
   "generated/card-observations.tsv": {
     "bytes": 58,
     "sha256": "6b5be2c2cd37a3833b349ea9cb22f951fffa14ed1f62fce79fc505636e237619"
   },
   "generated/card-world.tsv": {
-    "bytes": 99948,
-    "sha256": "df31ac8a2e29ec5c4dc87edec65aac6a3b3f163c80d71a1cf106f86af321de84"
+    "bytes": 102983,
+    "sha256": "1a0fbfe6f8878b59e4f1849eb80633792764f3eee4e2839ca502023ccece227d"
   },
   "generated/carddata-catalog.json": {
     "bytes": 778,
@@ -5505,7 +5505,7 @@
   },
   "sections/cards/README.md": {
     "bytes": 1493,
-    "sha256": "c42d13d0cb1ee52f2b35fc832b0eced5842e4bedfa8f7ea218927c280945fbcc"
+    "sha256": "46c688204f51a8d7229af711748f8ec76cf3c7223256097396b01f6aaee442c8"
   },
   "sections/cards/validation-history/current.json": {
     "bytes": 3719,
@@ -5604,8 +5604,8 @@
     "sha256": "22af0504c13a26158fbd4fe38c5464fcba53ff8174312e16b89463b343291532"
   },
   "sections/cards/world-pickups.md": {
-    "bytes": 6362,
-    "sha256": "0b5ad684a9dc49cc9c9bf18d5211abae0a0a32626f916d24dfa1f4a5b056bceb"
+    "bytes": 6550,
+    "sha256": "1a3cf37136c35150256407a156f7a2c18856430a3729c64b98805d54c192694c"
   },
   "sections/challenges/challenge_counters.py.txt": {
     "bytes": 12163,

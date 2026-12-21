@@ -39,4 +39,4 @@ Read discovery, found, sold and each inventory separately.
 
 ## World pickups
 
-[Pickup evidence and cleanup tests](world-pickups.md) cover the shared Run 22 pool, earlier saves and separate safe, chest and card checks.
+[Pickup evidence and cleanup tests](world-pickups.md) cover the shared Run 23 pool, earlier saves and separate safe, chest and card checks.
