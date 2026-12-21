@@ -64,3 +64,7 @@ Work on a copy. Check expected values, rebuild, parse and compare unrelated fiel
 ## Distinguish same-name saves and jump to a record
 
 The Source ID is the first 12 hexadecimal characters of the original SHA-256 digest. It identifies file contents, not a profile. Byte-identical copies share the same ID. Search checks the current save snapshot to prevent stale results from opening in a different session.
+
+## Review and stage individual save repairs
+
+A race reward suggestion requires all 13 known result rows, the group’s full gold count (6 for Coal Roll or 7 for Red Headlights), one reward section and a locked state of 13. Apply rechecks the reward against both original and staged results. An inventory repair targets one character and compares the proposed structural changes again before applying. An unlinked garage record is a review finding. Missing weapon ownership, ammunition and sold cards alone do not prove damage.

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Save health separates proposed repairs from records needing inspection. Stage individual earned race unlocks or per-character inventory repairs before Apply.
+
 - The Source ID is the first 12 hexadecimal characters of the original SHA-256 digest. It identifies file contents, not a profile. Byte-identical copies share the same ID. Search checks the current save snapshot to prevent stale results from opening in a different session.
 
 - Review replay results by chapter and return to the correct tab for staged changes.
