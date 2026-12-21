@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Contacts resolves Species sold to Bret Vogel. Animals shows the same saved value in Hunting totals. The two controls share one draft and produce identical saved bytes.
+
 - Unlock cabinet access together and find 44 newly identified arcade fields.
 
 - Review four Ocio pickups individually and open Exploration bulk actions on the selected task.

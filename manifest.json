@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 5277,
-    "sha256": "6395936e8c8a58a0c968c11e18c157cce9506cfb4cea2c524e7f9a75fd206e0a"
+    "bytes": 5448,
+    "sha256": "c112051ac642753740582940f85c58f16289bf0d0f635ebb906c1c7fa9fd983a"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -4012,8 +4012,8 @@
     "sha256": "0e8e4e3be51b258e129ee24eab192f8b3089e895c299a886831c961c79380fc8"
   },
   "sections/animals/animal_history.py.txt": {
-    "bytes": 7539,
-    "sha256": "ff415e147c323312913dcb2618ce1d320ffddecffa3040682c476fa63301019b"
+    "bytes": 7615,
+    "sha256": "56e336d44d345a9f6fc943fd6af7553413af095af0686e7146d7909fc68490c7"
   },
   "sections/animals/animal_stat_creation.py.txt": {
     "bytes": 9569,
@@ -4028,8 +4028,8 @@
     "sha256": "dd692a156682beb58e0b1ddbc02f73e7bbc2ef83ec44ab5e3237708695dd1cab"
   },
   "sections/animals/README.md": {
-    "bytes": 2790,
-    "sha256": "df34af32c05f6fb28787343acee61513833e472f28096e2ade19d7fde2454d04"
+    "bytes": 2959,
+    "sha256": "1c05e498abf3b1f853302ed677782dce4ee13a105ad99d8eb17c862ac9fdbc18"
   },
   "sections/cards/card-family-definitions-without-exported-point.tsv": {
     "bytes": 1079,
@@ -6256,8 +6256,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 110631,
-    "sha256": "0763d78a7d77bbe292d16b574bd5cc1559edbd8109bfa875bfa15b95021b904a"
+    "bytes": 111010,
+    "sha256": "dc1e5107d7aca0b354b764171f0cfbe021256cb791ea5e9a74b4a76ddb9c5089"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 107852,
