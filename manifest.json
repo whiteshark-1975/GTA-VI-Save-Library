@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 2405,
-    "sha256": "31ed1dfee71f128684f21ee53842df3653f5d739caa4458882972a97a639b033"
+    "bytes": 2510,
+    "sha256": "2e553c3462b7019a3cab4faa9046dc20d58b1af945526e39b33429864d2d6bbc"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5800,8 +5800,8 @@
     "sha256": "420773408f2e5910406343e85998080d5530dc7b932eeccb99f6fe56a4c643d6"
   },
   "sections/format/README.md": {
-    "bytes": 4170,
-    "sha256": "c1e79b879f28e5db7c3ec3812712881fd3245a6f506fca88c93a02499d10106a"
+    "bytes": 4689,
+    "sha256": "a1c6e663bb339a667a7ca0c31a7c2e778e8a28696df9aec6750030207e788e6f"
   },
   "sections/format/studio.py.txt": {
     "bytes": 116844,
