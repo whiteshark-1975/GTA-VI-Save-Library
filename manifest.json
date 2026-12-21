@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 5448,
-    "sha256": "c112051ac642753740582940f85c58f16289bf0d0f635ebb906c1c7fa9fd983a"
+    "bytes": 5534,
+    "sha256": "8650c8bdbdc6452f74e9fff89c17937d8adb3435ecc6b878c716e9eee0ce2d6b"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5620,8 +5620,8 @@
     "sha256": "460f09743c32d52f72373414ff7ca34d20621b2e0040dbe022f5e3791ed77f6f"
   },
   "sections/challenges/challenge_scores.py.txt": {
-    "bytes": 11306,
-    "sha256": "011479102d181798cecec0e0fb53081829b7a7f9334f6e0cf8b27d2d2433452c"
+    "bytes": 11595,
+    "sha256": "b0a2f2b7c73aa46d9d3e75e5170daf2f21f2afd7f9328e9c16c47b191ec793d1"
   },
   "sections/challenges/challenges-fields.tsv": {
     "bytes": 1771,
@@ -5640,8 +5640,8 @@
     "sha256": "cc1c3a9978b05f3dd2c1f95fa7d84d9232933ecd6eca74ce2ae0c2786f22bd33"
   },
   "sections/challenges/README.md": {
-    "bytes": 4023,
-    "sha256": "07b0bb5fdbf4715cdd8cb5dca0bff67ef22f49a4afca16d4c91ca8ef11f33cf2"
+    "bytes": 5072,
+    "sha256": "0d98f4b2da8face6b292d9121858ff0b91af815eb975eca3168141e6f62d7418"
   },
   "sections/characters/character-fields.tsv": {
     "bytes": 8202,
