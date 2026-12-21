@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- If Sedans shows 29 but a verified entry is missing, choose Discover or Driven on that row to restore it. The preview identifies repairs that leave totals unchanged.
+
 - Give the Arras Flasher or Machete to Jason, Lucia or both. In Bulk weapon progress, expand a skip reason to see the affected weapons and characters. Discovery stays separate. The Pipe Wrench and Candy Suxxx Bat use labelled illustrations alongside 209 verified images.
 
 - Transport matched all six underlying vehicle keys across 80 related snapshots from 36 sessions. Taxi already had a working key. Rental Bus uses 0df7de53 and Furrow uses 35d92731 on the Industrial page. Preserve existing legacy entries and reject conflicting counter updates. The Off-road page still needs before and after saves for natural scans seven and eight.

@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 3812,
-    "sha256": "904ccdd36bfbcbd6cf242b693d53ccd350b9785ff3df5e376185e3e8e67f1e6b"
+    "bytes": 3980,
+    "sha256": "5035920d031d3803fd8e2045046c34effe6ce893e377465a2e4aa49509fc30d7"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -6460,8 +6460,8 @@
     "sha256": "856dd6d6dbb57787a068227d6c45852b014f2de28f80e1461a6d2b548de47a9d"
   },
   "sections/vehicles/README.md": {
-    "bytes": 5338,
-    "sha256": "49d83e0cdab6bf47c0dab1fe72d9ad4f7ba9ca73d1a1e836e94f5037577c3975"
+    "bytes": 5848,
+    "sha256": "743dbcb56a643b598c6668b49d65ae900bea1b96dc5cebd9749ab183275ef685"
   },
   "sections/vehicles/standout-pages.json": {
     "bytes": 19028,
