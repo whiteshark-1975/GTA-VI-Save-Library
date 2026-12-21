@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 1313,
-    "sha256": "dec5563814efe5379622efdd7eca12dec8cacc9766c7480c180e0e866d71f666"
+    "bytes": 1403,
+    "sha256": "5e63b1f6ac8d8e25947a564ff8e67c94310ef0e1afd57a95c6bacdc18256a353"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5719,6 +5719,10 @@
     "bytes": 989,
     "sha256": "27075366b645f9b3fa9c08ca15b0c03036297565e1f6e95d96f4fd7a578e5e56"
   },
+  "sections/collectibles/collection_bulk.py.txt": {
+    "bytes": 6472,
+    "sha256": "ca5083b7c4a49102217a84bb3e0ac6f2bb3a30d7a5c4ee023f1f7b7a63e04d28"
+  },
   "sections/collectibles/exploration-fields.tsv": {
     "bytes": 2655,
     "sha256": "7dcaf195931025ddbc8f18217ef6403b57a5303baded82ac03e81808c5016989"
@@ -5740,8 +5744,8 @@
     "sha256": "a065bc2190e4d502911800b03dc9f5bd8e6c4e0242b6e9ab19b29e0a84f1535e"
   },
   "sections/collectibles/README.md": {
-    "bytes": 4550,
-    "sha256": "9fe3a57733383956945ffc3575596494f683f251c762a37bcf107210b1b863d3"
+    "bytes": 5648,
+    "sha256": "b9ae9930aed166dc4fa60ebf6b981c5561fa7a2e0ac8fdd81b7ba7376bedd224"
   },
   "sections/contacts/contacts-fields.tsv": {
     "bytes": 13195,
