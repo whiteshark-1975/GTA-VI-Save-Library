@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Inspect Super Jump and distinguish stored progress from current stats on four cheats.
+
 - Jump to any mapped branch and inspect twelve extra venues with separate visit and robbery counts.
 
 - Search recorded loot across gangs and distinguish saved status, pending edits and historical recovery.

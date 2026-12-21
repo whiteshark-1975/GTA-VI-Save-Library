@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 5827,
-    "sha256": "d83aa9e3d09343227d32915769d3d1ea072037517bfa69ab24561bc19ee14c14"
+    "bytes": 5916,
+    "sha256": "c674bb2bd967aef98239489e1acf376c89647f7839f282ea94592969fac62095"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5640,8 +5640,8 @@
     "sha256": "cc1c3a9978b05f3dd2c1f95fa7d84d9232933ecd6eca74ce2ae0c2786f22bd33"
   },
   "sections/challenges/README.md": {
-    "bytes": 5072,
-    "sha256": "0d98f4b2da8face6b292d9121858ff0b91af815eb975eca3168141e6f62d7418"
+    "bytes": 5898,
+    "sha256": "d805cf54fb1a1770759aa23f2aa0934eb1170602e4ff3f1d24c4f99018551285"
   },
   "sections/characters/character-fields.tsv": {
     "bytes": 8202,
@@ -5796,8 +5796,8 @@
     "sha256": "3a1c66886b2587a921a3e4ed08ce0a53b38b8cebb8758943005f6b3652405b0a"
   },
   "sections/format/editor.py.txt": {
-    "bytes": 147310,
-    "sha256": "5531b913107632fbe071a25525309db2b233ae1aac252ecd1c5c2e3ce68eef1f"
+    "bytes": 147880,
+    "sha256": "62e5753fa9fc63db19c14fabf4bef051ff1809b7ebe110e39e082839b1835fa2"
   },
   "sections/format/index.json": {
     "bytes": 1999,
@@ -5816,8 +5816,8 @@
     "sha256": "a1c6e663bb339a667a7ca0c31a7c2e778e8a28696df9aec6750030207e788e6f"
   },
   "sections/format/studio.py.txt": {
-    "bytes": 119947,
-    "sha256": "621b60b58fac0059e442cfe097f23fe2c59c5f3d73581d659eef297cb2253e06"
+    "bytes": 120213,
+    "sha256": "8d4e5311ae62e319abee8d619d9f2b1d1d13390d773ec739a6a8be5cb433600b"
   },
   "sections/gangs/GANG-BITFLIPS.md": {
     "bytes": 10296,
@@ -6256,8 +6256,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 112908,
-    "sha256": "0e3561860ed39e1f593f52a321eaa7da75bed9fcf1c59a08fbec1a98582b6347"
+    "bytes": 116215,
+    "sha256": "f09a62ac8d0e16c70da977987006fbc53b2389ec145653c7cde10d6fe3a33865"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 107852,
