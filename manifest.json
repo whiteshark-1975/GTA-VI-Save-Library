@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 1094,
-    "sha256": "39894433a53af75b34e911740db47813f659b6b08b550030017c54b578301253"
+    "bytes": 1202,
+    "sha256": "e2e9efdf0683ab3c6f8d538ab522f930722761a12a2d583eef5aecf6477f27f4"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -4004,8 +4004,8 @@
     "sha256": "fd2896e14e3834427e77bccf1b59c2ba7bb3e4df638f75339c40037971bfb1ac"
   },
   "sections/animals/animal_discovery.py.txt": {
-    "bytes": 14123,
-    "sha256": "9cc715d274b13312129a62ead2e40fa2bb92e49b8766cd354b3af295d2edb355"
+    "bytes": 16806,
+    "sha256": "0e8e4e3be51b258e129ee24eab192f8b3089e895c299a886831c961c79380fc8"
   },
   "sections/animals/animal_history.py.txt": {
     "bytes": 5364,
@@ -4024,8 +4024,8 @@
     "sha256": "dd692a156682beb58e0b1ddbc02f73e7bbc2ef83ec44ab5e3237708695dd1cab"
   },
   "sections/animals/README.md": {
-    "bytes": 888,
-    "sha256": "60f99a9c40e426203d8655cc5e607184235d2ba8fe7dc8664bd2df650556def3"
+    "bytes": 1877,
+    "sha256": "146ab8d845669e40f8a45ad19c8dcb21e4891de377564fb6cf385f0d7342dca7"
   },
   "sections/cards/card-family-definitions-without-exported-point.tsv": {
     "bytes": 1079,

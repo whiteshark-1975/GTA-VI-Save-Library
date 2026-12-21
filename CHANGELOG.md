@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Review all 255 entries, a filter or a selection. Saved photo badges distinguish seen and unseen animals.
+
 - Updated the Combat table index with 36 death controls, including four shared with All Stats.
 
 - Recorded wardrobe capacity checks and the difference between saved pieces and available styling options.
