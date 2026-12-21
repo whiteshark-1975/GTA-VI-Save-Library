@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- See Randy and Tyrone’s task states and carry one draft between Bret and Animals.
+
 - Four new tracker controls show the saved Stats value alongside challenge progress.
 
 - Contacts resolves Species sold to Bret Vogel. Animals shows the same saved value in Hunting totals. The two controls share one draft and produce identical saved bytes.
