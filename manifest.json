@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 890,
-    "sha256": "d7b093212d099a747235ba8aff47b112f10d02f6f37e40e4b73de8b027b192e7"
+    "bytes": 998,
+    "sha256": "67f678824507418d1382f0e1cc65b1c6b9b7a9051cc98844ee2332af47f9f603"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5688,8 +5688,8 @@
     "sha256": "f2aac4df4bc876054c337204b83de7f30de8e66bc3787d24f75ba6e5e7edc498"
   },
   "sections/clothing/README.md": {
-    "bytes": 10853,
-    "sha256": "c27be4ef91e0841f7cfd32d24e63fdd489adbbacd6072c52e483b922dbae7f46"
+    "bytes": 12168,
+    "sha256": "79f057c12d7d6bda800404be9eb17e19e3746108f621a5270eaf6e73dd4a79c6"
   },
   "sections/clothing/style_rewards.py.txt": {
     "bytes": 3534,
@@ -5704,8 +5704,8 @@
     "sha256": "d0a3ebaf0b082da0508020d15a85c65fbf35e30708352b8247f1fa35b2a496bb"
   },
   "sections/clothing/wardrobe_fields.py.txt": {
-    "bytes": 24092,
-    "sha256": "ae41bd38718832757c7b8c3c77c3b97e7a8e50407c95013ce12fc96bbfbd13c5"
+    "bytes": 26475,
+    "sha256": "11b1e3e07193f146d00b67dd41dcad21ae37f87428adea9e2919a49f301e24bf"
   },
   "sections/clothing/wardrobe_npc_references.py.txt": {
     "bytes": 3381,

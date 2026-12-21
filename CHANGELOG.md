@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Recorded wardrobe capacity checks and the difference between saved pieces and available styling options.
+
 - Documented active health, vest amounts and skill targets for both characters.
 
 - Added acquisition, inventory list and equipment usage evidence with exact field types.
