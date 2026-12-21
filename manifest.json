@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 1202,
-    "sha256": "e2e9efdf0683ab3c6f8d538ab522f930722761a12a2d583eef5aecf6477f27f4"
+    "bytes": 1313,
+    "sha256": "dec5563814efe5379622efdd7eca12dec8cacc9766c7480c180e0e866d71f666"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5768,8 +5768,8 @@
     "sha256": "3a1c66886b2587a921a3e4ed08ce0a53b38b8cebb8758943005f6b3652405b0a"
   },
   "sections/format/editor.py.txt": {
-    "bytes": 143121,
-    "sha256": "b1247c1ad3ce4c157dfb2b20b73c5c0bd2c3fdaf8d13c39b898e6de13219ca2a"
+    "bytes": 147447,
+    "sha256": "b3d978af51af21ad32d4ba0b852898c1c8ce5b62edd37cd00ddd2e76f13abce2"
   },
   "sections/format/index.json": {
     "bytes": 1999,
@@ -5788,8 +5788,8 @@
     "sha256": "a4928a9d053ac4e6c15ab3f806e3c75e31c462a335770e0a4801658c888ff903"
   },
   "sections/format/studio.py.txt": {
-    "bytes": 104870,
-    "sha256": "64e894211aaf051f101ad02efb10c938f139ee0085f61bcf67374947d8e1ed74"
+    "bytes": 111315,
+    "sha256": "beff23a9247b0d1d682d2ea2e3eea61e3bfd8141e6a2071bd5522ecbd45e817e"
   },
   "sections/gangs/GANG-BITFLIPS.md": {
     "bytes": 10296,
@@ -5864,16 +5864,16 @@
     "sha256": "3f1fdc0cf2c1e831eee490293a3953fe1f1e4784b68671427d7c8571f58e22bb"
   },
   "sections/garage/garage_direct.py.txt": {
-    "bytes": 14262,
-    "sha256": "40271d73664fa6d6382c57bd606258781c043eba7c848c72f3ee654630752020"
+    "bytes": 14773,
+    "sha256": "39958904185bb01a9640e68feffab9ddb1d503900e026b734fa196775735bbe0"
   },
   "sections/garage/garage_dubsta.py.txt": {
     "bytes": 9416,
     "sha256": "3ad264b3ab83ed08127b6dda9cbd6b22de76fe0c7cd8330a59ad1e9a9838f6b6"
   },
   "sections/garage/garage_fields.py.txt": {
-    "bytes": 27114,
-    "sha256": "79c210ce90512b0ae8dfc8ad72ad6f02302322ee0fa8416fd0247ff16cb56f19"
+    "bytes": 28000,
+    "sha256": "8401de08aeb509746d5bb7a8b4dc2bfda8f8de367911804cabf80f34a4ea5634"
   },
   "sections/garage/garage_livery_references.py.txt": {
     "bytes": 5180,
@@ -5992,8 +5992,8 @@
     "sha256": "b5e92c7ae8e6ad315a922a9415577bd1e661a33059a4262dc94532fcb664e9da"
   },
   "sections/guns/variant_fields.py.txt": {
-    "bytes": 13985,
-    "sha256": "c2c631dec4195630ea4d39c22982a9bde196c5455e89fa52802b164a0aa38494"
+    "bytes": 14665,
+    "sha256": "96e7efc9b47549908b80dad1fe0cdf5716ecb66a1b3ea9793e514814f31e8ecb"
   },
   "sections/guns/variants.tsv": {
     "bytes": 22031,
@@ -6220,8 +6220,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 96897,
-    "sha256": "4757bd4fe5244d3ca2a8215488d0baefab9907ef82fda21cc14028f6fa7b165c"
+    "bytes": 102176,
+    "sha256": "17d739db6bd3a531e4e91619c3fc1b606c54d506551a4d9ebf4ac0f9807d2c86"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 104592,
@@ -6452,8 +6452,8 @@
     "sha256": "0d35b388377dc53b39b50ab128e7a325cabb3085ba5808ad43e2b9613a48de3d"
   },
   "sections/waink/scan_records.py.txt": {
-    "bytes": 5697,
-    "sha256": "d853ce64198606bec3c1f383389cffacfd3563d5f8ab0e6ae3be7fc0b93fb893"
+    "bytes": 6645,
+    "sha256": "8dbf2fb3b588a7af27e703f44670d720bfb752cb0f5d1713f0cc63607741b3f3"
   },
   "tools/decode_english_row965.py": {
     "bytes": 5038,
