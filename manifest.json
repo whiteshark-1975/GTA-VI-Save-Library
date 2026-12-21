@@ -6104,8 +6104,8 @@
     "sha256": "d2bb81a1a55d97d529686834d8dbcfd3693331bddf2ea3453adad3c3367fa986"
   },
   "sections/money/money_history.py.txt": {
-    "bytes": 10022,
-    "sha256": "c5091b80ad36660580f1dddd84d3b7914a1a68ecf648cf43d959086ecd9dbc8e"
+    "bytes": 10086,
+    "sha256": "991c91f4821d7e90eb7c5eb23967bbca81193f2a03008fc83640476b08c0a858"
   },
   "sections/money/README.md": {
     "bytes": 1379,
