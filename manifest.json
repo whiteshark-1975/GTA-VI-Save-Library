@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 5199,
-    "sha256": "d0580f6988d813da08fe3be05b2f68ab68070bcb99225e377ea7f951ae54db11"
+    "bytes": 5277,
+    "sha256": "6395936e8c8a58a0c968c11e18c157cce9506cfb4cea2c524e7f9a75fd206e0a"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -3932,24 +3932,24 @@
     "sha256": "e8ddeafd22aabf899d8a2de4d6c5816dd900161b7fe423744e4c53949c814bd0"
   },
   "sections/activities/arcade-fields.tsv": {
-    "bytes": 46840,
-    "sha256": "c6c69229dc532558dd26a0cd463c27c6bb306039948d9c56474bffdf8f51a014"
+    "bytes": 46804,
+    "sha256": "1db3e6c4f2966534e9b7446935622ea15e9cac77ee6e14847b85db79d32a96be"
   },
   "sections/activities/arcade-script.tsv": {
     "bytes": 2781,
     "sha256": "d5600711c13b856484433b1190a251b6cbb9316202b1fef1b0ca400b627d2f8d"
   },
   "sections/activities/arcade_fields.py.txt": {
-    "bytes": 11239,
-    "sha256": "dae47d3134e098ca167dfc9edc0fb33c7724a0bb0b58865106fd124b3bea760a"
+    "bytes": 11771,
+    "sha256": "9ce8dbdfdf7b4ccb647116eb41c7d2ba489be4d38a24bf7ae39837568a991d90"
   },
   "sections/activities/drones-fields.tsv": {
     "bytes": 22801,
     "sha256": "2211e68bafddead50beb26d3138721b714b01d323c53f16189cd2f5f81188979"
   },
   "sections/activities/field-guide.md": {
-    "bytes": 10904,
-    "sha256": "2b06ac3ddea2031920cdfd58525c47ff2a8100fd25c11639c79039248ed09129"
+    "bytes": 10941,
+    "sha256": "78de9a3cfca7f04765a9fc592b6dbf720b689a684b12fd14e5ee24e5dd09ab92"
   },
   "sections/activities/gym_fields.py.txt": {
     "bytes": 2930,
@@ -3964,8 +3964,8 @@
     "sha256": "874c62c679a73b16729772393df045ecf714adc865f913f515c134be5f18c69e"
   },
   "sections/activities/README.md": {
-    "bytes": 7176,
-    "sha256": "82b09ba718ddf318e9c5f46e47f65b29b87fd99aa8c02cf9bc27b0b87b52bb5c"
+    "bytes": 8051,
+    "sha256": "786d9a0bd09b6d079aeac3000224c68c8bae74d929d02bf879a4becedd9ade96"
   },
   "sections/activities/sports-fields.tsv": {
     "bytes": 132638,
