@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Preview editable scores and times for four activities and track range reward thresholds.
+
 - Give unheld cards to a character or mark records found without clearing world pickups.
 
 - Refreshed reader references for the local Preview 10 changes across Garage, Weapons, Stats and Collections.
