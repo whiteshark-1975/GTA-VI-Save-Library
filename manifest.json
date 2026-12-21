@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 1495,
-    "sha256": "4c536baa6cea6f63634f00caa94aa942237020d563d9f527417b8ae762cb87f3"
+    "bytes": 1572,
+    "sha256": "81223890f722163c02ba4df02eb8e7e4ad1a038b72be320f5b137ce323368c61"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5596,8 +5596,8 @@
     "sha256": "22af0504c13a26158fbd4fe38c5464fcba53ff8174312e16b89463b343291532"
   },
   "sections/challenges/challenge_counters.py.txt": {
-    "bytes": 8447,
-    "sha256": "ad261c670b906f083efc6bb92b867f34d6bc8f45db62a7991fdacaebe618f2bb"
+    "bytes": 12163,
+    "sha256": "94441f46767e89e943060f2c3da33b30e9706ae9d06f48d8c989216f8345060a"
   },
   "sections/challenges/challenge_guide.py.txt": {
     "bytes": 5185,
@@ -5606,6 +5606,10 @@
   "sections/challenges/challenge_rewards.py.txt": {
     "bytes": 5720,
     "sha256": "460f09743c32d52f72373414ff7ca34d20621b2e0040dbe022f5e3791ed77f6f"
+  },
+  "sections/challenges/challenge_scores.py.txt": {
+    "bytes": 11306,
+    "sha256": "011479102d181798cecec0e0fb53081829b7a7f9334f6e0cf8b27d2d2433452c"
   },
   "sections/challenges/challenges-fields.tsv": {
     "bytes": 1771,
@@ -5624,8 +5628,8 @@
     "sha256": "cc1c3a9978b05f3dd2c1f95fa7d84d9232933ecd6eca74ce2ae0c2786f22bd33"
   },
   "sections/challenges/README.md": {
-    "bytes": 2080,
-    "sha256": "aa90534d77f53145ef0bba0767d9af4f7e20f1293014d9e0dec6fe497fbc38ee"
+    "bytes": 3257,
+    "sha256": "5443dab4559f9b4f780ae611aed687e7fdc2be9b740e7112f040120f73a6c4ce"
   },
   "sections/characters/character-fields.tsv": {
     "bytes": 8202,
@@ -5796,8 +5800,8 @@
     "sha256": "a4928a9d053ac4e6c15ab3f806e3c75e31c462a335770e0a4801658c888ff903"
   },
   "sections/format/studio.py.txt": {
-    "bytes": 111315,
-    "sha256": "beff23a9247b0d1d682d2ea2e3eea61e3bfd8141e6a2071bd5522ecbd45e817e"
+    "bytes": 112154,
+    "sha256": "1f059962ca535116d0c891448d5a1653eea046d0fb1e9ca8128e5f49d4e93d78"
   },
   "sections/gangs/GANG-BITFLIPS.md": {
     "bytes": 10296,
@@ -6228,8 +6232,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 102176,
-    "sha256": "17d739db6bd3a531e4e91619c3fc1b606c54d506551a4d9ebf4ac0f9807d2c86"
+    "bytes": 102301,
+    "sha256": "bb72d937f68b30f3f4994177ffb81c6cfbe840033b0620b70ce1a664f11fe939"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 104592,

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Review challenge completions and linked counters across eight categories.
+
 - Preview editable scores and times for four activities and track range reward thresholds.
 
 - Give unheld cards to a character or mark records found without clearing world pickups.
