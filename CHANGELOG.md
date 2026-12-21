@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added cargo layout, item limits, exact consumable evidence and component coverage across six saves.
+
 - Documented fleet maintenance, garage eligibility and two export and Undo checks.
 
 ## 1.0.0 · Local baseline · 2026-12-21
