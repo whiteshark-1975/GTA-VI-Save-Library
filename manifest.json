@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 1727,
-    "sha256": "e77cf740992e28337bf51eee110afc548f0a641bb1e326cb76b35898025f15bf"
+    "bytes": 1802,
+    "sha256": "5c215ddcdcd352ae93ebaffe24351a8d29c2a94534be08efe032185c59cb2fbb"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5804,8 +5804,8 @@
     "sha256": "a4928a9d053ac4e6c15ab3f806e3c75e31c462a335770e0a4801658c888ff903"
   },
   "sections/format/studio.py.txt": {
-    "bytes": 112407,
-    "sha256": "356ac8d486233fbfafe7f72b2abccee3918c2807dfbb44846d6b7cf33649c985"
+    "bytes": 112684,
+    "sha256": "ac30975da62519091f42bc67772676bc084c0200fe37aabdd14c0f67d609f2cd"
   },
   "sections/gangs/GANG-BITFLIPS.md": {
     "bytes": 10296,
@@ -6204,8 +6204,8 @@
     "sha256": "d2e8cf21d53976fd90a7a00e24199329723f5cdb590ad82b49c704296f142caa"
   },
   "sections/robberies/README.md": {
-    "bytes": 1614,
-    "sha256": "1f3032d2e295ff05ea6236177bf517696c5fe7bcc1477c123d94dc92974ffd50"
+    "bytes": 2654,
+    "sha256": "31ffa7707b2e7e738e3d07f3e14ad6a018adf520ed868ba11a19866227173cfb"
   },
   "sections/robberies/records.md": {
     "bytes": 7456,
@@ -6220,8 +6220,8 @@
     "sha256": "f27a6c0adc844b2a7a15bd47cc14660dcb14aa3975d7bf48d5957d5a880d2e85"
   },
   "sections/robberies/robbery_fields.py.txt": {
-    "bytes": 35823,
-    "sha256": "265f3f563e11794cd78986679305f8e19311bdab9a77eb0cecfa1c5f825bd320"
+    "bytes": 39785,
+    "sha256": "fa35fae19451940f6527b9955ad88653ea8d2ddd928da5c14efe035bdf2ed895"
   },
   "sections/stats/additional_stats.py.txt": {
     "bytes": 13446,

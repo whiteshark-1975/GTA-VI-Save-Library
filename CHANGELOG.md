@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Review multiple location flags or set minimum robbery and visit counts.
+
 - Select hideouts and review discovery, loot and clearance separately.
 
 - Compare both of Bret’s deck counters and edit six additional fields for Raul.
