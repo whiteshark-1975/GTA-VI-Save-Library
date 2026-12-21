@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 809,
-    "sha256": "12775340623ad0941d79176d1b0e4ca66d2e8d1a76020e9de6fc22c794a21aac"
+    "bytes": 890,
+    "sha256": "d7b093212d099a747235ba8aff47b112f10d02f6f37e40e4b73de8b027b192e7"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5628,16 +5628,16 @@
     "sha256": "ad05139628cf6ad8b7fb7976a45903ca816aacd4e79c0c75bbe17630778c0b8c"
   },
   "sections/characters/character_fields.py.txt": {
-    "bytes": 55332,
-    "sha256": "a6d7df29b655cf0a78150a5efb59375728541c579774e827ea0872276f4d26c7"
+    "bytes": 60158,
+    "sha256": "3d49c6a5bb12e1690520025e2282cc8443711ccab46405050b1cad1b74266bd4"
   },
   "sections/characters/index.json": {
     "bytes": 1927,
     "sha256": "2edfc5725d07578ad781a14758fae3320c97b0c22b17dff59b5ea1f463ccc03b"
   },
   "sections/characters/README.md": {
-    "bytes": 3369,
-    "sha256": "99ac949bf276559d27ba24cbfe07e20a78ed5f87546c47d3cc968ca4955ca746"
+    "bytes": 4193,
+    "sha256": "a1675f71826ae05546515192a9ce2fe39b9d8a6f8d4cd1c3745c71717c8186ad"
   },
   "sections/clothing/alien_reference.py.txt": {
     "bytes": 29926,

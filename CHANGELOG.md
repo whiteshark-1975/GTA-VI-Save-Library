@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Documented active health, vest amounts and skill targets for both characters.
+
 - Added acquisition, inventory list and equipment usage evidence with exact field types.
 
 - Recorded base and variant grants, owner counts, image coverage and separate discovery tests.
