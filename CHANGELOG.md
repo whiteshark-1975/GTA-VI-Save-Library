@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Choose menu cheats across categories and compare unlocks with saved trackers.
+
 - Review multiple location flags or set minimum robbery and visit counts.
 
 - Select hideouts and review discovery, loot and clearance separately.
