@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Documented standout creation, base counter limits, kit writes and vehicle control coverage on four saves.
+
 - Added cargo layout, item limits, exact consumable evidence and component coverage across six saves.
 
 - Documented fleet maintenance, garage eligibility and two export and Undo checks.
