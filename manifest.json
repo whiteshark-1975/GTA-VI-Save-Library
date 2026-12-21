@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 1883,
-    "sha256": "24fd4d0982da2a92856829ddfb7cf82f7502aab63e22c6f4f21b0220983c80a8"
+    "bytes": 1969,
+    "sha256": "b1a80f3d672e2d385d863174b6038ca34d812dd34fe287b118aaffd632883d23"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -6236,8 +6236,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 103840,
-    "sha256": "5c1404cdc825dce3420e44139804fc54e60d16232555b9a5510124cd4eae5f30"
+    "bytes": 104116,
+    "sha256": "0aa0f929fce9f4bf34f0abd7b23bb8301dd502bbe1ced7b65415e72682b2e716"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 104592,
@@ -6356,8 +6356,8 @@
     "sha256": "fe651b0459137733d02378d3fd2e2f6642503d8d1fe45d88883e61d734d9ffb4"
   },
   "sections/story/README.md": {
-    "bytes": 3321,
-    "sha256": "e4584780a0f5508c20ade3e57e9c9834115e5bf722f0ccc216b97d9aa015c937"
+    "bytes": 4019,
+    "sha256": "b736b6a2f4483eaebb9c2e20190ab08c91ee9d524453585a9922cf565ce4867a"
   },
   "sections/story/story-order.json": {
     "bytes": 1219,

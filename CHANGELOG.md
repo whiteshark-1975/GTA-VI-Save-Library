@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Review replay results by chapter and return to the correct tab for staged changes.
+
 - Choose menu cheats across categories and compare unlocks with saved trackers.
 
 - Review multiple location flags or set minimum robbery and visit counts.
