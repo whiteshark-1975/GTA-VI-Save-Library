@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The Source ID is the first 12 hexadecimal characters of the original SHA-256 digest. It identifies file contents, not a profile. Byte-identical copies share the same ID. Search checks the current save snapshot to prevent stale results from opening in a different session.
+
 - Review replay results by chapter and return to the correct tab for staged changes.
 
 - Choose menu cheats across categories and compare unlocks with saved trackers.

@@ -60,3 +60,7 @@ Work on a copy. Check expected values, rebuild, parse and compare unrelated fiel
 - [savedit__STUNT_RECORD.json](../../generated/named/full/savedit__STUNT_RECORD.json)
 - [savedit__STUNT_RUN_BASES.json](../../generated/named/full/savedit__STUNT_RUN_BASES.json)
 - [world__K.json](../../generated/named/full/world__K.json)
+
+## Distinguish same-name saves and jump to a record
+
+The Source ID is the first 12 hexadecimal characters of the original SHA-256 digest. It identifies file contents, not a profile. Byte-identical copies share the same ID. Search checks the current save snapshot to prevent stale results from opening in a different session.

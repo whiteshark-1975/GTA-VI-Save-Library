@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 1969,
-    "sha256": "b1a80f3d672e2d385d863174b6038ca34d812dd34fe287b118aaffd632883d23"
+    "bytes": 2244,
+    "sha256": "a2178ddbd17c88afbe2f8740f9122c91a0076724c4d114f42d0380e9834ac5fb"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5784,8 +5784,8 @@
     "sha256": "3a1c66886b2587a921a3e4ed08ce0a53b38b8cebb8758943005f6b3652405b0a"
   },
   "sections/format/editor.py.txt": {
-    "bytes": 147801,
-    "sha256": "9b0922dee0d2642df2e60e48f6cecf46ad9677f85ae2298e2e97547ab7013cde"
+    "bytes": 148786,
+    "sha256": "d045fe33760934cad5562e552845a2f2ceee1694b3e4f104115eda98bc38f4f0"
   },
   "sections/format/index.json": {
     "bytes": 1999,
@@ -5800,12 +5800,12 @@
     "sha256": "420773408f2e5910406343e85998080d5530dc7b932eeccb99f6fe56a4c643d6"
   },
   "sections/format/README.md": {
-    "bytes": 3316,
-    "sha256": "a4928a9d053ac4e6c15ab3f806e3c75e31c462a335770e0a4801658c888ff903"
+    "bytes": 3642,
+    "sha256": "acc2fe7cc540d4667b0711ffbc6e6f5e79e4cd307ef27f35025766942ea85370"
   },
   "sections/format/studio.py.txt": {
-    "bytes": 112957,
-    "sha256": "a06ebfa5b433faa9d41814f290665ae51c0ff934754d80f1cf0a6b6932c1767c"
+    "bytes": 114030,
+    "sha256": "c25cb5ae1528ce48a279fa7b1649c777fe1792176b2de8f164cddd48bee4650e"
   },
   "sections/gangs/GANG-BITFLIPS.md": {
     "bytes": 10296,
