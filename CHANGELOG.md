@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Distinguish card collection from pickup evidence. Documented 312 linked sites, 177 sites without a measured link and all 16 cleanup stops.
+
 - Inspect story state and re-offer eligible events. Added a 15-capture worksheet and directional comparison guide.
 
 - Save a reusable 999% Me selection, review skipped choices and preview its effect on a different save.

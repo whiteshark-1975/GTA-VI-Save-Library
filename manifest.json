@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 2626,
-    "sha256": "099844379238398e5a413c679b9445356bee2909f424168d156ede10ca0eb945"
+    "bytes": 2768,
+    "sha256": "e375e7a558c05a8074d522ee38282a31cc53dcaaa75a99cd076151c969054ae6"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5496,8 +5496,8 @@
     "sha256": "9aabbefe9dce18c2767ebceb7dd36d29229793496f421eb4ce6bcd96f3bd72ca"
   },
   "sections/cards/README.md": {
-    "bytes": 1334,
-    "sha256": "601cd9d2d50c987077fef7ca6e4c3a620168402290528a3156b8713df1fb284f"
+    "bytes": 1493,
+    "sha256": "c42d13d0cb1ee52f2b35fc832b0eced5842e4bedfa8f7ea218927c280945fbcc"
   },
   "sections/cards/validation-history/current.json": {
     "bytes": 3719,
@@ -5594,6 +5594,10 @@
   "sections/cards/validation-history/run-22-22af0504c13a2615.tsv": {
     "bytes": 3899,
     "sha256": "22af0504c13a26158fbd4fe38c5464fcba53ff8174312e16b89463b343291532"
+  },
+  "sections/cards/world-pickups.md": {
+    "bytes": 3550,
+    "sha256": "04dbabb45aff0ce925f8bd46437f95902bb8bf975620beae90acc94eff404b6b"
   },
   "sections/challenges/challenge_counters.py.txt": {
     "bytes": 12163,
