@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Compare both of Bret’s deck counters and edit six additional fields for Raul.
+
 - Review challenge completions and linked counters across eight categories.
 
 - Preview editable scores and times for four activities and track range reward thresholds.

@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 1572,
-    "sha256": "81223890f722163c02ba4df02eb8e7e4ad1a038b72be320f5b137ce323368c61"
+    "bytes": 1655,
+    "sha256": "cbf9c5532d34474b3d464cbb9f7957ece5ced7fa3d1a37971414147d14a341f6"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5755,6 +5755,10 @@
     "bytes": 5648,
     "sha256": "b9ae9930aed166dc4fa60ebf6b981c5561fa7a2e0ac8fdd81b7ba7376bedd224"
   },
+  "sections/contacts/contact_progress.py.txt": {
+    "bytes": 4441,
+    "sha256": "9f5c27d5c16d233810b7e7fda1daeb02b25fe0f525b7d6eee6bfd908b818d810"
+  },
   "sections/contacts/contacts-fields.tsv": {
     "bytes": 13195,
     "sha256": "71af75c992a1d580978c00fa600f67f8d4d8b4a31e15d4e6be1258b8eab5cf06"
@@ -5768,8 +5772,8 @@
     "sha256": "ccfcb63e4b345b66ca967a86ab42fe4efa4a4c746a082333c24f759757a97ff8"
   },
   "sections/contacts/README.md": {
-    "bytes": 1828,
-    "sha256": "b17f8fd53bfc8e9ddabfeb2d5fc9df9cb6b7148129f489a5826c88f11b11fe71"
+    "bytes": 2649,
+    "sha256": "b0bb4066ec27111f315dd81c5f0e7ca2b80cf20cefdbc6cd3f115f55708ecd40"
   },
   "sections/fishing/index.json": {
     "bytes": 203,
@@ -5780,8 +5784,8 @@
     "sha256": "3a1c66886b2587a921a3e4ed08ce0a53b38b8cebb8758943005f6b3652405b0a"
   },
   "sections/format/editor.py.txt": {
-    "bytes": 147447,
-    "sha256": "b3d978af51af21ad32d4ba0b852898c1c8ce5b62edd37cd00ddd2e76f13abce2"
+    "bytes": 147801,
+    "sha256": "9b0922dee0d2642df2e60e48f6cecf46ad9677f85ae2298e2e97547ab7013cde"
   },
   "sections/format/index.json": {
     "bytes": 1999,
@@ -5800,8 +5804,8 @@
     "sha256": "a4928a9d053ac4e6c15ab3f806e3c75e31c462a335770e0a4801658c888ff903"
   },
   "sections/format/studio.py.txt": {
-    "bytes": 112154,
-    "sha256": "1f059962ca535116d0c891448d5a1653eea046d0fb1e9ca8128e5f49d4e93d78"
+    "bytes": 112407,
+    "sha256": "356ac8d486233fbfafe7f72b2abccee3918c2807dfbb44846d6b7cf33649c985"
   },
   "sections/gangs/GANG-BITFLIPS.md": {
     "bytes": 10296,
@@ -6232,8 +6236,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 102301,
-    "sha256": "bb72d937f68b30f3f4994177ffb81c6cfbe840033b0620b70ce1a664f11fe939"
+    "bytes": 103341,
+    "sha256": "a9ea040944cdeef7ce93dd9405afd1cbdc00dd30c3b3be7e4969f2fc3c20c960"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 104592,
