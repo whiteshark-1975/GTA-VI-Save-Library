@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Edit fuel and dirt, recognize stock rims and explain trackers. Documented six-save findings and the remaining parking test.
+
 - Transfer one card pickup from matching captures. Documented clock preservation, index checks and the evidence required for a world-only transfer.
 
 - Document the 14 matched card pickup replays. Includes the console-tested Gold Badge result and a mixed-capture counterexample.

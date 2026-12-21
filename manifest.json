@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 3047,
-    "sha256": "1a8d0a435d4121df7f0cbb3faef4947e8c37012f7db190d6939ff19ee35d9faa"
+    "bytes": 3174,
+    "sha256": "40cf80450c6224b7ca45d76cff886720bce3132de42c95a92443f535893591a5"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5892,16 +5892,16 @@
     "sha256": "3f1fdc0cf2c1e831eee490293a3953fe1f1e4784b68671427d7c8571f58e22bb"
   },
   "sections/garage/garage_direct.py.txt": {
-    "bytes": 14773,
-    "sha256": "39958904185bb01a9640e68feffab9ddb1d503900e026b734fa196775735bbe0"
+    "bytes": 16922,
+    "sha256": "abd7900d6dcd0b431a601280c9d84f7e9b909b4901a86b8059f406e77f3a1a41"
   },
   "sections/garage/garage_dubsta.py.txt": {
     "bytes": 9416,
     "sha256": "3ad264b3ab83ed08127b6dda9cbd6b22de76fe0c7cd8330a59ad1e9a9838f6b6"
   },
   "sections/garage/garage_fields.py.txt": {
-    "bytes": 28000,
-    "sha256": "8401de08aeb509746d5bb7a8b4dc2bfda8f8de367911804cabf80f34a4ea5634"
+    "bytes": 29436,
+    "sha256": "1aa06f335393faab848302ad587d525e772f81b791ab3cc6d8f02c9e43f0f79d"
   },
   "sections/garage/garage_livery_references.py.txt": {
     "bytes": 5180,
@@ -5928,8 +5928,8 @@
     "sha256": "92b3b746e7cf09b7d5209ecf0ea7293a004395562abdf9336d3962512624a937"
   },
   "sections/garage/README.md": {
-    "bytes": 14180,
-    "sha256": "5b5087b55c0f88a79093d559246234e470e4bd39f507e63e7aac87c7f6d56011"
+    "bytes": 15624,
+    "sha256": "92951fe03dedba0df8fd808cc1bebaa93fa0f559ebef3ea666131fe3f23b1f0d"
   },
   "sections/garage/studio_garagedata.py.txt": {
     "bytes": 173155,
