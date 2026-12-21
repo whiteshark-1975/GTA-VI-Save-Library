@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Jump to any mapped branch and inspect twelve extra venues with separate visit and robbery counts.
+
 - Search recorded loot across gangs and distinguish saved status, pending edits and historical recovery.
 
 - See Randy and Tyrone’s task states and carry one draft between Bret and Animals.

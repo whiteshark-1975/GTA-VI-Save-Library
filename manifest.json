@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 5726,
-    "sha256": "e68587e9b23f5eecf6212b3f2ef8587f40e065edde6cea4afa9a8db16bb3a4cd"
+    "bytes": 5827,
+    "sha256": "d83aa9e3d09343227d32915769d3d1ea072037517bfa69ab24561bc19ee14c14"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -6224,24 +6224,24 @@
     "sha256": "d2e8cf21d53976fd90a7a00e24199329723f5cdb590ad82b49c704296f142caa"
   },
   "sections/robberies/README.md": {
-    "bytes": 2654,
-    "sha256": "31ffa7707b2e7e738e3d07f3e14ad6a018adf520ed868ba11a19866227173cfb"
+    "bytes": 3498,
+    "sha256": "f2e301831ab070639bf3c3f53b72ac226a57c15b7adac2790756254c2342dcc2"
   },
   "sections/robberies/records.md": {
     "bytes": 7456,
     "sha256": "763035958b2414cb00a24117a35e5b5d24e9b19f68aa40c93b88ca764072c53f"
   },
   "sections/robberies/robberies-fields.tsv": {
-    "bytes": 78919,
-    "sha256": "7bd2ff7bf31bef75b1d437136c929b57dc3f956013fa946b64e8efae29874f2f"
+    "bytes": 82186,
+    "sha256": "89dd0d856320baefa06f552d19a6bcd412746e31c706441f805394e314c1dba7"
   },
   "sections/robberies/ROBBERIES.md": {
     "bytes": 5573,
     "sha256": "f27a6c0adc844b2a7a15bd47cc14660dcb14aa3975d7bf48d5957d5a880d2e85"
   },
   "sections/robberies/robbery_fields.py.txt": {
-    "bytes": 39785,
-    "sha256": "fa35fae19451940f6527b9955ad88653ea8d2ddd928da5c14efe035bdf2ed895"
+    "bytes": 43024,
+    "sha256": "185b6b7586ab5c86a30c14b5bbafb6f40c7fcd775d12b641a7532615cbe8f5af"
   },
   "sections/stats/additional_stats.py.txt": {
     "bytes": 14470,
