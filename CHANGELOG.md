@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Recorded base and variant grants, owner counts, image coverage and separate discovery tests.
+
 - Documented standout creation, base counter limits, kit writes and vehicle control coverage on four saves.
 
 - Added cargo layout, item limits, exact consumable evidence and component coverage across six saves.

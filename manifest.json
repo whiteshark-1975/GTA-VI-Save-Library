@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 623,
-    "sha256": "a1b5b5dc6d60fc7873c64352704e4c5675176784f2454cc5048d1b8b1412b610"
+    "bytes": 719,
+    "sha256": "5c768cc3c13a3ca3eacf5ee153e07cdc8a9d6a596d3d16086231b5781fe34c16"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5988,8 +5988,8 @@
     "sha256": "5e80ff32d05830efdab4fd09b9f26ca3642296a2ac29a88f00069e1f87d725f1"
   },
   "sections/guns/README.md": {
-    "bytes": 5999,
-    "sha256": "3be98a73e74fb2e0c3c41e4eb4eaafc386e8045c86f31a76a95df0cac2cdd359"
+    "bytes": 7367,
+    "sha256": "b5e92c7ae8e6ad315a922a9415577bd1e661a33059a4262dc94532fcb664e9da"
   },
   "sections/guns/variant_fields.py.txt": {
     "bytes": 13985,
