@@ -6236,8 +6236,8 @@
     "sha256": "51e0b49c6a4ef06d0562d4454fce536c2fc7bebe671d9eaa6e99e8685ed6dd9f"
   },
   "sections/stats/category_views.py.txt": {
-    "bytes": 106879,
-    "sha256": "3e4595930fa1fddd396f109da856e422247fcff4a81255b32643f7d825fc83a7"
+    "bytes": 107291,
+    "sha256": "6d4ad9c57bbaa2925318dd3a94870b883ab3d5db630bfe48d9c920f69e9f5099"
   },
   "sections/stats/combat-fields.tsv": {
     "bytes": 104592,
