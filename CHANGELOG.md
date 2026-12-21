@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Inspect story state and re-offer eligible events. Added a 15-capture worksheet and directional comparison guide.
+
 - Save a reusable 999% Me selection, review skipped choices and preview its effect on a different save.
 
 - Save health separates proposed repairs from records needing inspection. Stage individual earned race unlocks or per-character inventory repairs before Apply.

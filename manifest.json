@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 2510,
-    "sha256": "2e553c3462b7019a3cab4faa9046dc20d58b1af945526e39b33429864d2d6bbc"
+    "bytes": 2626,
+    "sha256": "099844379238398e5a413c679b9445356bee2909f424168d156ede10ca0eb945"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -5784,8 +5784,8 @@
     "sha256": "3a1c66886b2587a921a3e4ed08ce0a53b38b8cebb8758943005f6b3652405b0a"
   },
   "sections/format/editor.py.txt": {
-    "bytes": 148786,
-    "sha256": "d045fe33760934cad5562e552845a2f2ceee1694b3e4f104115eda98bc38f4f0"
+    "bytes": 148876,
+    "sha256": "f429ef663573290094284c5378c89b728e1030075778bcf3c234c1f87e5cf566"
   },
   "sections/format/index.json": {
     "bytes": 1999,
@@ -5804,8 +5804,8 @@
     "sha256": "a1c6e663bb339a667a7ca0c31a7c2e778e8a28696df9aec6750030207e788e6f"
   },
   "sections/format/studio.py.txt": {
-    "bytes": 116844,
-    "sha256": "e3a0a2c6622b6571f9a0725705fefdd7c339935af954b3a161a71acfcc8333ef"
+    "bytes": 117340,
+    "sha256": "facb92bf89584f68cf247dee45c976f845abfaeb75c98b3fc32c3cab22a8371e"
   },
   "sections/gangs/GANG-BITFLIPS.md": {
     "bytes": 10296,
@@ -6339,6 +6339,10 @@
     "bytes": 5690,
     "sha256": "de2643eba61c866bd683d5c4d54808f20220f7cb372c9e85b7d2d4ceed1e5636"
   },
+  "sections/story/capture-guide.md": {
+    "bytes": 3668,
+    "sha256": "04f47131385497ef7114367484f9d16674d91ba4b57e9a357dc19ffe2e4e4f10"
+  },
   "sections/story/field-guide.md": {
     "bytes": 1792,
     "sha256": "cefa6c92366d1e74c36b0f5dfd8932e40920fa83de253347e64416e0b9637fa1"
@@ -6346,6 +6350,10 @@
   "sections/story/index.json": {
     "bytes": 2057,
     "sha256": "ff89c0ea8ed414d00d240ba84199eecaeae8377916ad06ce348e6960d99084e0"
+  },
+  "sections/story/mission-captures.tsv": {
+    "bytes": 2216,
+    "sha256": "bd1bf5165e53ed141c239878c11f3beb294ccd1dd9b79c23a5c779f3ecc59077"
   },
   "sections/story/mission-layout-leads.tsv": {
     "bytes": 2603,
@@ -6356,8 +6364,8 @@
     "sha256": "fe651b0459137733d02378d3fd2e2f6642503d8d1fe45d88883e61d734d9ffb4"
   },
   "sections/story/README.md": {
-    "bytes": 4019,
-    "sha256": "b736b6a2f4483eaebb9c2e20190ab08c91ee9d524453585a9922cf565ce4867a"
+    "bytes": 4845,
+    "sha256": "7b6832ed45594bf0eb000bd9f3d961f63ce224b68f2fdc45e2b6961ffc1c0ed8"
   },
   "sections/story/story-order.json": {
     "bytes": 1219,
@@ -6366,6 +6374,14 @@
   "sections/story/story-recap-fields.tsv": {
     "bytes": 61544,
     "sha256": "323ded6dee5bcd9c6ac7e81a4fe3b5d6c354296d7db4219763e331182ccb15b3"
+  },
+  "sections/story/story_capture.py.txt": {
+    "bytes": 6743,
+    "sha256": "6227cca37063f55c16980421c25459541904fb152b5da929e7c34efa375a73a7"
+  },
+  "sections/story/story_events.py.txt": {
+    "bytes": 4459,
+    "sha256": "eb873a7e4926bb2fe67eafafe4af80bc4a7b89b0a22b0167087e6d4967ea0f79"
   },
   "sections/stunts/base-jumps.tsv": {
     "bytes": 3673,
