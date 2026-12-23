@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 9253,
-    "sha256": "13059e3dc5ba43d41dbe415e18886c36b22e227d38c89677a73b9e8086918f11"
+    "bytes": 9373,
+    "sha256": "aa1d1c814c1e8a587f94529a2a92d7cbeacf6190baef66fc9726704b681d9f06"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -5736,8 +5736,8 @@
     "sha256": "cc1c3a9978b05f3dd2c1f95fa7d84d9232933ecd6eca74ce2ae0c2786f22bd33"
   },
   "sections/characters/README.md": {
-    "bytes": 6101,
-    "sha256": "67ceed0dcdd8acb759c1dd737fdb41a169c7c8a4725836dc13c0c4a12d3a6463"
+    "bytes": 6550,
+    "sha256": "d674ae659f8a45d574524c6d128f86e51264c1d5da70e41d6290a29f813b935f"
   },
   "sections/characters/appearance-places.tsv": {
     "bytes": 176110,

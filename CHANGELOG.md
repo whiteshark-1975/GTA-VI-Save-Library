@@ -2,6 +2,8 @@
 
 ## 2026-12-24 - Editor evidence
 
+- Wardrobe includes appearance records in its section metadata and checks untouched saved outfits for both characters.
+
 - Story Recap groups alternative mission records, preserves individual results and separates recorded completions from positive medals.
 
 - Garage separates Big Pine and Salton from standard unlocks. Review parking occupancy and the Key Lento estate flag separately from ownership.
