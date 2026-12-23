@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 7479,
-    "sha256": "3ec0280d1e5dd7880b367eb7f02aaa9308d0cac560ab59bb77b82ec8556352af"
+    "bytes": 7710,
+    "sha256": "5349744f9990d9b1851d415e2b0fdf52e3958ccd5ac8c13edf9189df56e001d1"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -1012,8 +1012,8 @@
     "sha256": "0937de5cf1c9c39bbd78bb976908997b8a3468fd774dcc647a337dc7b366615d"
   },
   "generated/hashes-and-pairings.tsv": {
-    "bytes": 225234095,
-    "sha256": "3973cca3ceb6634de354d3957a180aa00c1db03360c3052d5a01b78d972cbc2f"
+    "bytes": 242211586,
+    "sha256": "c211e02444fb92d07b923ebda1b26282049a85ced9b3cd99de3f425dc9327c76"
   },
   "generated/hashmap-07bcec962e7d-additions.tsv": {
     "bytes": 1165690,
@@ -1034,6 +1034,10 @@
   "generated/hashmap-3321bca42d23-additions.tsv": {
     "bytes": 34316,
     "sha256": "4a52126cceeb3ad10bcc86f57ff7cd383f4536c11ee4728086d55aac8b5b830b"
+  },
+  "generated/hashmap-673cae63fb06-additions.tsv": {
+    "bytes": 457161,
+    "sha256": "89f6c0eb21f0173786bee53c339beda33e045c66a5b53f179598c560cff63647"
   },
   "generated/hashmap-8a675f4826cf-additions.tsv": {
     "bytes": 2924829,
@@ -3897,31 +3901,31 @@
   },
   "parts/hashes-and-pairings.tsv.000": {
     "bytes": 41943040,
-    "sha256": "7ff203e5db3e40ef13222119d1c30843c69185a57e84d0fa9e912714861423ad"
+    "sha256": "4385688ecf7fce7c40d85d80de1e5cec8740ba1c1fe5aa5259553b210eebc196"
   },
   "parts/hashes-and-pairings.tsv.001": {
     "bytes": 41943040,
-    "sha256": "d992ad6dba03e599d2ad2a7197499c786982e49d9d1763260e13d40c1fadf5a1"
+    "sha256": "055732673e944b38150dc9b02b33b395f1011e8015bad456b32005f0776a1e3c"
   },
   "parts/hashes-and-pairings.tsv.002": {
     "bytes": 41943040,
-    "sha256": "21a2024156a4c119db0ada814323bfedd8bb949ed5469491e07d48ac165e5a78"
+    "sha256": "77dd8c2f11f1f245dc8809704755cb7bf59f50ca30906c3779685ec8fd3b1ded"
   },
   "parts/hashes-and-pairings.tsv.003": {
     "bytes": 41943040,
-    "sha256": "c3a7695278a6cccbd5edcc1e37650f7138c5bee8de2430536a8d7cad1e4ef390"
+    "sha256": "af5dc9efb1559d20be893563efb2798b3a28f90b80e4733698f77ff617037257"
   },
   "parts/hashes-and-pairings.tsv.004": {
     "bytes": 41943040,
-    "sha256": "0caf4e6c0e96ec200babbce4074513b2d509048f5711e0ef9cd23b3166c49efe"
+    "sha256": "30e6ef7b0589c61b4e597cc4d8e7f0c52e3770f6dde16fd95c81d03ba7836b69"
   },
   "parts/hashes-and-pairings.tsv.005": {
-    "bytes": 15518895,
-    "sha256": "f744daf92bc5c84c673d297197202e1596281c8553b92eb8fe0ab2630f0422e3"
+    "bytes": 32496386,
+    "sha256": "ade777310faae0caae8f8f45b623bac56984e3b61c872e5b0c255e89f9b9d06b"
   },
   "parts.json": {
     "bytes": 409,
-    "sha256": "d93ed62139844ba4fc2ef202a677d1c42fcaf24baff7926a6e65f9a138354170"
+    "sha256": "e94f6822d561e197d7ba10ff0ec9464d37b8995909685645fecc81ec75ecd0b9"
   },
   "README.md": {
     "bytes": 2315,
@@ -5019,6 +5023,10 @@
     "bytes": 194236,
     "sha256": "f8b1abe8fb464d6db84a0925f6e1b267d0c09c659edfe45c11c587df029df288"
   },
+  "sections/cards/locations/card-vice-city-flamingos-020.webp": {
+    "bytes": 42230,
+    "sha256": "f1f981cdf37a0bafb59084afcc64a29c6bf8d71aec08d78d8e86c0a2c9e9f832"
+  },
   "sections/cards/locations/card-vice-city-flamingos-021.webp": {
     "bytes": 168524,
     "sha256": "6d52f40da1193c9f00e6b2b4c635689a5492fa504f11cf421c3a6e21e9eef6a3"
@@ -5511,6 +5519,10 @@
     "bytes": 670,
     "sha256": "036e4cbc37369bdc5e2b8523e9f1d721b3d3cc55ad6570d6ae85a4c0694d285a"
   },
+  "sections/cards/locations/mario-rugama-deep-red-ladder.png": {
+    "bytes": 824940,
+    "sha256": "3bef4dd4692e062d21c93149c47e0f6920f75c62f83ff30dac26560a87a4378a"
+  },
   "sections/cards/locations/README.md": {
     "bytes": 129953,
     "sha256": "1ed16b0d64c972b01e74866190e44d8523b0294a34ddb49204fea8002a0ce401"
@@ -5522,6 +5534,10 @@
   "sections/cards/validation-history/current.json": {
     "bytes": 4116,
     "sha256": "f9007b9e3758baed763d898e7c967cf71d633ff51abc7d038f60e0c3322ef206"
+  },
+  "sections/cards/validation-history/results-c06cbe5129ee372f.json": {
+    "bytes": 39541,
+    "sha256": "c06cbe5129ee372f127c232dd67601f90f1ae54f43b1d411450b8c2fd940fd04"
   },
   "sections/cards/validation-history/results-f279c7039fc73c41.json": {
     "bytes": 35575,
@@ -5614,6 +5630,18 @@
   "sections/cards/validation-history/run-22-22af0504c13a2615.tsv": {
     "bytes": 3899,
     "sha256": "22af0504c13a26158fbd4fe38c5464fcba53ff8174312e16b89463b343291532"
+  },
+  "sections/cards/validation-history/run-23-556d732fab157003.tsv": {
+    "bytes": 3695,
+    "sha256": "556d732fab1570039132742d7cf41e35f57718308975abe2fb0130e93860cb1c"
+  },
+  "sections/cards/validation-history/run-24-492863ed8442e692.tsv": {
+    "bytes": 3929,
+    "sha256": "492863ed8442e692599c89e4f6d486e98692bf3b120fff5453118aa6c8d79d96"
+  },
+  "sections/cards/validation-history/run-25-5aeaf626531ea1b0.tsv": {
+    "bytes": 1310,
+    "sha256": "5aeaf626531ea1b0b224e507c4e289feb4f51ca2cb856a49b073ba091345235f"
   },
   "sections/cards/world-pickups.md": {
     "bytes": 6878,
@@ -6064,20 +6092,20 @@
     "sha256": "d9c68f6d6ca467477ce3f07a7765d88704da087df80228dfdb5d9959b3077e1d"
   },
   "sections/hashes/index.json": {
-    "bytes": 1940,
-    "sha256": "4610d605151679fa5af20976ee8c3b3be932694fcb36fd657c0ea6614289385e"
+    "bytes": 1992,
+    "sha256": "891894638422ab56bfddb13001959e3c2f25651d21bbedd3920639335d447315"
   },
   "sections/hashes/lookup.md": {
-    "bytes": 3053,
-    "sha256": "5a5c6a7a78969024a10e95f731344999912eae7c1bd1fb5b5093d69839ad0daa"
+    "bytes": 3670,
+    "sha256": "18cc5f922daa25f13f011a8a3bd51073465cb3daa3674f7fbdd502d6d67873dc"
   },
   "sections/hashes/PAIRED-HASHES.md": {
     "bytes": 762,
     "sha256": "17e3d2033bfb7e7d4e9aa3413e1c21efbfa9aa31988d5b27281179ec94128c20"
   },
   "sections/hashes/README.md": {
-    "bytes": 3302,
-    "sha256": "f4575547d18854caa8ba82f6020ffc069056330e1293e04713997e8b05f7c531"
+    "bytes": 3639,
+    "sha256": "ecd497ddd0d4238830eae64e69561f193d4cd5d6405d1f2976efd0c8867d06fc"
   },
   "sections/hashes/research-progress.md": {
     "bytes": 4705,
@@ -6530,29 +6558,5 @@
   "VERSION": {
     "bytes": 6,
     "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
-  },
-  "sections/cards/locations/card-vice-city-flamingos-020.webp": {
-    "bytes": 42230,
-    "sha256": "f1f981cdf37a0bafb59084afcc64a29c6bf8d71aec08d78d8e86c0a2c9e9f832"
-  },
-  "sections/cards/locations/mario-rugama-deep-red-ladder.png": {
-    "bytes": 824940,
-    "sha256": "3bef4dd4692e062d21c93149c47e0f6920f75c62f83ff30dac26560a87a4378a"
-  },
-  "sections/cards/validation-history/results-c06cbe5129ee372f.json": {
-    "bytes": 39541,
-    "sha256": "c06cbe5129ee372f127c232dd67601f90f1ae54f43b1d411450b8c2fd940fd04"
-  },
-  "sections/cards/validation-history/run-23-556d732fab157003.tsv": {
-    "bytes": 3695,
-    "sha256": "556d732fab1570039132742d7cf41e35f57718308975abe2fb0130e93860cb1c"
-  },
-  "sections/cards/validation-history/run-24-492863ed8442e692.tsv": {
-    "bytes": 3929,
-    "sha256": "492863ed8442e692599c89e4f6d486e98692bf3b120fff5453118aa6c8d79d96"
-  },
-  "sections/cards/validation-history/run-25-5aeaf626531ea1b0.tsv": {
-    "bytes": 1310,
-    "sha256": "5aeaf626531ea1b0b224e507c4e289feb4f51ca2cb856a49b073ba091345235f"
   }
 }

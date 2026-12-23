@@ -60,3 +60,9 @@ Skiller supplied Hashmap.txt@2893f9f6acd4. All 577,542 incoming IDs appear in th
 Skiller’s 23 December snapshot (8d6d7291b6a5) contains 605,981 IDs. The combined lookup grew from 607,826 to 609,157 IDs. Of the 1,645 changes, 1,331 are new IDs, 29 cover previously local-only IDs and 285 add display names to existing source entries. All 548 known alternate names remain available.
 
 [Import changes](../../generated/hashmap-8d6d7291b6a5-additions.tsv)
+
+## 23 December 2026 · second import
+
+Skiller’s second 23 December snapshot (673cae63fb06) brings the lookup to 613,769 IDs. Its 610,613 entries add 4,612 new IDs, cover 20 formerly local-only IDs and fill 853 display names. All 548 alternate names are preserved.
+
+[Import changes](../../generated/hashmap-673cae63fb06-additions.tsv)
