@@ -54,3 +54,9 @@ Skiller supplied Hashmap.txt@2893f9f6acd4. All 577,542 incoming IDs appear in th
 - [research-progress.md](research-progress.md)
 - [STANDOUT-PAIRINGS.tsv](STANDOUT-PAIRINGS.tsv)
 - [triaged-names.tsv](triaged-names.tsv)
+
+## 23 December 2026 import
+
+Skiller’s 23 December snapshot (8d6d7291b6a5) contains 605,981 IDs. The combined lookup grew from 607,826 to 609,157 IDs. Of the 1,645 changes, 1,331 are new IDs, 29 cover previously local-only IDs and 285 add display names to existing source entries. All 548 known alternate names remain available.
+
+[Import changes](../../generated/hashmap-8d6d7291b6a5-additions.tsv)

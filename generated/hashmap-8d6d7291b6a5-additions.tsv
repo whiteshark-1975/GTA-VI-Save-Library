@@ -1,0 +1,1646 @@
+﻿ID	Type	Name	Change	DisplayName
+0x014c7c10	JOAAT32.Scoped.Discovery	rob_wait_raul	Display name added	Meeting With Raul
+0x0439f981	JOAAT32.Scoped.Discovery	mtl_escape_finchap_07	Display name added	South Cell Tower
+0x098d243f	JOAAT32.Scoped.Discovery	meditationminigame04	Display name added	Seaside Meditation
+0x0a2fcf76	JOAAT32.Scoped.Discovery	billionairealvinov1	Display name added	Principe Alvino V1
+0x0a446cf9	JOAAT32.Scoped.Discovery	searchdivespotnorth	Display name added	Belpoint Strait
+0x0d37d8c8	JOAAT32.Scoped.Discovery	personalvehiclej	Display name added	Jason's Vehicle
+0x0d89fd07	JOAAT32.Scoped.Discovery	yhotelsqualo	Display name added	Shitzu Squalo
+0x0eefd7ab	JOAAT32.Scoped.Discovery	dealerreward	Display name added	Collect Tyrone's Gift
+0x1138ca67	JOAAT32.Scoped.Discovery	meditationminigame05find	Display name added	Red Rocks Meditation
+0x113e02c9	JOAAT32.Scoped.Discovery	billionairecarbonrs	Display name added	Nagasaki Carbon RS
+0x148db1cf	JOAAT32.Scoped.Discovery	safehousebike	Display name added	Dinka Enduro
+0x15ff9309	JOAAT32.Scoped.Discovery	safehouseboat	Display name added	Bombora S23
+0x17639fd4	JOAAT32.Scoped.Discovery	mtl_escape_finchap_06	Display name added	East Cell Tower
+0x17cda0a8	JOAAT32.Scoped.Discovery	mtl_escape_finchap_05	Display name added	West Cell Tower
+0x1c4349ab	JOAAT32.Scoped.Discovery	meditationminigame05	Display name added	Red Rocks Meditation
+0x1c4b941d	JOAAT32.Scoped.Discovery	billionairefuria	Display name added	Picca Furia
+0x1ed7de6f	JOAAT32.Scoped.Discovery	mechanicvehicles	Display name added	Steal Vehicles for Moses
+0x262295fb	JOAAT32.Scoped.Discovery	rob_wait_brian_call	Display name added	Encrypted Hard Drive
+0x2e0fed44	JOAAT32.Scoped.Discovery	meditationminigame06	Display name added	Jutting Cliff Meditation
+0x2e5ff1f3	JOAAT32.Scoped.Discovery	csc_stu_veh01_4	Display name added	Ocean Beach Parking
+0x33049e46	JOAAT32.Scoped.Discovery	meditationminigame08find	Display name added	Smooth Sand Meditation
+0x372d2995	JOAAT32.Scoped.Discovery	billionairecheetah2	Display name added	Grotti '95 Cheetah
+0x3d96c546	JOAAT32.Scoped.Discovery	billionairecarbonizzare	Display name added	Grotti Carbonizzare
+0x4c7df6fd	JOAAT32.Scoped.Discovery	searchshipwreck4	Display name added	Nuestra Señora Lujuriosa
+0x4f2175c7	JOAAT32.Scoped.Discovery	ban_wait_fin	Display name added	Wait for Raul to Get in Touch
+0x52ad03b1	JOAAT32.Scoped.Discovery	air_call_nate	Display name added	Call Nate
+0x52c636b8	JOAAT32.Scoped.Discovery	meditationminigame01	Display name added	Swamp Meditation
+0x552f9f3e	JOAAT32.Scoped.ScriptAmbientObjective	sellanimal	Display name added	Deliver Hunted Game
+0x599547a1	JOAAT32.Scoped.Discovery	meditationminigame07find	Display name added	Worn Stone Meditation
+0x5a2b9258	JOAAT32.Scoped.Discovery	searchshipwreck3	Display name added	Urca de Cinco Torres
+0x60a1ba5e	JOAAT32.Scoped.Discovery	meditationminigamemain	Display name added	Meditate Around Leonida
+0x64715a0e	JOAAT32.Scoped.Discovery	meditationminigame02	Display name added	Water Wheel Meditation
+0x64c2deb8	JOAAT32.Scoped.Discovery	csc_stu_veh01_1	Display name added	Mastodon Sand Mill
+0x6599a934	JOAAT32.Scoped.Discovery	searchshipwreck2	Display name added	Nuestra Señora de la Noche
+0x662989a7	JOAAT32.Scoped.Discovery	billionairevitello	Display name added	Pegassi Vitello
+0x6f5e00bb	JOAAT32.Scoped.Discovery	billionaireitalirsx	Display name added	Grotti Itali RSX
+0x72acea45	JOAAT32.Scoped.ScriptAmbientObjective	gethaircut	Display name added	Get the Chop
+0x72e6111f	JOAAT32.Scoped.Discovery	billboardspuzzlereward	Display name added	Collect Your Peewees Rewards
+0x73179d99	JOAAT32.Scoped.Discovery	meditationminigame04find	Display name added	Seaside Meditation
+0x76e2c2e7	JOAAT32.Scoped.Discovery	meditationminigame03find	Display name added	Waterfall Meditation
+0x77169692	JOAAT32.Scoped.Discovery	billionairenightblade2	Display name added	Western Nightblade
+0x836a10e6	JOAAT32.Scoped.Discovery	meditationminigame02find	Display name added	Water Wheel Meditation
+0x86e4d4e8	JOAAT32.Scoped.Discovery	searchshipwreckcharter	Display name added	Nuestra Señora del Ocio
+0x8c2424ea	JOAAT32.Scoped.Discovery	billionairewindsor2	Display name added	Buckingham Windsor Drop
+0x8c5e4b4b	JOAAT32.Scoped.Discovery	int_earn_money	Display name added	Earn Money
+0x8d124c2a	JOAAT32.Scoped.Discovery	buildriata	Display name added	Find Riatas
+0x916b0d74	JOAAT32.Scoped.Discovery	buildprojectcars	Display name added	Find Cars for Wyman
+0x91c2cad4	JOAAT32.Scoped.Discovery	buildmamba	Display name added	Find Mamba GTs
+0x93a5b2ec	JOAAT32.Scoped.Discovery	billionaireparagon	Display name added	Ascot Paragon
+0x9ddb9029	JOAAT32.Scoped.Discovery	meditationminigame01find	Display name added	Swamp Meditation
+0xa9bedeed	JOAAT32.Scoped.Discovery	buildkitcar	Display name added	Find Kit Cars
+0xae396d9d	JOAAT32.Scoped.Discovery	meditationminigame07	Display name added	Worn Stone Meditation
+0xb341c48b	JOAAT32.Scoped.Discovery	searchshipwreck5	Display name added	Urca de Santa Sierra
+0xb8ac868a	JOAAT32.Scoped.Discovery	csc_stu_veh01_2	Display name added	Leonida Power and Light
+0xc638c4cf	JOAAT32.Scoped.Discovery	csc_stu_stn_parent	Display name added	AudaCity Stunts
+0xcbc12cb3	JOAAT32.Scoped.Discovery	csc_stu_veh01_5	Display name added	St. Vitus Medical Center
+0xd271b609	JOAAT32.Scoped.Discovery	meditationminigame08	Display name added	Smooth Sand Meditation
+0xd283e361	JOAAT32.Scoped.Discovery	personalvehiclel	Display name added	Lucia's Vehicle
+0xd5836920	JOAAT32.Scoped.Discovery	ft_css_mmges	Display name added	Search for Tree Effigies
+0xd6fcdb62	JOAAT32.Scoped.Discovery	mechanicreward	Display name added	Collect Moses' Gift
+0xe295b9c3	JOAAT32.Scoped.Discovery	meditationminigame06find	Display name added	Jutting Cliff Meditation
+0xe2baed19	JOAAT32.Scoped.Discovery	billionairehelicopter	Display name added	Buckingham Maverick
+0xe344a48c	JOAAT32.Scoped.Discovery	searchshipwreck1	Display name added	Nuestra Señora de la Ética Laxa
+0xe80be548	JOAAT32.Scoped.Discovery	csc_stu_veh01_3	Display name added	Dalton Island Statue
+0xe88f1c14	JOAAT32.Scoped.Discovery	searchdivespotwest	Display name added	Bobcat Dive Site
+0xe8a032bb	JOAAT32.Scoped.Discovery	air_wait_nate_call	Display name added	Nate Will Be In Touch
+0xebf2e1f5	JOAAT32.Scoped.Discovery	air_wait_raul_call	Display name added	Raul's Plan
+0xf2476212	JOAAT32.Scoped.Discovery	buildtransgressor	Display name added	Find Transgressors
+0xf6031c9d	JOAAT32.Scoped.Discovery	mtl_earn_money_2	Display name added	Prepare For Vice City
+0xf77b801c	JOAAT32.Scoped.Discovery	meditationminigame03	Display name added	Waterfall Meditation
+0xf9cb5018	JOAAT32.Scoped.Discovery	billionairethrax	Display name added	Truffade Thrax
+0xfa696c86	JOAAT32.Scoped.Discovery	billionaireboat	Display name added	Clarion
+0x02905077	JOAAT32.Scoped.HunterContact	findhcset7_parent	Display name added	Target Deck: White Fur and Feathers
+0x03254783	JOAAT32.Scoped.StoryEvent	syntheticslabsaltonlockup	Display name added	Salton Lab
+0x086f5b1e	JOAAT32.Scoped.HunterContact	findhcset6_e3_track	Display name added	East Pelican Valley
+0x091ae05f	JOAAT32.Scoped.StoryEvent	syntheticslabrockridgecondo	Display name added	Rockridge Lab
+0x097c1c6b	JOAAT32.Scoped.StoryEvent	syntheticslabrockridgelockup	Display name added	Rockridge Lab
+0x0ae48390	JOAAT32.Scoped.HunterContact	findhcset7_e1_track	Display name added	Foothills
+0x0fec2270	JOAAT32.Scoped.StoryEvent	syntheticslablittlecubacondo	Display name added	Little Cuba Lab
+0x0ff67528	JOAAT32.Scoped.StoryEvent	syntheticslabeastlaperletrailer	Display name added	Destroy Synthetics Lab
+0x10408534	JOAAT32.Scoped.HunterContact	findhcset6_e2_track	Display name added	Abismo Key
+0x106d40bd	JOAAT32.Scoped.HunterContact	findhcset10_e2_track	Display name added	Buckskin Swamp
+0x121ef620	JOAAT32.Scoped.HunterContact	findhcset5_e3_track	Display name added	Gullet Marsh
+0x135c8051	JOAAT32.Scoped.HunterContact	findhcset9_e2_track	Display name added	Tola Bay
+0x14162806	JOAAT32.Scoped.HunterContact	findhcset10_e1_track	Display name added	Lake Leonida
+0x15648c26	JOAAT32.Scoped.HunterContact	findhcset14	Display name added	Snapmatic Coyote
+0x209c39e5	JOAAT32.Scoped.Discovery	meditationminigameoutro	Display name added	Ascent Meditation
+0x217ef147	JOAAT32.Scoped.StoryEvent	tipstealdrugslittlecuba	Display name added	Steal the Acid
+0x241e2999	JOAAT32.Scoped.HunterContact	findhcset15	Display name added	Snapmatic White Fox
+0x2560b647	JOAAT32.Scoped.HunterContact	findhcset9_e1_track	Display name added	North Bobcat Key
+0x2e23d67a	JOAAT32.Scoped.StoryEvent	syntheticslabcentralrockridgelockup	Display name added	Central Rockridge Lab
+0x2f32b584	JOAAT32.Scoped.HunterContact	findhcset6_e1_track	Display name added	South Pelican Valley
+0x33ff3889	JOAAT32.Scoped.HunterContact	findhcset10_parent	Display name added	Target Deck: Musk Glands and Gator Skin
+0x39e1113e	JOAAT32.Scoped.HunterContact	findhcset1_e1_track	Display name added	Abandoned Concrete Plant
+0x3ab5a176	JOAAT32.Scoped.StoryEvent	syntheticslabsouthbalserolockup	Display name added	Balsero Lab
+0x40253df7	JOAAT32.Scoped.StoryEvent	syntheticslabbalserotrailer	Display name added	Balsero Lab
+0x411dd813	JOAAT32.Scoped.HunterContact	findhcset2_e3_track	Display name added	Bonanza
+0x45e2e934	JOAAT32.Scoped.HunterContact	findhcset2_e2_track	Display name added	Adler Creek
+0x480b310b	JOAAT32.Scoped.StoryEvent	syntheticslabsaltoncondo	Display name added	Salton Lab
+0x4876fde5	JOAAT32.Scoped.HunterContact	findhcset8_e2_track	Display name added	Grayson
+0x4a3e2178	JOAAT32.Scoped.HunterContact	findhcset12_e3_track	Display name added	Emerald River
+0x56b7e1ba	JOAAT32.Scoped.StoryEvent	syntheticslabdecorlockup	Display name added	Decor District Lab
+0x58ccf915	JOAAT32.Scoped.HunterContact	findhcset6_parent	Display name added	Target Deck: Crocodile Meat and Cottonmouth Glands
+0x5a4f945e	JOAAT32.Scoped.HunterContact	findhcset4_parent	Display name added	Target Deck: Rattlesnake Venom and an Armadillo Shell
+0x68013ade	JOAAT32.Scoped.HunterContact	findhcset4_e2_track	Display name added	Central West
+0x686071ad	JOAAT32.Scoped.HunterContact	findhcset5_e2_track	Display name added	North Kelly County
+0x6fd436c1	JOAAT32.Scoped.StoryEvent	syntheticslabnorthcrosstowncondo	Display name added	Crosstown Lab
+0x77f09082	JOAAT32.Scoped.HunterContact	findhcset4_e1_track	Display name added	Kelly River
+0x78bbbfa1	JOAAT32.Scoped.ScriptAmbientObjective	com_smglr_del_parent	Display name added	Pete's Deliveries
+0x7bd41877	JOAAT32.Scoped.HunterContact	findhcset12_e1_track	Display name added	Gullet Marsh
+0x7e622a74	JOAAT32.Scoped.StoryEvent	syntheticslabtequestacondo	Display name added	Tequesta Lab
+0x7ee5e00b	JOAAT32.Scoped.HunterContact	findhcset3_e3_track	Display name added	West Buckskin Swamp
+0x8565561c	JOAAT32.Scoped.StoryEvent	syntheticslabnorthbalserolockup	Display name added	Balsero Lab
+0x88ad3c46	JOAAT32.Scoped.HunterContact	findhcset5_parent	Display name added	Target Deck: Black Fur and Predator Glands
+0x89400cf0	JOAAT32.Scoped.HunterContact	findhcset10_e3_track	Display name added	Kelly River
+0x89b4fdb7	JOAAT32.Scoped.HunterContact	findhcset5_e1_track	Display name added	Big Pine
+0x8c7d54d3	JOAAT32.Scoped.HunterContact	findhcset1_e3_track	Display name added	Mount Kalaga National Park
+0x8f059c6c	JOAAT32.Scoped.HunterContact	findhclegendary_buck_hint	Display name added	Snapmatic Buck
+0x95463fc5	JOAAT32.Scoped.HunterContact	findhcset2_parent	Display name added	Target Deck: Hog Endocrine Glands
+0x9549652c	JOAAT32.Scoped.HunterContact	findhcset9_parent	Display name added	Target Deck: Turtle Shells and Iguana Genes
+0x9bcd4a94	JOAAT32.Scoped.HunterContact	findhcset12_e2_track	Display name added	Pelican River
+0x9f66e473	JOAAT32.Scoped.StoryEvent	syntheticslabeastrockridgecondo	Display name added	Rockridge Lab
+0xa1eb7c68	JOAAT32.Scoped.HunterContact	findhclegendary_bear_hint	Display name added	Snapmatic Black Bear
+0xa22b4d99	JOAAT32.Scoped.HunterContact	findhcset3_e1_track	Display name added	East Buckskin Swamp
+0xaeb2b8db	JOAAT32.Scoped.HunterContact	findhcset12_parent	Display name added	Target Deck: Rare Pelts and Rarer Glands
+0xb9ba4475	JOAAT32.Scoped.HunterContact	findhcset8_e3_track	Display name added	Millport
+0xc2343101	JOAAT32.Scoped.StoryEvent	syntheticslabwestlaperletrailer	Display name added	La Perle Lab
+0xc7a6b488	JOAAT32.Scoped.HunterContact	findhcset3_e2_track	Display name added	Pelican Valley
+0xc7f145b7	JOAAT32.Scoped.HunterContact	findhcset8_parent	Display name added	Target Deck: Boar Meat and Bear Meat
+0xc8ba9f48	JOAAT32.Scoped.StoryEvent	syntheticslabvicecitylockup	Display name added	Vice City Lab
+0xcb5f0cbb	JOAAT32.Scoped.HunterContact	findhclegendary_swampgator_hint	Display name added	Snapmatic Swamp Alligator
+0xcb8809cb	JOAAT32.Scoped.HunterContact	findhcset11_e1_track	Display name added	Abismo Key
+0xcd211559	JOAAT32.Scoped.StoryEvent	syntheticslabcrosstowncondo	Display name added	Crosstown Lab
+0xcefc4c5f	JOAAT32.Scoped.HunterContact	findhclegendary_croc_hint	Display name added	Snapmatic Crocodile
+0xd17c8985	JOAAT32.Scoped.HunterContact	findhcset8_e1_track	Display name added	Gellhorn
+0xd1e62764	JOAAT32.Scoped.HunterContact	findhcset11_e2_track	Display name added	Corsair Key
+0xd560f111	JOAAT32.Scoped.HunterContact	findhcset11_e3_track	Display name added	Hamlet
+0xd5dace3b	JOAAT32.Scoped.HunterContact	findhcset3_parent	Display name added	Target Deck: Cane Toad Venom Glands
+0xd96bef2a	JOAAT32.Scoped.StoryEvent	tipstealdrugssouthside	Display name added	Steal the Cocaine
+0xda0a8ffc	JOAAT32.Scoped.HunterContact	findhcset4_e3_track	Display name added	East Kelly County
+0xda52f942	JOAAT32.Scoped.HunterContact	findhclegendary_golfgator_hint	Display name added	Snapmatic Golf Course Alligator
+0xe144e151	JOAAT32.Scoped.HunterContact	findhcset11_parent	Display name added	Target Deck: Iguana Glands and Turtle Meat
+0xe2abde0f	JOAAT32.Scoped.HunterContact	findhcset1_e2_track	Display name added	Kalaga River
+0xe3a0dd4c	JOAAT32.Scoped.StoryEvent	syntheticslabvicedaletrailer	Display name added	Vice-Dale Lab
+0xe3afbe47	JOAAT32.Scoped.HunterContact	findhcset9_e3_track	Display name added	Bobcat Creek
+0xe48d057c	JOAAT32.Scoped.HunterContact	findhclegendary_boar_hint	Display name added	Snapmatic Wild Boar
+0xe6f825a6	JOAAT32.Scoped.StoryEvent	syntheticslabnorthcrosstownlockup	Display name added	Crosstown Lab
+0xe7f7fd6d	JOAAT32.Scoped.HunterContact	findhcset2_e1_track	Display name added	Mount Kalaga National Park
+0xecff3602	JOAAT32.Scoped.HunterContact	findhcset7_e3_track	Display name added	Kelly River
+0xf0399f7a	JOAAT32.Scoped.StoryEvent	tipstealdrugsoceanbeach	Display name added	Steal the Ecstasy
+0xf2045e41	JOAAT32.Scoped.HunterContact	findhcset1_parent	Display name added	Target Deck: Adrenal Glands and Venison
+0xf71397dc	JOAAT32.Scoped.StoryEvent	syntheticslabcentralcrosstownlockup	Display name added	Crosstown Lab
+0xf80b7142	JOAAT32.Scoped.HunterContact	findhcset7_e2_track	Display name added	North Kelly County
+0xffba60d2	JOAAT32.Scoped.HunterContact	findhcset13	Display name added	Snapmatic Panther
+0x05e84bf3	JOAAT32.Scoped.Discovery	mechanicvehicletipclubhouse	Display name added	Western Nightblade
+0x8729196d	JOAAT32.Scoped.Discovery	mechanicvehicletipbarkingdog	Display name added	Annis Hellion
+0xb9c704b2	JOAAT32.Scoped.Discovery	mechanicvehicletipswamprace	Display name added	BF Bandito
+0xc655f1b7	JOAAT32.Scoped.Discovery	mechanicvehicletiphousegarage	Display name added	Declasse Yosemite 1500
+0xc7a4a8c4	JOAAT32.Scoped.Discovery	mechanicvehicletipstoragelockups	Display name added	Karin Futo
+0xca1dae2d	JOAAT32.Scoped.Discovery	bankheistsetuppolicedistraction	Display name added	Hidden Charges
+0xcc55096c	JOAAT32.Scoped.Discovery	mechanicvehicletipgoodguy	Display name added	Declasse Vamos
+0x1e92251a	JOAAT32.Scoped.AmbientObjective	sellgenstore	Display name added	Hit Kingpin Bowling
+0x381a4ecf	JOAAT32.Scoped.AmbientObjective	briantipsalvagedrugs	Display name added	Donnie's Lost Drugs
+0x583727df	JOAAT32.Scoped.AmbientObjective	cubanatmtips	Display name added	Yasmani's ATM Jobs
+0x873335fd	JOAAT32.Scoped.AmbientObjective	dunkdrugtips	Display name added	Dunk's Robbery Tips
+0xc1c831b6	JOAAT32.Scoped.AmbientObjective	cubanatmtiptequesta	Display name added	Rob the Megamart ATM
+0xc51d119d	JOAAT32.Scoped.AmbientObjective	cubanatmtipbalsero	Display name added	Rob the Casino ATM
+0xc947d8fb	JOAAT32.Scoped.AmbientObjective	tyronedrugtips	Display name added	Tyrone's Robbery Tips
+0xced3fece	JOAAT32.Scoped.AmbientObjective	cubansellitems	Display name added	Sell Jewelry to Yasmani
+0xdfa27b73	JOAAT32.Scoped.AmbientObjective	mechanicsellfirstvehicle	Display name added	Sell a Vehicle to Moses
+0xe6a95b8d	JOAAT32.Scoped.AmbientObjective	cubanatmtipcrosstown	Display name added	Rob the Xero Gas ATM
+0xfc713ce7	JOAAT32.Scoped.AmbientObjective	showroomexportlist	Display name added	Randy's Wish List
+0x0a8dc277	JOAAT32.Scoped.AmbientObjective	luciagetnewclothes	Display name added	How Do I Look?
+0x0ad0eaab	JOAAT32.Scoped.AmbientObjective	destroysyntheticslabs	Display name added	Take Out Kitty Litter
+0x0d1f3bb2	JOAAT32.Scoped.AmbientObjective	showroomcartipcartheftring	Display name added	Steal the Coquette D10
+0x1a82f38d	JOAAT32.Scoped.AmbientObjective	showroomcartipaircraftgarage	Display name added	Ascot Paragon
+0x1e386bf3	JOAAT32.Scoped.AmbientObjective	showroomexportlistitalirsx	Display name added	Grotti Itali RSX
+0x1e7cf2cd	JOAAT32.Scoped.AmbientObjective	showroomcartipestate	Display name added	Piccia Furia
+0x1f619513	JOAAT32.Scoped.AmbientObjective	showroomexportlistgauntlet4	Display name added	Bravado Gauntlet Hellfire
+0x2867b0b8	JOAAT32.Scoped.Discovery	ant_call_halifax2	Display name added	Statue Appraisal
+0x2a08cd77	JOAAT32.Scoped.AmbientObjective	returnshipwreck002items	Display name added	Return Nuestra Señora de la Noche Items
+0x2d34b0c8	JOAAT32.Scoped.Discovery	csc_stu_fstnt_jason_only	Display name added	Meet the AudaCity Engineer
+0x39fa9c60	JOAAT32.Scoped.Discovery	pay_abe_first	Display name added	Pay Abe's Fee
+0x44531107	JOAAT32.Scoped.AmbientObjective	showroomexportlistjubilee	Display name added	Buckingham Jubilee
+0x5388ced9	JOAAT32.Scoped.AmbientObjective	returnshipwreck003items	Display name added	Return Urca de Cinco Torres Items
+0x5683b21c	JOAAT32.Scoped.Discovery	css_mmghh_helicopter_hunt_l	Display name added	Help Kirk Find Mr. Mangrove
+0x5bcc93ee	JOAAT32.Scoped.AmbientObjective	showroomexportlistgrowler	Display name added	Pfister Growler
+0x5c964afd	JOAAT32.Scoped.AmbientObjective	showroomexportlistdubsta	Display name added	Benefactor Dubsta
+0x5e11feed	JOAAT32.Scoped.AmbientObjective	luciagetgun	Display name added	Pick Up a Gun
+0x63fbdba0	JOAAT32.Scoped.AmbientObjective	showroomexportlisttempesta	Display name added	Pegassi Tempesta
+0x6494f783	JOAAT32.Scoped.AmbientObjective	showroomexportlistthrax	Display name added	Truffade Thrax
+0x6c1c74f9	JOAAT32.Scoped.AmbientObjective	showroomexportlistfuria	Display name added	Piccia Furia
+0x6f54bf34	JOAAT32.Scoped.AmbientObjective	tipstealdrugsdrugden	Display name added	Scattered Pines
+0x6fe4e474	JOAAT32.Scoped.AmbientObjective	showroomexportlistvitello	Display name added	Pegassi Vitello
+0x779dd79b	JOAAT32.Scoped.AmbientObjective	recoverdropdrugtipbeach	Display name added	Search the Recreation Area
+0x78221f81	JOAAT32.Scoped.AmbientObjective	showroomexportlistbanshee	Display name added	Bravado Banshee
+0x795a52f3	JOAAT32.Scoped.AmbientObjective	showroomexportlisttoros	Display name added	Pegassi Toros
+0x7b152b0e	JOAAT32.Scoped.AmbientObjective	returndivespotwestitems	Display name added	Return Bobcat Dive Site Items
+0x8138ce63	JOAAT32.Scoped.AmbientObjective	showroomexportlistparagon	Display name added	Ascot Paragon
+0x83598d66	JOAAT32.Scoped.Discovery	ie_glocn_hotel_followup	Display name added	Attend Eddie Acosta's Party
+0x8913a1db	JOAAT32.Scoped.AmbientObjective	recoverdropdrugtipairboat	Display name added	Search the Burned Houses
+0x8da04fdf	JOAAT32.Scoped.Discovery	com_smglr_del_gh	Display name added	Deliver Packages
+0xa486f097	JOAAT32.Scoped.AmbientObjective	showroomexportlistballer8	Display name added	Gallivanter Baller ST-D
+0xab1b9db3	JOAAT32.Scoped.Discovery	csc_stu_fstnt_lucia_only	Display name added	Meet the AudaCity Engineer
+0xacaa21ee	JOAAT32.Scoped.Discovery	pay_abe_second	Display name added	Pay Abe's Fee
+0xaeea021d	JOAAT32.Scoped.AmbientObjective	searchdivesites1	Display name added	Search the Dive Sites
+0xb6d29f24	JOAAT32.Scoped.Discovery	dealersummon	Display name added	Tyrone's Courier
+0xb71da82f	JOAAT32.Scoped.AmbientObjective	returnshipwreck004items	Display name added	Return Nuestra Señora Lujuriosa Items
+0xbb0ffb33	JOAAT32.Scoped.Discovery	css_mmghh_helicopter_hunt_j	Display name added	Help Kirk Find Mr. Mangrove
+0xc91f1802	JOAAT32.Scoped.AmbientObjective	returndivespotnorthitems	Display name added	Return Belpoint Strait Items
+0xcc05398b	JOAAT32.Scoped.AmbientObjective	showroomexportlistjugular	Display name added	Ocelot Jugular
+0xcf994383	JOAAT32.Scoped.AmbientObjective	searchdivesites3	Display name added	Search the Dive Sites
+0xd313bfa1	JOAAT32.Scoped.AmbientObjective	returnshipwreck005items	Display name added	Return Urca de Santa Sierra Items
+0xdc4b4571	JOAAT32.Scoped.AmbientObjective	showroomexportlistinfernus2	Display name added	Pegassi Infernus
+0xdf26986d	JOAAT32.Scoped.AmbientObjective	underwaterresearchfacility	Display name added	Locate Underwater Meteorite
+0xe01768b1	JOAAT32.Scoped.AmbientObjective	returnshipwreck001items	Display name added	Return Nuestra Señora de la Ética Laxa Items
+0xe2665bed	JOAAT32.Scoped.AmbientObjective	showroomexportlistwindsor2	Display name added	Buckingham Windsor Drop
+0xe4ef6e2f	JOAAT32.Scoped.AmbientObjective	searchdivesites2	Display name added	Search the Dive Sites
+0xf518f032	JOAAT32.Scoped.Discovery	csc_eco_frack_jason_or_lucia	Display name added	Shut Down the Fracking Site
+0xfe519aab	JOAAT32.Scoped.AmbientObjective	recoverdroptipbuggy	Display name added	Search Thorpe Adventures
+0xffc7f852	JOAAT32.Scoped.AmbientObjective	showroomcartiptallalokoresort	Display name added	Pegassi Tempesta
+0x0a37f1b9	JOAAT32.Scoped.AmbientObjective	snapmaticartpuzzle04	Display name added	Privatized Pains Socialized Gains
+0x19c96cdc	JOAAT32.Scoped.AmbientObjective	cubanrobberytipdowntownjewelrystore	Display name added	Hit Richardson Jewelry
+0x1a132d06	JOAAT32.Scoped.AmbientObjective	busybodyneighbourrum	Display name added	Get Shirley's Rum
+0x290e33a6	JOAAT32.Scoped.AmbientObjective	cubanrobberytipjewelrysearchshorelinemarket	Display name added	Steal the Covgari Plate Chain
+0x2c884baf	JOAAT32.Scoped.AmbientObjective	cubanrobberytippeacockbayjewelrystore	Display name added	Hit Donovan Banks & Co.
+0x3d64d46a	JOAAT32.Scoped.AmbientObjective	cubansellitemgoldwatch	Display name added	Sell the Crowex Watch
+0x46951099	JOAAT32.Scoped.AmbientObjective	cubanrobberytipicegem	Display name added	Yasmani's Necklace Job
+0x4ff06eed	JOAAT32.Scoped.AmbientObjective	cubansellitemrubynecklace2	Display name added	Sell the Fuego Necklace
+0x5cfad5eb	JOAAT32.Scoped.AmbientObjective	cubanrobberytipobrr	Display name added	Yasmani's Watch Job
+0x67ea0c41	JOAAT32.Scoped.AmbientObjective	snapmaticartpuzzlereward	Display name added	Collect 1010's Reward
+0x7491d8e1	JOAAT32.Scoped.AmbientObjective	cubanrobberytipjewelrysearchrockridge	Display name added	Steal the Gold Blammer
+0x7606c959	JOAAT32.Scoped.AmbientObjective	snapmaticartpuzzle01	Display name added	Loophole Architecture
+0x822e57a2	JOAAT32.Scoped.AmbientObjective	cubanrobpaydayloans	Display name added	Yasmani's Payday Loans Jobs
+0x89a7e3fa	JOAAT32.Scoped.AmbientObjective	cubanrobberytipoceanbeachjewelrystore	Display name added	Hit Casa de Empeño
+0x8bc5133b	JOAAT32.Scoped.AmbientObjective	cubanrobberytippaydayloansouthside	Display name added	Hit Payday Loans Store - Southside
+0x96765f4b	JOAAT32.Scoped.AmbientObjective	cubansellitemsapphirering	Display name added	Sell the Vangelico Ring
+0xa840adcc	JOAAT32.Scoped.AmbientObjective	snapmaticartpuzzle02	Display name added	Compliance Theater
+0xb85c52a4	JOAAT32.Scoped.AmbientObjective	snapmaticartpuzzle	Display name added	Find 1010's Murals
+0xbeee5b27	JOAAT32.Scoped.AmbientObjective	snapmaticartpuzzle05	Display name added	You Signed The Terms & Conditions
+0xc1805a52	JOAAT32.Scoped.AmbientObjective	cubanrobberytippaydayloanrockridge	Display name added	Hit Payday Loans Store - Rockridge
+0xc834c95a	JOAAT32.Scoped.AmbientObjective	mechanicvehicletipstealfirstcar	Display name added	Steal the Crawler for Moses
+0xc83c8454	JOAAT32.Scoped.AmbientObjective	cubanrobjewelrystores	Display name added	Yasmani's Jewelry Jobs
+0xcaa30a1e	JOAAT32.Scoped.AmbientObjective	trysellcollectiblecard	Display name added	Pawn a Collectible Card
+0xd6b633ab	JOAAT32.Scoped.AmbientObjective	busybodyneighbourscooter	Display name added	Steal the Scooter
+0xda61120c	JOAAT32.Scoped.AmbientObjective	snapmaticartpuzzle03	Display name added	Extraction Service
+0xebc96712	JOAAT32.Scoped.AmbientObjective	cubanrobberytipjewelrysearchwaningsands	Display name added	Steal the Vangelico Ring
+0xed1441f7	JOAAT32.Scoped.AmbientObjective	cubanrobberytipjewelrysearchdecordistrict	Display name added	Steal the Crowex Watch
+0xf02a3848	JOAAT32.Scoped.AmbientObjective	cubansellitemriflenecklace	Display name added	Sell the Gold Blammer
+0xf7806a93	JOAAT32.Scoped.AmbientObjective	deliversafehousegroceries	Display name added	Drop Off Groceries
+0xff4b8007	JOAAT32.Scoped.AmbientObjective	cubansellitemgoldwatch2	Display name added	Sell the Novak Watch
+0x2c636350	JOAAT32.Scoped.AmbientObjective	returncharterdoubloononepile	Display name added	Return Nuestra Señora del Ocio Items
+0x31263507	JOAAT32.Scoped.AmbientObjective	luciatutorialmeditation02ao	Display name added	Learn to Meditate Together
+0x3b109e57	JOAAT32.Scoped.AmbientObjective	missingtouristssubmergedvictim	Display name added	Tree Photo
+0x4af76bca	JOAAT32.Scoped.AmbientObjective	dancermystery02storageunit	Display name added	Find Vanessa's Gift
+0x57079dae	JOAAT32.Scoped.AmbientObjective	showroomcartipsunrisepremiumautos	Display name added	Bravado Banshee
+0x5e14f15d	JOAAT32.Scoped.AmbientObjective	freeroampartnerpawnrobbery2	Display name added	Hit Buck's Pawn Shop
+0x5e20ff85	JOAAT32.Scoped.AmbientObjective	utilitymarkingspuzzlemeetnoflusher	Display name added	Meet with CantCloneThis89
+0x610ac10e	JOAAT32.Scoped.AmbientObjective	utilitymarkingspuzzlefindremainingmarkings	Display name added	Vice Beach Utility Markings
+0x666760c3	JOAAT32.Scoped.AmbientObjective	tipfriendlostpackage	Display name added	Search Pelican Valley
+0x7304820e	JOAAT32.Scoped.AmbientObjective	returncharterdoubloonsingleandonepile	Display name added	Return Nuestra Señora del Ocio Items
+0x88632bb4	JOAAT32.Scoped.AmbientObjective	missingtouriststrailervictim	Display name added	Trailer Park Photo
+0x897e7590	JOAAT32.Scoped.AmbientObjective	cubanrequestworkfirsttime	Display name added	Speak to Yasmani for Work
+0x8d988d0c	JOAAT32.Scoped.AmbientObjective	freeroampartnerjewelryrobbery	Display name added	Hit Avery Pawn
+0x9112e319	JOAAT32.Scoped.HunterContact	findhclegendary_ambientparent	Display name added	Snapmatic Animals
+0x92cecf8d	JOAAT32.Scoped.AmbientObjective	missingtouristsjunkyardvictim	Display name added	Junkyard Photo
+0x98e8a73a	JOAAT32.Scoped.AmbientObjective	returncharterdoubloonsingle	Display name added	Return Nuestra Señora del Ocio Items
+0xad8c8a22	JOAAT32.Scoped.AmbientObjective	postclubmeetnewwheels	Display name added	Get Your Wheels
+0xda49a21c	JOAAT32.Scoped.AmbientObjective	bigwarpresidentialbunkerexplore	Display name added	Explore the Bunker
+0xe33d3464	JOAAT32.Scoped.AmbientObjective	missingtouristsinvestigatetrophyroomphotos	Display name added	Investigate the Photos
+0xe39be3a9	JOAAT32.Scoped.AmbientObjective	bigwarsecrethatchexplore	Display name added	Explore the Underground Facility
+0x0ac6ee7f	JOAAT32.Scoped.AmbientObjective	ao_big_fish5	Display name added	Catch a Bigger Fish
+0x19a16c3e	JOAAT32.Scoped.AmbientObjective	ao_big_fish	Display name added	Catch a Bigger Fish
+0x21069d86	JOAAT32.Scoped.AmbientObjective	tipstealdrugsemeraldsprings_ao	Display name added	247 Gas Station
+0x289fcf0e	JOAAT32.Scoped.AmbientObjective	cubansellitemdiamondplatechain	Display name added	Sell the Covgari Plate Chain
+0x48cbe5ff	JOAAT32.Scoped.AmbientObjective	exoticcargarage	Display name added	Locate Shipment
+0x50c7efbc	JOAAT32.Scoped.AmbientObjective	tipstealdrugsportgellhorn2_ao	Display name added	Lost Vista
+0x8d2bbaa3	JOAAT32.Scoped.AmbientObjective	mechanicvehicletipnightblade2impoundportgellhorn	Display name added	Western Nightblade
+0x99028af8	JOAAT32.Scoped.AmbientObjective	ao_big_fish4	Display name added	Catch a Bigger Fish
+0xa730a754	JOAAT32.Scoped.AmbientObjective	ao_big_fish3	Display name added	Catch a Bigger Fish
+0xb3b6405f	JOAAT32.Scoped.AmbientObjective	ao_big_fish2	Display name added	Catch a Bigger Fish
+0xb6ceddb4	JOAAT32.Scoped.AmbientObjective	askaboutpainkillers	Display name added	Find Painkillers
+0xf10c61e4	JOAAT32.Scoped.AmbientObjective	tipstealdrugsmotel_ao	Display name added	Starlet Motel
+0x03e164e7	JOAAT32.Scoped.AmbientObjective	stashspecialeditioncar	Display name added	Collect your Grotti Cheetah
+0x5f2ef18a	JOAAT32.Scoped.AmbientObjective	tl_secrearo	Display name added	Pelican Valley Outpost
+0x001334f2	TextLabel32.Discovery		New ID	North Vice Ave - B
+0x001a365d	TextLabel32.Discovery		New ID	SW 3rd St - A
+0x007287f0	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x008f69a6	TextLabel32.Discovery		New ID	North Vice Ave - C
+0x00b89fe3	TextLabel32.Discovery		New ID	NW 6th Ave
+0x0148caff	TextLabel32.Discovery		New ID	Rialto Cswy - I
+0x019de834	TextLabel32.RadioTrack		New ID	Talk Talk - TALK TALK
+0x01b380ad	Content32.WorldEvents.Family	switchscenech2safehousefridgejason	New ID	
+0x01f92a23	TextLabel32.RadioTrack		New ID	Got My Mojo Working - MUDDY WATERS
+0x023d0937	TextLabel32.Discovery		New ID	Palmetto Ave - B
+0x0255e860	TextLabel32.AmbientObjective		Existing ID	Pay Wyman for the Mamba GT
+0x029e790f	TextLabel32.RadioTrack		New ID	Suzuki - FUERZA REGIDA
+0x02b0902b	TextLabel32.RadioTrack		New ID	Pumped Up Kicks - FOSTER THE PEOPLE
+0x02b35812	TextLabel32.Discovery		New ID	El Joven Blvd - B
+0x02c6dcb0	TextLabel32.RadioTrack		New ID	Symphony Of Destruction - MEGADETH
+0x02cae32b	TextLabel32.Discovery		New ID	Y Hotel Rentals
+0x02d9afab	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x02e06f8e	TextLabel32.Discovery		New ID	SW 3rd Ave - A
+0x033caad6	TextLabel32.Discovery		New ID	SW 4th Ave - B
+0x03a5cfd1	TextLabel32.RadioTrack		New ID	Mr. Groove - EUGE GROOVE
+0x03d34685	TextLabel32.RadioTrack		New ID	Words - MISSING PERSONS
+0x04318fe4	TextLabel32.RadioTrack		New ID	Master Of Puppets - METALLICA
+0x04455db3	Content32.InventoryAward	award_collectible_weapon_sniper_heavy_ie_murder_01	New ID	
+0x046ae89c	Content32.WorldEvents.Family	switchscenech3safehousetvlucia	New ID	
+0x04bb8ab9	TextLabel32.RadioTrack		New ID	Whatup - DOMI & JD BECK
+0x04c3615c	TextLabel32.RadioTrack		New ID	We Rock - DIO
+0x059fddd8	TextLabel32.RadioTrack		New ID	DJ Got Us Fallin' In Love - USHER FT. PITBULL
+0x05d25f21	TextLabel32.Discovery		New ID	Northbrook Dr - A
+0x05e43fa4	TextLabel32.RadioTrack		New ID	T' Materiaal - DON MELODY CLUB
+0x05f3a07e	TextLabel32.RadioTrack		New ID	Go Insane - LINDSEY BUCKINGHAM
+0x05fd0fb6	TextLabel32.Discovery		New ID	North Vice Ave - A
+0x0642ac5a	TextLabel32.Discovery		New ID	SW 2nd St - A
+0x07369316	TextLabel32.MapCategory		New ID	Donk Mod Shop
+0x07563f0d	TextLabel32.Discovery		New ID	NE Vice Ct
+0x07e3a635	TextLabel32.Discovery		New ID	Thompson Ave - L
+0x08331b18	TextLabel32.RadioTrack		New ID	STORM I - GENER8ION & YUNG LEAN
+0x083f5b08	TextLabel32.RobberyVenue		New ID	Hamlet Thrift
+0x08405119	TextLabel32.MapEntry		New ID	Country Counterclockwise Route
+0x08442ca5	TextLabel32.RadioTrack		New ID	Stranger In My House - RONNIE MILSAP
+0x088fb526	TextLabel32.Discovery		New ID	Atlantic Ave - N
+0x08c40c3e	TextLabel32.RadioTrack		New ID	Count Up - GUNNA
+0x08e680f7	TextLabel32.RadioTrack		New ID	Time Limit - CASIOPEA
+0x08e87c27	TextLabel32.MapCategory		New ID	Sports Bike Mod Shop
+0x08eb89b3	TextLabel32.RadioTrack		New ID	X - JHAYCO
+0x08fedc02	TextLabel32.RadioTrack		New ID	Imagination - BELOUIS SOME
+0x0938011b	Content32.InventoryAward	award_lure_freshwater_med_001	New ID	
+0x094d84bc	TextLabel32.Discovery		New ID	NE 5th Ave - B
+0x09b0ea9b	TextLabel32.Discovery		New ID	Rialto Cswy - K
+0x09b1fa03	TextLabel32.Discovery		New ID	US-35
+0x0a1bdcde	TextLabel32.Discovery		New ID	Courthouse
+0x0a66b474	TextLabel32.RadioTrack		New ID	Rock the Casbah - THE CLASH
+0x0acb462b	TextLabel32.Discovery		New ID	SW 5th Ave - B
+0x0b1f7971	TextLabel32.RadioTrack		New ID	Sin Dormir - SLOW JAMZ
+0x0ba1166f	JOAAT32.WorldEvents.Name	stripper tip - jason	New ID	
+0x0ba128bc	TextLabel32.RadioTrack		New ID	All da Smoke - FUTURE & YOUNG THUG
+0x0bd0cd6a	TextLabel32.Discovery		New ID	Cicada Ave - C
+0x0c416d8e	TextLabel32.Discovery		New ID	Rialto Cswy - P
+0x0c449d8d	TextLabel32.RadioTrack		New ID	Slow Jam - MIDNIGHT STAR
+0x0c959bcf	TextLabel32.Discovery		New ID	South Vice Ave - H
+0x0cd41327	TextLabel32.RobberyVenue		New ID	Ambrosia Liquors
+0x0d82f689	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x0da0a132	TextLabel32.AmbientObjective		New ID	Explore La Costa Hotel
+0x0db6168e	TextLabel32.Discovery		New ID	Atlantic Ave - L
+0x0db92a53	TextLabel32.Discovery		New ID	NE 5th Ave - F
+0x0de05b49	TextLabel32.RadioTrack		New ID	Dr. Feelgood - MÖTLEY CRÜE
+0x0df7ebac	TextLabel32.MapEntry		New ID	Red Route
+0x0e0fd096	TextLabel32.Discovery		New ID	SW 5th Ave - E
+0x0e981a77	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x0ea656e9	TextLabel32.Discovery		New ID	North Vice Ave - D
+0x0f8eda6f	TextLabel32.Discovery		New ID	Thompson Ave - J
+0x0fe840fe	TextLabel32.RobberyVenue		New ID	Uncle Jack's Liquor - Tequesta
+0x100adc37	TextLabel32.RadioTrack		New ID	Go Easy - DUA LIPA
+0x1044a196	TextLabel32.Discovery		New ID	Discovery St - A
+0x1097b070	Opaque32Candidate.ScenarioSchema	CScenarioPointRotationComponentDef	New ID	
+0x10cf578b	TextLabel32.Discovery		New ID	NW 17th St - D
+0x10dc22ed	TextLabel32.RadioTrack		New ID	Someone To Give My Love To - JOHNNY PAYCHECK
+0x10f94042	TextLabel32.RobberyVenue		New ID	Rosita's Cuban Cafe
+0x11bdb571	TextLabel32.RadioTrack		New ID	Rye Lane Shuffle - MOSES BOYD
+0x12ae9466	TextLabel32.RadioTrack		New ID	Overpowered - RÓISÍN MURPHY
+0x12b53255	Opaque32Candidate.ScenarioSchema	CScenarioPointDef	New ID	
+0x12d269ba	TextLabel32.Discovery		New ID	Coral Ave - A
+0x12dce94a	TextLabel32.RadioTrack		New ID	Drive - THE CARS
+0x12f536f7	Content32.WorldEvents.Family	drive thru meltdown	New ID	
+0x13639201	TextLabel32.Discovery		New ID	NW 4th Ave - E
+0x14041246	TextLabel32.Discovery		New ID	Catalan Blvd - R
+0x147cf385	TextLabel32.RobberyVenue		New ID	Lombank - Downtown
+0x14ca2239	TextLabel32.RadioTrack		New ID	Valdez In The Country - DONNY HATHAWAY
+0x154c5f91	TextLabel32.Discovery		New ID	Jason
+0x154cea4f	TextLabel32.MapEntry		New ID	Black Route
+0x158da748	JOAAT32.WorldEvents.Name	partner - drive to work	New ID	
+0x161c3d92	TextLabel32.RadioTrack		New ID	Holidae In - CHINGY FT. LUDACRIS & SNOOP DOGG
+0x16225f75	TextLabel32.Discovery		New ID	Delphino Cir - C
+0x16697548	TextLabel32.RadioTrack		New ID	Mystery Of Raw - MICHAEL BIBI & KETTAMA
+0x1686c77f	Content32.InventoryAward	award_flow_story000_cometretro_001	New ID	
+0x174e9b2c	TextLabel32.AmbientObjective		Existing ID	Pay the Cellerica Fee
+0x17c56d85	TextLabel32.RadioTrack		New ID	Name And Number - CURIOSITY KILLED THE CAT
+0x18514390	Opaque32Candidate.ScenarioSchema	Probability	New ID	
+0x1857b393	TextLabel32.RadioTrack		New ID	Bigger - BURNA BOY
+0x18b0965b	TextLabel32.RadioUnlock		New ID	Suzuki - FUERZA REGIDA
+0x18b656ef	TextLabel32.Discovery		New ID	Rialto Cswy - T
+0x191a4b2e	TextLabel32.Discovery		New ID	Westbrook Dr - F
+0x1987baea	TextLabel32.Discovery		New ID	Vice City Central
+0x1996bb0c	TextLabel32.RadioTrack		New ID	Do It - UNDERSCORES
+0x19c3f0a3	Content32.WorldEvents.Family	switchscenech3safehousemirrorlucia	New ID	
+0x19c75a99	TextLabel32.AmbientObjective		New ID	Black Eagle Warehouse
+0x1a455252	TextLabel32.RadioTrack		New ID	Hungry Child - HOT CHIP
+0x1aa4906b	TextLabel32.Discovery		New ID	Ambrosia
+0x1ad1fc55	TextLabel32.RadioTrack		New ID	Bridge To Your Heart - WAX
+0x1b1d224d	TextLabel32.Discovery		New ID	Gloriana Key Rd - A
+0x1b2eff00	TextLabel32.Discovery		New ID	Rialto Cswy - N
+0x1b31baae	TextLabel32.AmbientObjective		Existing ID	Pay Wyman for the Kit Car
+0x1b4e281e	TextLabel32.RadioTrack		New ID	Good 4 U - OLIVIA RODRIGO
+0x1b52f4da	TextLabel32.RadioTrack		New ID	People Watching - SAM FENDER
+0x1b897d58	TextLabel32.RadioTrack		New ID	Fast Emotion - ZARA LARSSON
+0x1bb00c0d	TextLabel32.Discovery		New ID	NW 1st Ave - A
+0x1c0ea50d	TextLabel32.RadioTrack		New ID	Soy Guajiro - WILLY CHIRINO
+0x1c4fd3cc	TextLabel32.RadioTrack		New ID	Here We Go Again! - PORTRAIT
+0x1c50d547	TextLabel32.RobberyVenue		New ID	Legendary Custom Jewelry
+0x1c96683e	TextLabel32.Discovery		New ID	Dalton Island
+0x1d1b311b	TextLabel32.RadioTrack		New ID	Love Like This - FAITH EVANS
+0x1d41ea8e	TextLabel32.Discovery		New ID	Westbrook Dr - E
+0x1d4ac79a	TextLabel32.RadioTrack		New ID	No Letting Go - WAYNE WONDER
+0x1d81d1ed	TextLabel32.RadioTrack		New ID	I'm Broken - PANTERA
+0x1de92071	TextLabel32.Discovery		New ID	East Buckley Dr
+0x1e1d8488	TextLabel32.Discovery		New ID	South Vice Ave - E
+0x1e6557eb	TextLabel32.RadioTrack		New ID	Sweet Like Candy - CAMILA CABELLO
+0x1e94069e	TextLabel32.RadioTrack		New ID	Betcha Don't Know - NAJEE
+0x1ec55585	TextLabel32.AmbientObjective		New ID	Return to Scarlet
+0x1f036066	TextLabel32.Discovery		New ID	Rialto Cswy - A
+0x1f3e1e71	TextLabel32.RadioUnlock		New ID	Shake You Down - GREGORY ABBOTT
+0x1f47ae54	TextLabel32.RadioTrack		New ID	Yonder Wall - FREDDIE KING
+0x1f53f007	TextLabel32.Discovery		New ID	South Vice Ave - F
+0x1f5cc7ee	Content32.WorldEvents.Family	switchscenech4safehousefridgelucia	New ID	
+0x1f79ea44	TextLabel32.Discovery		New ID	Valentine Dr - A
+0x1f8e5e84	TextLabel32.RobberyVenue		New ID	Ocean View Poolside Bar
+0x1fc6280d	Content32.InventoryAward	award_story000_mo_tier_2	New ID	
+0x2039a826	TextLabel32.RadioTrack		New ID	Ice Pick - ALBERT COLLINS
+0x20536229	TextLabel32.Discovery		New ID	Westbrook Dr - C
+0x2174effe	TextLabel32.RobberyVenue		New ID	Lombank - Ocean Beach
+0x21752675	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x21df5274	TextLabel32.Discovery		New ID	Port Gellhorn
+0x21e77ca1	TextLabel32.RadioTrack		New ID	Stranger - STEPHEN STILLS
+0x21f2c311	TextLabel32.RadioTrack		New ID	There is Only Us - FAVORED NATIONS
+0x2225bf69	TextLabel32.RadioTrack		New ID	Power - MARCUS MILLER
+0x223d57d5	Content32.WorldEvents.Family	niedogpullowneronleash	New ID	
+0x2260f0a8	TextLabel32.RadioTrack		New ID	Rhythm Of Love - YES
+0x22a54a93	Content32.InventoryAward	award_flow_mission_salty_squid_rum_001	New ID	
+0x22aa6060	TextLabel32.RadioTrack		New ID	One Scotch, One Bourbon, One Beer - CHAMPION JACK DUPREE
+0x22ce12a3	TextLabel32.RadioTrack		New ID	NOKIA - DRAKE
+0x23537fae	TextLabel32.RadioTrack		New ID	Persuasive - DOECHII & SZA
+0x239e6948	TextLabel32.RadioTrack		New ID	Too Close - NEXT
+0x2435c686	TextLabel32.RadioTrack		New ID	Pedro Navaja - WILLIE COLÓN & RUBÉN BLADES
+0x246252ed	TextLabel32.Discovery		New ID	Palmetto Ave - A
+0x249ac4ff	Content32.WorldEvents.Family	switchscenesafehouseexitmotel	New ID	
+0x25c97ac7	TextLabel32.RadioTrack		New ID	Mariposas en el Estómago - RAINAO & EL LABERINTO DEL COCO
+0x25d709b6	TextLabel32.RadioTrack		New ID	Girl - MYKE TOWERS
+0x275ead5a	JOAAT32.WorldEvents.Name	target practice - jason	New ID	
+0x277e1c43	TextLabel32.RadioTrack		New ID	BAND4BAND - CENTRAL CEE FT. LIL BABY
+0x2839ced6	TextLabel32.Discovery		New ID	Atlantic Ave - F
+0x285f37bf	TextLabel32.RadioUnlock		New ID	Power Trip - JENNIE
+0x28f70085	TextLabel32.RadioTrack		New ID	Goro City - MANU DIBANGO
+0x29054e0d	TextLabel32.RadioTrack		New ID	If You Love Somebody Set Them Free - STING
+0x2907df44	TextLabel32.Discovery		New ID	Westbrook Dr - I
+0x294fc948	TextLabel32.RadioTrack		New ID	Heartbeat - RED 7
+0x29a55305	TextLabel32.RadioTrack		New ID	I Guess That's Why They Call It The Blues - ELTON JOHN
+0x29c3fe9e	TextLabel32.AmbientObjective		New ID	Send Money to Lorena
+0x29ebf133	TextLabel32.RadioTrack		New ID	Bring Me Down - FRED JESSE
+0x2a0895ae	Opaque32Candidate.WeaponDamageMode	weapon_thrown_grenade_dm	New ID	
+0x2a39369f	TextLabel32.Discovery		New ID	Vice City Airport Village
+0x2a54c716	TextLabel32.RadioTrack		New ID	La Cartera - ORQUESTA HARLOW & LARRY HARLOW FT. JUNIOR GONZALEZ
+0x2acf5947	TextLabel32.RadioTrack		New ID	Be Her - ELLA LANGLEY
+0x2b42b8a8	TextLabel32.RadioTrack		New ID	DUMMY - KEY GLOCK
+0x2b7e362f	JOAAT32.WorldEvents.Name	target practice - lucia	New ID	
+0x2cc8aec9	TextLabel32.RadioTrack		New ID	Birthday Sex - JEREMIH
+0x2cd0cfc3	TextLabel32.RadioTrack		New ID	Panama - VAN HALEN
+0x2cf9d7da	TextLabel32.Discovery		New ID	Coral Ave - B
+0x2d0acf30	TextLabel32.RadioTrack		New ID	Shay'sana - DJ LAG & ROBOT BOII FT. KAMO MPHELA
+0x2d1ec1dc	TextLabel32.RadioTrack		New ID	Alone - HEART
+0x2dd6e9ea	TextLabel32.RadioTrack		New ID	Tell Me - GROOVE THEORY
+0x2de5d6de	TextLabel32.Discovery		New ID	Atlantic Ave - P
+0x2de8911e	TextLabel32.AmbientObjective		Existing ID	Building the Kit Car
+0x2dfa290e	JOAAT32.WorldEvents.Name	abandoned store	New ID	
+0x2e2e5a90	TextLabel32.RadioTrack		New ID	The Attention Deficit Track - SKREAM & JACKMASTER
+0x2e744f25	TextLabel32.RobberyVenue		New ID	Dale's Shopwell
+0x2e786dc5	TextLabel32.RadioTrack		New ID	I've Been Down - HANK WILLIAMS JR.
+0x2ee00e9e	TextLabel32.RadioUnlock		New ID	Sin City - AC/DC
+0x2ee30221	TextLabel32.RadioTrack		New ID	Dior - POP SMOKE
+0x2f224852	TextLabel32.RadioTrack		New ID	Power Trip - JENNIE
+0x2f9dd30f	TextLabel32.MapCategory		New ID	Chopper Mod Shop
+0x2fa3b6a1	TextLabel32.Discovery		New ID	Ocean Sound Rd - A
+0x2fad4225	Opaque32Candidate.ScenarioSchema	CScenarioPointLootComponentDef	New ID	
+0x2fb8a693	TextLabel32.RadioTrack		New ID	Break My Stride - MATTHEW WILDER
+0x2fb90826	TextLabel32.Discovery		New ID	South Vice Ave - G
+0x2fc8da67	TextLabel32.Discovery		New ID	Catalan Blvd - G
+0x301cbd03	TextLabel32.RadioTrack		New ID	Abu Simbel - WHOMADEWHO & RAMPA
+0x30424622	TextLabel32.Discovery		New ID	Practice on the Safe
+0x307feeee	TextLabel32.Discovery		New ID	Rialto Cswy - G
+0x30918645	TextLabel32.RobberyVenue		New ID	Casa de Empeño
+0x30a92124	TextLabel32.RadioTrack		New ID	Crosswind - BILLY COBHAM
+0x30dd1e73	TextLabel32.RadioTrack		New ID	Kiss The Bride - ELTON JOHN
+0x312d3529	TextLabel32.RadioTrack		New ID	Your Sweetness Is My Weakness - BARRY WHITE
+0x313e10bf	TextLabel32.Discovery		New ID	Catalan Blvd - A
+0x316f112e	TextLabel32.AmbientObjective		New ID	Access Safe - Abandoned Wash House
+0x31721604	TextLabel32.RadioTrack		New ID	XANNY FAMILY - FUTURE
+0x31c7ef99	TextLabel32.MapEntry		New ID	Bus Stops
+0x31f3af7e	TextLabel32.RadioTrack		New ID	Coming Back To Life - ALINE UMBER & MAXIME DB FT. ANDRÉ BAUM
+0x324251c9	TextLabel32.RadioTrack		New ID	Hustlin' - RICK ROSS
+0x325aaa3f	TextLabel32.Discovery		New ID	Delphino Cir - A
+0x32d2bff6	TextLabel32.RobberyVenue		New ID	Righto Cash & Carry
+0x32e0742b	TextLabel32.RadioTrack		New ID	Brokey - LATTO
+0x32ec17ab	TextLabel32.AmbientObjective		New ID	Return to Scarlet
+0x32ec4579	TextLabel32.Discovery		New ID	Downtown North
+0x3329a1af	TextLabel32.MapEntry		New ID	Brown Route
+0x3360b556	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x33df075d	TextLabel32.Discovery		New ID	South Vice Ave - I
+0x3413f504	JOAAT32.WorldEvents.Name	child mural - lucia	New ID	
+0x3424e3b2	TextLabel32.RadioTrack		New ID	Oyster - CHLOE MORIONDO
+0x347109f4	TextLabel32.RadioTrack		New ID	Milandu Bhe - DJ MORUTI
+0x34aa99fa	TextLabel32.RobberyVenue		New ID	Payday Loans Store - Rockridge
+0x34ae204c	TextLabel32.RobberyVenue		New ID	All That Glitters
+0x34bb62a1	TextLabel32.RadioTrack		New ID	Tomorrow - NTOMBI NDABA
+0x3546228f	TextLabel32.RadioTrack		New ID	Funky Sea, Funky Dew - THE BRECKER BROTHERS
+0x35a6f536	TextLabel32.RadioTrack		New ID	Last Thing You Need - MORGAN WALLEN
+0x36607104	Content32.InventoryAward	award_collectible_weapon_melee_knife_fixed_ie_puzzthp_01	New ID	
+0x36a4762d	TextLabel32.MapCategory		New ID	Lowrider Mod Shop
+0x3715f797	TextLabel32.MapEntry		New ID	Country Route
+0x372714e5	TextLabel32.RadioTrack		New ID	Move Your Body - XPANSIONS
+0x3754a202	TextLabel32.Discovery		New ID	SW 8th St
+0x376aaf80	TextLabel32.Discovery		New ID	US-9 - B
+0x377747f8	TextLabel32.Discovery		New ID	South Vice Ave - D
+0x37e4a829	TextLabel32.Discovery		New ID	Impounded Stash
+0x384fa92a	TextLabel32.Discovery		New ID	Catalan Blvd - D
+0x396d1150	TextLabel32.RadioTrack		New ID	I Am The Law - ANTHRAX
+0x39d507ad	Opaque32Candidate.WeaponDamageMode	weapon_launched_rpg_dm	New ID	
+0x3a4710ae	TextLabel32.RadioTrack		New ID	Valerie - STEVE WINWOOD
+0x3aa3fca4	TextLabel32.RadioTrack		New ID	Georgy Porgy - TOTO
+0x3ac5ed7b	TextLabel32.RadioTrack		New ID	Louisiana Saturday Night - MEL MCDANIEL
+0x3b0298ea	TextLabel32.RadioTrack		New ID	Emerge - FISCHERSPOONER
+0x3b0774a7	TextLabel32.RadioTrack		New ID	Fantastic Man - WILLIAM ONYEABOR
+0x3b2670cd	TextLabel32.RadioTrack		New ID	Friends - JUSTIN BIEBER & BLOODPOP®
+0x3b56a1f5	TextLabel32.AmbientObjective		New ID	Find and search Andrew Node's property
+0x3b96ea90	TextLabel32.AmbientObjective		New ID	Return to Scarlet
+0x3be95131	Content32.InventoryAward	award_unlock_vehiclemod_manchez_livery_excon_bridgejump_01	New ID	
+0x3c316df6	TextLabel32.Discovery		New ID	Impounded Stash
+0x3c4e116f	TextLabel32.RadioTrack		New ID	Can't You See - TOTAL FT. THE NOTORIOUS B.I.G.
+0x3c788e76	TextLabel32.RadioTrack		New ID	Pickup Man - JOE DIFFIE
+0x3cc16f0a	Content32.WorldEvents.Family	switchscenesafehouseexitapartment	New ID	
+0x3d6dec6e	TextLabel32.RadioTrack		New ID	Earthquake - JISOO
+0x3e4dbda4	TextLabel32.RadioTrack		New ID	Got Me Under Pressure - ZZ TOP
+0x3e544731	TextLabel32.RadioTrack		New ID	State Of Independence - DONNA SUMMER
+0x3ee9e34b	Opaque32Candidate.WeaponDamageMode	weapon_pistol_polymer_dm_non_lethal	New ID	
+0x3f0fdc0a	TextLabel32.RadioTrack		New ID	Bemba Colorá - CELIA CRUZ
+0x3f81ee3a	TextLabel32.Discovery		New ID	Catalan Blvd - M
+0x3fde28e0	TextLabel32.RadioTrack		New ID	2 Phones - KEVIN GATES
+0x3fdf3d22	TextLabel32.Discovery		New ID	Vice City Airport Central
+0x3ff3fa75	TextLabel32.RadioTrack		New ID	Rotten To The Core - OVERKILL
+0x4007c34a	TextLabel32.RadioTrack		New ID	A Good Heart - FEARGAL SHARKEY
+0x401c46ef	TextLabel32.Discovery		New ID	North Vice Ave - E
+0x40ba755c	TextLabel32.RadioTrack		New ID	On The Hotline - PRETTY RICKY
+0x412df079	TextLabel32.Discovery		New ID	NE 1st St - A
+0x413bd86a	TextLabel32.RadioTrack		New ID	Pop Bottles - BIRDMAN FT. LIL WAYNE
+0x41c75223	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x41f28203	TextLabel32.Discovery		New ID	NE 1st St - B
+0x426fed89	TextLabel32.RobberyVenue		New ID	Xero Food Mart - Tequesta
+0x428e2c2e	TextLabel32.Discovery		New ID	Northbrook Dr - D
+0x42991879	TextLabel32.RadioTrack		New ID	Home Now - ALINE UMBER & KROL FT. TILLMANN OSTENDARP
+0x431952a9	JOAAT32.WorldEvents.Name	shark cage	New ID	
+0x43403c30	TextLabel32.RadioTrack		New ID	Jump Into The Fire - HARRY NILSSON
+0x44d090fd	TextLabel32.RadioTrack		New ID	Addicted - LARRY LATENIGHT
+0x455f0492	TextLabel32.Discovery		New ID	Azelia St - B
+0x4585e148	JOAAT32.WorldEvents.Name	jewellery scope - lucia	New ID	
+0x47cacff4	TextLabel32.Discovery		New ID	Del Rio Blvd - K
+0x47e79410	Content32.InventoryAward	award_flow_unlock_tool_detector_range_extension_001	New ID	
+0x480e3bdd	TextLabel32.Discovery		New ID	Rialto Cswy - S
+0x481a70e2	TextLabel32.Discovery		New ID	Rialto Cswy - C
+0x48aa6b5a	TextLabel32.Discovery		New ID	Atlantic Ave - S
+0x48dec4bd	TextLabel32.Discovery		New ID	NE 6th Ave - C
+0x48fc71fa	TextLabel32.Discovery		New ID	NW 20th St - A
+0x49e6547f	TextLabel32.Discovery		New ID	Rialto Cswy - J
+0x49f93d8c	TextLabel32.Discovery		New ID	Westbrook Dr - A
+0x4a0d564f	TextLabel32.Discovery		New ID	Shorebeach Rd - A
+0x4a2bac4d	TextLabel32.RadioTrack		New ID	I'm a Monster - ATL JACOB
+0x4a46229b	TextLabel32.RadioUnlock		New ID	Trouble - LINDSEY BUCKINGHAM
+0x4a4d3b03	TextLabel32.AmbientObjective		Existing ID	Pick Up Shayna
+0x4a6c344b	TextLabel32.Discovery		New ID	Downtown
+0x4af87e5a	TextLabel32.RadioTrack		New ID	Dance With Me - 112
+0x4b18c808	TextLabel32.RadioTrack		New ID	Infatuation - ROD STEWART
+0x4b2e79e7	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x4b82e29d	TextLabel32.RobberyVenue		New ID	Blanc & Giroux
+0x4bbb0e00	TextLabel32.Discovery		New ID	Catalan Blvd - S
+0x4c524b6e	TextLabel32.RadioTrack		New ID	Where The Party At - JAGGED EDGE FT. NELLY
+0x4c6ce4e4	Content32.WorldEvents.Family	switchscenech4safehousemirrorjason	New ID	
+0x4c7ef99a	TextLabel32.Discovery		New ID	NW 1st Ave - B
+0x4d36ce3f	TextLabel32.Discovery		New ID	NE 1st Ave - A
+0x4d46f855	TextLabel32.RobberyVenue		New ID	Jim's Mini Mart
+0x4d99f771	TextLabel32.Discovery		New ID	Crockett Ter
+0x4ddf9a4d	TextLabel32.Discovery		New ID	Impounded Stash
+0x4de49e49	TextLabel32.RadioTrack		New ID	Llorarás - OSCAR D'LEÓN
+0x4e352321	TextLabel32.Discovery		New ID	SR-45
+0x4e6fa284	TextLabel32.RadioTrack		New ID	Lemon - U2
+0x4eaf720e	TextLabel32.RadioTrack		New ID	Yawa - FIREBOY DML
+0x4f7d9ced	TextLabel32.Discovery		New ID	Del Rio Blvd - E
+0x4fbdbfa7	TextLabel32.RadioTrack		New ID	Whip Appeal - BABYFACE
+0x5063db56	TextLabel32.Discovery		New ID	Impounded Stash
+0x508f5878	TextLabel32.Discovery		New ID	SW 16th St
+0x51217220	TextLabel32.RadioTrack		New ID	Cola - CAMELPHAT & ELDERBROOK
+0x519a618e	TextLabel32.Discovery		New ID	Atlantic Ave - A
+0x52393dd2	TextLabel32.Discovery		New ID	East Royale St
+0x52d43a89	Content32.WorldEvents.Family	switchscenech4safehousemirrorlucia	New ID	
+0x5300d8ca	TextLabel32.Discovery		New ID	SW 3rd Ave - B
+0x533c5388	TextLabel32.Discovery		New ID	Catalan Blvd - E
+0x53c43af3	TextLabel32.Discovery		New ID	NW 8th St - B
+0x53e3f871	JOAAT32.WorldEvents.Name	mom business - lucia	New ID	
+0x541ce3d6	TextLabel32.RadioTrack		New ID	What You Waiting For? - GWEN STEFANI
+0x541f7fec	TextLabel32.Discovery		New ID	Koko Blvd - B
+0x542243ff	Content32.WorldEvents.Family	switchscenech4safehousetvjason	New ID	
+0x54293dda	TextLabel32.Discovery		New ID	NW 9th Ave - C
+0x545b8df9	TextLabel32.RadioTrack		New ID	RCKSTRLIVING - HXG FT. TANA & QUAVO
+0x5526a4da	TextLabel32.Discovery		New ID	Westbrook Dr - G
+0x5528d99c	TextLabel32.Discovery		New ID	NW 13th St
+0x5530bc89	TextLabel32.Discovery		New ID	Impounded Stash
+0x5596962e	TextLabel32.RadioTrack		New ID	Mi Tierra - GLORIA ESTEFAN
+0x55d0c8be	TextLabel32.RadioTrack		New ID	Find Your Way Back - Jefferson Starship
+0x55db64e1	TextLabel32.RadioTrack		New ID	School Days - STANLEY CLARKE
+0x56131052	TextLabel32.RadioTrack		New ID	Solid - ASHFORD & SIMPSON
+0x562b6808	TextLabel32.RadioTrack		New ID	The Flame - CHEAP TRICK
+0x56a803fe	TextLabel32.RadioTrack		New ID	Sarama - OUMOU SANGARÉ
+0x56c6dc30	TextLabel32.RadioTrack		New ID	Overnite - SCRITTI POLITTI
+0x56e88981	TextLabel32.RobberyVenue		New ID	247 - Port Gellhorn
+0x56f10207	Content32.WorldEvents.Family	switchscenech3safehousetvjason	New ID	
+0x571c8989	Content32.InventoryAward	award_unlock_vehiclepreset_emerus_excon_cargo_preset1	New ID	
+0x578286a9	TextLabel32.RadioTrack		New ID	Pound Town - SEXYY RED & TAY KEITH
+0x5787de10	TextLabel32.Discovery		New ID	Mirimar Dr - A
+0x57b4d816	TextLabel32.AmbientObjective		Existing ID	Race Against Yago
+0x57c68b68	JOAAT32.WorldEvents.Name	sunglasses insult - lucia	New ID	
+0x57faf000	TextLabel32.Discovery		New ID	NW 9th Ave - A
+0x585d4234	TextLabel32.Discovery		New ID	SW 9th Ave - B
+0x586b12c3	TextLabel32.RadioTrack		New ID	Joha - ASAKE
+0x58752922	TextLabel32.RadioTrack		New ID	Vanity Kills - ABC
+0x58bd60bb	TextLabel32.Discovery		New ID	Manatees Stadium
+0x590407a5	TextLabel32.Discovery		New ID	Yasmani's Drop-Off
+0x5928389c	TextLabel32.RadioTrack		New ID	Geburt Einer Nation - LAIBACH
+0x5929ef9d	TextLabel32.RadioTrack		New ID	Lola - HEINZ RUDOLF KUNZE
+0x592ed343	TextLabel32.RadioTrack		New ID	Push It - RICK ROSS
+0x5971b089	Content32.WorldEvents.Family	switchscenech3safehousefridgelucia	New ID	
+0x59b522ab	TextLabel32.MapEntry		New ID	Passenger Rail
+0x5a4b119e	TextLabel32.Discovery		New ID	Admiral Cswy - B
+0x5a7d0063	Opaque32Candidate.ScenarioSchema	ModelSet	New ID	
+0x5aceee21	TextLabel32.Discovery		New ID	Vineyard Dr - A
+0x5b0fb82f	TextLabel32.AmbientObjective		Existing ID	Gellhorn's Missing Tourists
+0x5b5fd0b5	TextLabel32.Discovery		New ID	Queen Palm Ave
+0x5b6c5c35	TextLabel32.Discovery		New ID	Cellerica Shamal
+0x5c01239c	TextLabel32.Discovery		New ID	Del Rio Blvd - M
+0x5c3597d3	TextLabel32.Discovery		New ID	NW 16th Ave - C
+0x5c52c722	TextLabel32.RadioTrack		New ID	Go Shorty - LATTO FT. FLO MILLI
+0x5c5aa298	TextLabel32.MapCategory		New ID	Dirt Bike Mod Shop
+0x5c66acfb	TextLabel32.Discovery		New ID	NW 17th St - A
+0x5cdf28ed	TextLabel32.AmbientObjective		Existing ID	Help Papa Audacity
+0x5d1c4c4e	TextLabel32.RadioTrack		New ID	Flesh For Fantasy - BILLY IDOL
+0x5d28d3d0	TextLabel32.Discovery		New ID	NW 8th Ave - B
+0x5d7014e1	TextLabel32.RadioTrack		New ID	El Makinon - KAROL G & MARIAH ANGELIQ
+0x5dcd93e1	TextLabel32.RadioTrack		New ID	Rhinestone Cowboy - GLEN CAMPBELL
+0x5e51c47e	TextLabel32.RadioTrack		New ID	Hard To Say I'm Sorry - CHICAGO
+0x5e7a66c9	TextLabel32.RadioTrack		New ID	Hot Together - THE POINTER SISTERS
+0x5ebec62e	TextLabel32.RadioTrack		New ID	Hold On, We're Going Home - DRAKE FT. MAJID JORDAN
+0x5ed3fc92	TextLabel32.Discovery		New ID	NW 4th Ave - A
+0x5f1c8a2a	TextLabel32.RadioTrack		New ID	Didn't It Rain - SISTER ROSETTA THARPE FT. MARIE KNIGHT & SAM PRICE TRIO
+0x5f3a496c	TextLabel32.Discovery		New ID	Del Rio Blvd - B
+0x5f5aa1da	TextLabel32.AmbientObjective		New ID	Meet with the Dodos Contact
+0x5fba7155	TextLabel32.AmbientObjective		Existing ID	Clock Out
+0x5fc440d0	TextLabel32.RadioTrack		New ID	Burning Jungle - OFEGE
+0x6066fa13	TextLabel32.AmbientObjective		Existing ID	Buy a Fishing Lure
+0x60d1e624	TextLabel32.Discovery		New ID	Cicada Ave - D
+0x60f2924a	TextLabel32.Discovery		New ID	SW 3rd Ave - D
+0x60fa4698	TextLabel32.RadioTrack		New ID	Blowin' Smoke - BADBADNOTGOOD & RANDY BRECKER
+0x6128d392	TextLabel32.Discovery		New ID	Crosstown
+0x61329fb5	TextLabel32.RadioTrack		New ID	Bonded By Blood - EXODUS
+0x617345cb	TextLabel32.Discovery		New ID	US-628 - C
+0x620b7754	TextLabel32.Discovery		New ID	South Vice Ave - J
+0x62418565	TextLabel32.RadioTrack		New ID	One Night/All Night - JUSTICE & TAME IMPALA
+0x624f537f	TextLabel32.MapEntry		New ID	Train Stations
+0x625cdcfa	TextLabel32.RadioTrack		New ID	Searching - CHANGE
+0x628b74e4	TextLabel32.MapEntry		New ID	Green Route
+0x62a7ce09	TextLabel32.MapEntry		New ID	Pay 'n' Sprays
+0x62e34c89	TextLabel32.Discovery		New ID	Rialto Cswy - E
+0x63177333	TextLabel32.Discovery		New ID	VCIA Circular - A
+0x636dd3a0	TextLabel32.RadioTrack		New ID	Hammer To Fall - QUEEN
+0x63881d62	TextLabel32.RobberyVenue		New ID	Covgari
+0x638e8bc3	TextLabel32.Discovery		New ID	Shore Dr - B
+0x63d4a95b	TextLabel32.Discovery		New ID	NW 4th Ave - G
+0x64048fc1	TextLabel32.AmbientObjective		Existing ID	Retest Freddie's Defenses
+0x6428bfa2	TextLabel32.RadioTrack		New ID	Everybody Have Fun Tonight - WANG CHUNG
+0x65531245	TextLabel32.AmbientObjective		Existing ID	Collect your Grotti Cheetah
+0x65881cbf	TextLabel32.Discovery		New ID	US-82 - A
+0x662070c9	TextLabel32.RobberyVenue		New ID	Gellhorn Outfitters
+0x6635b113	TextLabel32.Discovery		New ID	Catalan Blvd - T
+0x66508fe8	TextLabel32.RadioTrack		New ID	Seen It All - JEEZY FT. JAŸ-Z
+0x66e0c532	TextLabel32.RadioTrack		New ID	Steamy Windows - TINA TURNER
+0x67259e70	TextLabel32.MapCategory		New ID	Luxury Mod Shop
+0x67400bd6	TextLabel32.RadioTrack		New ID	Steppin' Out - JOE JACKSON
+0x67466a4f	TextLabel32.RadioTrack		New ID	Raining Blood - SLAYER
+0x674a7b81	TextLabel32.RadioTrack		New ID	Around The World - DAFT PUNK
+0x67630e29	Content32.InventoryAward	award_flow_story000_unlock_gear_bag_001	New ID	
+0x67732f03	TextLabel32.RadioTrack		New ID	Bills Paid - DJ KHALED FT. LATTO & CITY GIRLS
+0x6796d6de	TextLabel32.MapEntry		New ID	Aqua Route
+0x679e284e	TextLabel32.RadioTrack		New ID	Fake - ALEXANDER O'NEAL
+0x67cbd537	TextLabel32.Discovery		New ID	SW 3rd Ave - C
+0x67fb7119	TextLabel32.RadioTrack		New ID	People Are People - DEPECHE MODE
+0x682cadf9	TextLabel32.RadioTrack		New ID	Handcuffs - PARLIAMENT
+0x68814edf	TextLabel32.RadioTrack		New ID	The Way It Is - BRUCE HORNSBY AND THE RANGE
+0x689c6275	TextLabel32.RadioTrack		New ID	Looking For A New Love - JODY WATLEY
+0x697187f7	TextLabel32.RadioTrack		New ID	Love On Your Side - THE THOMPSON TWINS
+0x6a08b5b4	TextLabel32.Discovery		New ID	Delphino Cir - B
+0x6a0fd449	TextLabel32.RadioTrack		New ID	I Want A New Drug - HUEY LEWIS & THE NEWS
+0x6a4e38fe	TextLabel32.Discovery		New ID	NE 5th Ave - E
+0x6a5d46f5	TextLabel32.RadioTrack		New ID	A Country Boy Can Survive - HANK WILLIAMS JR.
+0x6a6351d5	TextLabel32.RadioTrack		New ID	Territory - SEPULTURA
+0x6aacf2b7	TextLabel32.RadioTrack		New ID	Suddenly Last Summer - THE MOTELS
+0x6b38b86c	TextLabel32.RadioTrack		New ID	I Wanna Be Your Slave - MÅNESKIN
+0x6b43ba7d	TextLabel32.RadioTrack		New ID	What Love Is - ZIMMER90
+0x6bb2c8de	TextLabel32.RadioUnlock		New ID	Go Easy - DUA LIPA
+0x6c15b225	TextLabel32.Discovery		New ID	South Vice Ave - A
+0x6c34dd77	TextLabel32.Discovery		New ID	NW 20th St - B
+0x6d0ff04b	TextLabel32.AmbientObjective		New ID	Attend Eddie Acosta's Party
+0x6d349373	TextLabel32.Discovery		New ID	Valentine Dr - C
+0x6d3c7cd8	TextLabel32.RadioTrack		New ID	No Discrimination - TONY ALLEN & THE AFRO MESSENGERS
+0x6d58932f	TextLabel32.RadioTrack		New ID	Pepas - FARRUKO
+0x6d6926f6	TextLabel32.Discovery		New ID	NW 4th Ave - C
+0x6db85b6b	TextLabel32.Discovery		New ID	Thompson Ave - O
+0x6de21212	Content32.InventoryAward	award_story000_randy_tier_5	New ID	
+0x6df663dc	TextLabel32.RadioTrack		New ID	Jaded - DISCLOSURE
+0x6dfac847	TextLabel32.MapEntry		New ID	Yellow Counterclockwise Route
+0x6e4c4649	Content32.InventoryAward	award_unlock_vehiclemod_deviant_livery_unique_capri_001	New ID	
+0x6e6dbf3b	TextLabel32.RadioTrack		New ID	My Life - MARY J. BLIGE
+0x6e8c9fc2	TextLabel32.MapEntry		New ID	Orange Route
+0x6efb4ae0	TextLabel32.RadioUnlock		New ID	She Works Hard For The Money - DONNA SUMMER
+0x6f221e22	TextLabel32.RobberyVenue		New ID	The Thirsty Wolf
+0x6f46e597	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x6f7d1292	TextLabel32.Discovery		New ID	Mirimar Dr - B
+0x6fa6f0d3	TextLabel32.RadioTrack		New ID	Big Pimpin' - JAŸ-Z FT. UGK
+0x7004e462	TextLabel32.RadioTrack		New ID	Lucretia My Reflection - THE SISTERS OF MERCY
+0x7037b592	TextLabel32.Discovery		New ID	Catalan Blvd - F
+0x706d18b1	TextLabel32.Discovery		New ID	North Vice Ave - J
+0x708bcb9f	TextLabel32.Discovery		New ID	US-628 - A
+0x70bcb3e1	TextLabel32.RadioTrack		New ID	Casanova - LEVERT
+0x70e03105	TextLabel32.Discovery		New ID	Lucia
+0x70f27662	TextLabel32.RadioTrack		New ID	What U Gon' Do - LIL JON & THE EAST SIDE BOYZ FT. LIL SCRAPPY
+0x71155d82	TextLabel32.RadioTrack		New ID	Neutron Dance - THE POINTER SISTERS
+0x712d2f32	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x714dc132	TextLabel32.RobberyVenue		New ID	Payday Loans Store - Southside
+0x7153c313	TextLabel32.Discovery		New ID	NW 3rd St - A
+0x71a7bffc	TextLabel32.Discovery		New ID	NE 14th St
+0x71d6467c	TextLabel32.Discovery		New ID	Vice Civic Center
+0x71f2d4c8	TextLabel32.RadioTrack		New ID	Head Over Heels - TEARS FOR FEARS
+0x7294ce98	TextLabel32.MapCategory		New ID	Tuner Mod Shop
+0x72bb0265	TextLabel32.RadioTrack		New ID	Malvada - BB TRICKZ
+0x7346439d	TextLabel32.Discovery		New ID	Harbor Sound Dr - A
+0x734dda96	TextLabel32.Discovery		New ID	Catalan Blvd - O
+0x73e54589	TextLabel32.Discovery		New ID	Vineyard Dr - C
+0x74165c6e	TextLabel32.Discovery		New ID	NW 9th Ave - D
+0x741cf5a0	TextLabel32.MapCategory		Existing ID	Off-Road Mod Shop
+0x74494b0b	TextLabel32.Discovery		New ID	Westbrook Dr - B
+0x746465f0	TextLabel32.RadioTrack		New ID	Gloria - MONA CARITA
+0x74847939	TextLabel32.Discovery		New ID	NW 16th Ave - B
+0x74c971b1	TextLabel32.RadioTrack		New ID	Rock N Roll - CENTRAL CEE
+0x759512c5	TextLabel32.RadioTrack		New ID	Lazy - X-PRESS 2 FT. DAVID BYRNE
+0x7595538b	TextLabel32.Discovery		New ID	SW 10th Ave - C
+0x75dc246e	TextLabel32.RadioTrack		New ID	That's Not My Name - THE TING TINGS
+0x75fbd578	TextLabel32.Discovery		New ID	Del Rio Blvd - L
+0x7609dc5e	TextLabel32.Discovery		New ID	Sunbelt Hwy - B
+0x760af151	TextLabel32.RobberyVenue		New ID	Brodies Snack Bar - Waning Sands
+0x760d2be4	TextLabel32.RadioTrack		New ID	Anacaona - CHEO FELICIANO
+0x7623c94b	TextLabel32.RadioTrack		New ID	Humpin' Around - BOBBY BROWN
+0x76645d26	TextLabel32.AmbientObjective		New ID	Explore La Costa Hotel
+0x76f2a3d5	Opaque32Candidate.WeaponDamageMode	weapon_shotgun_combat_dm	New ID	
+0x76f772d4	TextLabel32.RadioTrack		New ID	Dey Know - SHAWTY LO
+0x77246024	TextLabel32.RadioTrack		New ID	Duel (Bittersweet) - PROPAGANDA
+0x7766c539	TextLabel32.RadioTrack		New ID	Break Free - ARIANA GRANDE FT. ZEDD
+0x778ae5ef	Content32.InventoryAward	award_unlock_vehiclemod_carbonrs_livery_excon_constructpuzzle	New ID	
+0x77b28277	TextLabel32.RadioTrack		New ID	Turbo Rosso - JIMI JULES
+0x77f7d5b4	TextLabel32.RobberyVenue		New ID	Fleeca - Downtown
+0x78237dd4	Content32.WorldEvents.Family	switchscenech3safehousemirrorjason	New ID	
+0x78443f71	TextLabel32.RadioTrack		New ID	Feels Good - TONY! TONI! TONÉ!
+0x784b476f	TextLabel32.RadioTrack		New ID	I Adore Mi Amor - COLOR ME BADD
+0x7852fb08	TextLabel32.RadioTrack		New ID	Danse Ta Vie - SYLVIE VARTAN
+0x78be0ed8	TextLabel32.Discovery		New ID	Seabell Ave - A
+0x797b3c62	TextLabel32.RadioTrack		New ID	Hammerhead - FLOTSAM & JETSAM
+0x79ef2cdd	TextLabel32.Discovery		New ID	Thompson Ave - A
+0x7a456055	TextLabel32.RadioTrack		New ID	Lunatic Fringe - RED RIDER
+0x7a6423da	TextLabel32.Discovery		New ID	Atlantic Ave - E
+0x7a82d753	TextLabel32.Discovery		New ID	Berserker Sanchez
+0x7a90593e	TextLabel32.Discovery		New ID	Impounded Stash
+0x7aaaed6a	Content32.WorldEvents.Family	luciabodybuilderbenchpress	New ID	
+0x7ab0d92f	TextLabel32.RadioTrack		New ID	Big Love - FLEETWOOD MAC
+0x7ad3b9c8	TextLabel32.AmbientObjective		Existing ID	Collect the Tempesta
+0x7ae26cea	TextLabel32.AmbientObjective		Existing ID	Get Shirley's Rum
+0x7ae845a8	TextLabel32.RadioTrack		New ID	This Rhythm - PROSPA FT. RAHH
+0x7b2f4e25	TextLabel32.MapCategory		New ID	Racing Mod Shop
+0x7c270d57	TextLabel32.RadioTrack		New ID	So Hot - PROSPA & HALSEY
+0x7c5bf041	TextLabel32.RadioTrack		New ID	Run Away With Me - CARLY RAE JEPSEN
+0x7c8a2770	TextLabel32.RadioTrack		New ID	Pullin' Me Back - CHINGY FT. TYRESE
+0x7c8b74d7	TextLabel32.Discovery		New ID	El Joven Blvd - A
+0x7c9f0754	TextLabel32.RadioTrack		New ID	Candy - ROSALÍA
+0x7d730857	TextLabel32.Discovery		New ID	NE 4th Ave - A
+0x7d7d3934	TextLabel32.RadioTrack		New ID	In The Mood - ROBERT PLANT
+0x7dd66a8b	TextLabel32.Discovery		New ID	Shorebeach Rd - C
+0x7e1361f4	TextLabel32.Discovery		New ID	Vice City Airport Terminal
+0x7e423669	TextLabel32.Discovery		New ID	Seaview Blvd
+0x7e4d200a	TextLabel32.RadioTrack		New ID	Lunch - BILLIE EILISH
+0x7e670f60	TextLabel32.RadioUnlock		New ID	Largate - KALI UCHIS & HELADO NEGRO
+0x7e780423	TextLabel32.MapEntry		New ID	Blue Route
+0x7ea5f530	TextLabel32.Discovery		New ID	Barentine Dr
+0x7ec1baa0	TextLabel32.RadioTrack		New ID	Land Of Confusion - GENESIS
+0x7ec97caf	TextLabel32.RobberyVenue		New ID	ICEGEM Diamonds & Watches
+0x7f038fc3	TextLabel32.Discovery		New ID	West Royale St - G
+0x7f1d2482	TextLabel32.RadioTrack		New ID	Blow The House Down - LIVING IN A BOX
+0x7f24b877	TextLabel32.Discovery		New ID	NW 17th St - C
+0x7f5946eb	TextLabel32.MapEntry		New ID	Metro Mule
+0x7fc36b02	TextLabel32.RadioTrack		New ID	Bi Magni - SOULEY KANTÉ
+0x7fda5a80	Content32.WorldEvents.Family	switchscenech2safehousefridgelucia	New ID	
+0x809ea3dd	Opaque32Candidate.WeaponDamageMode	weapon_sniper_hunter_dm	New ID	
+0x80a8b79f	Content32.InventoryAward	award_story000_randy_tier_4	New ID	
+0x81b07ffe	TextLabel32.AmbientObjective		New ID	Find the Marked Location
+0x82123de8	TextLabel32.Discovery		New ID	Northbrook Dr - C
+0x8212b1b5	TextLabel32.RobberyVenue		New ID	Uncle Jack's Liquor - Port Gellhorn
+0x82b9f526	TextLabel32.Discovery		New ID	Catalan Blvd - K
+0x82da8565	TextLabel32.Discovery		New ID	Waxman Island
+0x82e0c959	TextLabel32.RadioTrack		New ID	White Tee - DEM FRANCHIZE BOYZ
+0x82fb8c18	TextLabel32.AmbientObjective		Existing ID	Pay Wyman for the Riata
+0x833b496e	TextLabel32.RobberyVenue		New ID	Pawn & Gun - Port Gellhorn
+0x835862d6	TextLabel32.RadioTrack		New ID	Chains And Things - B.B. KING
+0x836c456d	TextLabel32.RadioTrack		New ID	Love Bites - DEF LEPPARD
+0x83773a20	TextLabel32.RobberyVenue		New ID	Donovan Banks & Co.
+0x83d023b9	TextLabel32.RadioTrack		New ID	Rock 'N' Roll Fantasy - BAD COMPANY
+0x844b263d	Content32.WorldEvents.Family	switchscenech5safehousemirrorjason	New ID	
+0x8459b082	TextLabel32.MapEntry		New ID	Train Stations
+0x846b37bd	TextLabel32.RadioUnlock		New ID	Urgent - FOREIGNER
+0x8470acd5	TextLabel32.RadioTrack		New ID	Sopa de Caracol - BANDA BLANCA
+0x84a6cc44	TextLabel32.RobberyVenue		New ID	The Good Dough Bagel Co. - Downtown
+0x84bf0e36	TextLabel32.Discovery		New ID	Black Dragon Maverick
+0x85096da9	TextLabel32.Discovery		New ID	Del Rio Blvd - D
+0x855305bd	TextLabel32.RadioTrack		New ID	Sure Know Something - KISS
+0x8554c100	TextLabel32.RadioTrack		New ID	Disco Hi-Life - ORLANDO JULIUS
+0x85683820	TextLabel32.RadioTrack		New ID	Strict Machine - GOLDFRAPP
+0x856c56ed	TextLabel32.MapEntry		New ID	Airmule
+0x856f9a76	Content32.InventoryAward	award_collectible_weapon_melee_knife_diver_discoapp2	New ID	
+0x85a02dcf	TextLabel32.RadioTrack		New ID	What About Your Friends - TLC
+0x8605ea72	TextLabel32.RadioTrack		New ID	Periódico de Ayer - HÉCTOR LAVOE
+0x864b9094	TextLabel32.RadioTrack		New ID	Where Dem Dollas At - GANGSTA BOO FT. DJ PAUL & JUICY J
+0x8707191c	TextLabel32.RadioTrack		New ID	CLOWN - THE GHOSTBUSTERS
+0x87ef26db	TextLabel32.RadioTrack		New ID	Wadibusa - UNCLE WAFFLES FT. ROYAL MUSIQ, OHP SAGE & PCEE
+0x880c5a6e	TextLabel32.Discovery		New ID	Catalan Blvd - N
+0x8850030f	TextLabel32.Discovery		New ID	NW 12th St - B
+0x885ec605	TextLabel32.RadioTrack		New ID	Livin' On The Edge - AEROSMITH
+0x8871d224	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x8890d676	TextLabel32.Discovery		New ID	Del Rio Blvd - G
+0x88a2352b	TextLabel32.Discovery		New ID	Atlantic Ave - I
+0x88da2b35	TextLabel32.AmbientObjective		New ID	Explore José's apartment
+0x88dcd34e	TextLabel32.RadioTrack		New ID	Boogie Chillen' - JOHN LEE HOOKER
+0x88f2593f	TextLabel32.Discovery		New ID	Catalan Blvd - L
+0x892dbdb3	TextLabel32.Discovery		New ID	Sunbelt Hwy - A
+0x8970c92f	Content32.InventoryAward	award_story000_randy_tier_3	New ID	
+0x897c00cc	TextLabel32.Discovery		New ID	NW 15th Ave - B
+0x899a2431	TextLabel32.RadioTrack		New ID	Lemonade - GUCCI MANE
+0x89cfc992	TextLabel32.RadioTrack		New ID	KAKALIKA - DOPENATION
+0x89f1c0e4	Opaque32Candidate.WeaponDamageMode	weapon_autorifle_carbine_dm_non_lethal	New ID	
+0x8a5ddd50	TextLabel32.MapCategory		New ID	Vinyl Mod Shop
+0x8a6ce980	TextLabel32.RadioTrack		New ID	Let My Love Open The Door - PETE TOWNSHEND
+0x8a6cf7c9	TextLabel32.RadioTrack		New ID	Twisted - KEITH SWEAT
+0x8a770ceb	TextLabel32.RadioTrack		New ID	The Night's Coming - JUSTICE FT. DJO
+0x8b0a82ba	TextLabel32.RadioTrack		New ID	Caballo Viejo - ROBERTO TORRES
+0x8b4db19b	Content32.InventoryAward	award_unlock_vehiclepreset_schafters_cmp_guardia_stagingpoints_preset1	New ID	
+0x8b5a57bc	TextLabel32.RadioTrack		New ID	Afterimage - JUSTICE FT. RIMON
+0x8b5e9526	TextLabel32.RadioTrack		New ID	Devil Woman - CLIFF RICHARD
+0x8b654f90	TextLabel32.Discovery		New ID	VCIA Circular - B
+0x8bcfaa7f	Content32.WorldEvents.Family	switchscenech4safehousefridgejason	New ID	
+0x8bdedc98	TextLabel32.MapEntry		New ID	Pawn Shops
+0x8c48e3d5	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x8cb06568	TextLabel32.Discovery		New ID	Pete's Dodo
+0x8d3d71c4	TextLabel32.RadioTrack		New ID	CRAZY FOR YOU - LANA DEL REY
+0x8d48dc87	TextLabel32.RadioTrack		New ID	Never Come Back - CARIBOU
+0x8d87155a	TextLabel32.Discovery		New ID	Thompson Ave - N
+0x8d9236a1	TextLabel32.Discovery		New ID	Thrillbilly Mud Club Rentals
+0x8e115668	TextLabel32.Discovery		New ID	Atlantic Ave - O
+0x8e33c40e	TextLabel32.RadioTrack		New ID	Take The Money And Run - STEVE MILLER BAND
+0x8e7252aa	TextLabel32.RadioTrack		New ID	I'm A Thug - TRICK DADDY
+0x8e841d4d	TextLabel32.MapCategory		New ID	Muscle Mod Shop
+0x8e8bcde4	TextLabel32.RadioTrack		New ID	Assanssan - ALAFIA
+0x8ea59a90	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x8ee40b3d	TextLabel32.AmbientObjective		Existing ID	Buy a Fishing Lure
+0x8f1cec20	TextLabel32.Discovery		New ID	West Royale St - D
+0x8f5d7f92	TextLabel32.AmbientObjective		Existing ID	Pay Wyman for the Transgressor
+0x8f919afd	TextLabel32.Discovery		New ID	NW 15th Ave - A
+0x8fe71c98	TextLabel32.RobberyVenue		New ID	Fast Cash
+0x90307658	TextLabel32.Discovery		New ID	Millport
+0x90855183	TextLabel32.Discovery		New ID	Catalan Blvd - Q
+0x90a9afa7	TextLabel32.RadioTrack		New ID	Guap Up - ZAYLEVELTEN
+0x90ef6300	Opaque32Candidate.WeaponDamageMode	weapon_sniper_country_dm	New ID	
+0x9125e736	TextLabel32.MapEntry		New ID	Yellow Route
+0x9134e19e	TextLabel32.Discovery		New ID	SW 4th St - A
+0x914c527a	TextLabel32.RadioTrack		New ID	Loverboy - BILLY OCEAN
+0x915590c5	TextLabel32.RadioUnlock		New ID	Had A Dad - JANE'S ADDICTION
+0x9162b635	TextLabel32.Discovery		New ID	US-628 - B
+0x91b53687	TextLabel32.RadioTrack		New ID	Polk Salad Annie - TONY JOE WHITE
+0x9213b824	Content32.InventoryAward	award_collectible_weapon_heavy_gpmg_puzzscp3_01	New ID	
+0x923534da	TextLabel32.Discovery		New ID	Ocean Sound Rd - B
+0x9235cbd2	TextLabel32.Discovery		New ID	NW 8th St - A
+0x925f75a6	TextLabel32.Discovery		New ID	Impounded Stash
+0x92c2acf7	TextLabel32.Discovery		New ID	Atlantic Ave - B
+0x92ec72b0	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x93259c60	TextLabel32.RadioTrack		New ID	Intocable - DON OMAR
+0x9342a639	TextLabel32.RadioTrack		New ID	Alive and Kicking - SIMPLE MINDS
+0x934b7e0b	TextLabel32.RobberyVenue		New ID	Vice City Gun & Pawn
+0x93af197c	TextLabel32.RadioTrack		New ID	Spinning Around - KYLIE MINOGUE
+0x940fb12e	TextLabel32.RadioTrack		New ID	Adventure of a Lifetime - COLDPLAY
+0x942b289a	TextLabel32.RobberyVenue		New ID	Fleeca - VCIA
+0x947c52fd	TextLabel32.RadioTrack		New ID	Sweet Love - ANITA BAKER
+0x947d0e14	Content32.InventoryAward	award_collectible_weapon_pistol_polymer_character_dwnply_01	New ID	
+0x94cd55c9	TextLabel32.MapEntry		New ID	Keys Route
+0x96069a54	TextLabel32.RadioTrack		New ID	Even Angels Ghost - OVERMONO & KINDORA
+0x9628f35f	TextLabel32.RadioTrack		New ID	Sometimes - ERASURE
+0x963ec1c6	Opaque32Candidate.WeaponDamageMode	weapon_shotgun_sbs_dm	New ID	
+0x96866e15	Opaque32Candidate.WeaponDamageMode	weapon_autorifle_carbine_dm	New ID	
+0x9693eff9	TextLabel32.Discovery		New ID	Thompson Ave - P
+0x96f03ba8	TextLabel32.Discovery		New ID	Shorebeach Rd - B
+0x97028132	TextLabel32.Discovery		New ID	Rialto Cswy - R
+0x970fd918	TextLabel32.RadioTrack		New ID	Emotional Rescue - THE ROLLING STONES
+0x97259873	TextLabel32.Discovery		New ID	Grayson
+0x97860def	TextLabel32.Discovery		New ID	NW 19th St - A
+0x97d9d745	TextLabel32.Discovery		New ID	NW 19th St - B
+0x980131f5	TextLabel32.Discovery		New ID	SW 9th Ave - D
+0x98152b38	TextLabel32.RadioTrack		New ID	Stone Crazy - BUDDY GUY
+0x9831a88c	TextLabel32.RadioUnlock		New ID	Blood In Your Eyes - TOVE LO
+0x98a1212e	TextLabel32.Discovery		New ID	Atlantic Ave - C
+0x9971c479	TextLabel32.Discovery		New ID	SW 7th St
+0x99a402e2	TextLabel32.RadioTrack		New ID	HOT TO GO! - CHAPPELL ROAN
+0x9a2b10f0	Content32.InventoryAward	award_flow_voucher_mud_club_char_0_clothing_free_001	New ID	
+0x9aca4fa6	TextLabel32.Discovery		New ID	Rialto Cswy - M
+0x9b15c7d7	TextLabel32.Discovery		New ID	Valentine Dr - B
+0x9b4e11f3	TextLabel32.Discovery		New ID	Northbrook Dr - E
+0x9b9410e0	TextLabel32.AmbientObjective		New ID	Race Billy's Crew
+0x9c2a6ea2	Content32.InventoryAward	award_story000_randy_tier_2	New ID	
+0x9c422107	Content32.InventoryAward	award_story000_mo_tier_3	New ID	
+0x9c79a0a0	TextLabel32.RadioTrack		New ID	Stro Kyat - KAIDI TATHAM FT. STRO ELLIOT
+0x9c7f3f4e	TextLabel32.Discovery		New ID	Atlantic Ave - K
+0x9cc277db	TextLabel32.RadioTrack		New ID	Don't Tell Me - BLANCMANGE
+0x9d003a65	TextLabel32.AmbientObjective		New ID	Karin Futo
+0x9d3203c7	TextLabel32.RadioTrack		New ID	Sugar - SYSTEM OF A DOWN
+0x9d6cb579	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x9ddaf59b	TextLabel32.Discovery		New ID	SW 4th Ave - A
+0x9e385afc	TextLabel32.Discovery		New ID	I-97 - B
+0x9e51f424	TextLabel32.Discovery		New ID	SW 5th Ave - H
+0x9e79a157	TextLabel32.RadioTrack		New ID	ROCKMI - MAP.ACHE
+0x9ea3754d	TextLabel32.Discovery		New ID	NE 6th Ave - B
+0x9ea3fe88	TextLabel32.Discovery		New ID	Tracked Vehicle
+0x9eecc7fb	TextLabel32.RadioTrack		New ID	Take It On The Run - REO Speedwagon
+0x9efced7c	TextLabel32.Discovery		New ID	SW 5th Ave - G
+0x9f38fb1e	TextLabel32.Discovery		New ID	Rental Vehicle
+0x9f3ec861	TextLabel32.Discovery		New ID	SR-25 - C
+0x9f8d98ca	TextLabel32.Discovery		New ID	Rialto Cswy - F
+0x9f91df93	TextLabel32.RobberyVenue		New ID	Chido! - Ocean Beach
+0x9fc1b4c3	TextLabel32.Discovery		New ID	Impounded Stash
+0x9ff0e606	TextLabel32.Discovery		New ID	Del Rio Blvd - C
+0xa04a77b6	TextLabel32.RadioTrack		New ID	No Stress - CMD/CTRL
+0xa0757dcf	TextLabel32.Discovery		New ID	NE 6th Ave - A
+0xa07c2e66	TextLabel32.Discovery		New ID	NW 17th St - B
+0xa1421187	TextLabel32.RadioTrack		New ID	Passion - THE FLIRTS
+0xa16ef313	TextLabel32.RadioTrack		New ID	Hit The Freeway - TONI BRAXTON FT. LOON
+0xa17b80f7	TextLabel32.MapCategory		New ID	Vintage Mod Shop
+0xa1963c5a	Content32.InventoryAward	award_unlock_vehiclemod_yougaxl_livery_deathmetal_001	New ID	
+0xa196a27f	TextLabel32.Discovery		New ID	Tequesta North
+0xa1a1915f	TextLabel32.RobberyVenue		New ID	Leonida Truck Stop
+0xa1a1b6da	TextLabel32.Discovery		New ID	SW 10th Ave - A
+0xa21f22b2	TextLabel32.AmbientObjective		Existing ID	Meet the Stuntman
+0xa23ed6b7	TextLabel32.RadioTrack		New ID	Bickering (Max Dean Remix) - BLACK LOUNGE
+0xa23f2f17	TextLabel32.Discovery		New ID	Northside Ave - A
+0xa30f66cc	Content32.InventoryAward	award_flow_voucher_keys_boss_gunshop_clothing_gift	New ID	
+0xa310962e	TextLabel32.RadioTrack		New ID	Brujeria - EL GRAN COMBO DE PUERTO RICO
+0xa3153694	TextLabel32.RadioTrack		New ID	Lawyers, Guns And Money - WARREN ZEVON
+0xa362a29f	TextLabel32.Discovery		New ID	Northbrook Dr - B
+0xa36cc9dc	TextLabel32.Discovery		New ID	Impounded Stash
+0xa3b0afb2	TextLabel32.RadioTrack		New ID	Al Zman Saib - FADOUL
+0xa3b92e52	TextLabel32.Discovery		New ID	Admiral Cswy - A
+0xa497fd01	TextLabel32.RadioTrack		New ID	Blow A Check - ZOEY DOLLAZ
+0xa50fe83b	TextLabel32.Discovery		New ID	North Vice Ave - L
+0xa58c2657	TextLabel32.RadioTrack		New ID	Birdland - WEATHER REPORT
+0xa58e25ef	TextLabel32.AmbientObjective		New ID	Meet Under the Bridge
+0xa5b2dbf2	TextLabel32.Discovery		New ID	Azelia St - A
+0xa6045d3e	TextLabel32.RadioTrack		New ID	Countess Bathory - VENOM
+0xa60da86b	TextLabel32.RadioTrack		New ID	DARE - GORILLAZ FT. SHAUN RYDER & ROSES GABOR
+0xa613fbea	TextLabel32.RadioTrack		New ID	1901 - PHOENIX
+0xa61b0211	TextLabel32.Discovery		New ID	Thompson Ave - B
+0xa6410ac5	Content32.WorldEvents.Family	switchscenech3safehousefridgejason	New ID	
+0xa65d167a	TextLabel32.Discovery		New ID	Draper Island
+0xa67459ff	TextLabel32.RadioTrack		New ID	Gabriela - KATSEYE
+0xa6af67f1	TextLabel32.Discovery		New ID	NW 9th Ave - F
+0xa780cd89	TextLabel32.MapEntry		New ID	Purple Route
+0xa7c3149d	TextLabel32.Discovery		New ID	Atlantic Ave - M
+0xa81fa8b9	TextLabel32.RadioTrack		New ID	You Might Think - The Cars
+0xa8d15ccb	TextLabel32.RadioTrack		New ID	No Hay Cama Pa' Tanta Gente - EL GRAN COMBO DE PUERTO RICO
+0xa9755ff3	TextLabel32.MapEntry		New ID	White Route
+0xa991146c	TextLabel32.Discovery		New ID	Vice Civic Center
+0xaa17e1b9	TextLabel32.RadioTrack		New ID	You're Makin' Me High - TONI BRAXTON
+0xaa3e3acb	TextLabel32.RobberyVenue		New ID	Payday Loans Store - Little Cuba
+0xaaaa378f	TextLabel32.RadioTrack		New ID	What's Happenin! - YING YANG TWINS FT. TRICK DADDY
+0xaadf1530	Content32.InventoryAward	award_collectible_weapon_revolver_civilian_excon_discocp1_01	New ID	
+0xab0b973f	TextLabel32.RadioTrack		New ID	Cars And Girls - PREFAB SPROUT
+0xab208b20	TextLabel32.MapCategory		New ID	Hot Rod Mod Shop
+0xab5dd424	TextLabel32.AmbientObjective		New ID	Meet at Frank's Waffles
+0xab5ea645	TextLabel32.RadioTrack		New ID	Gye Wani - PAT THOMAS FT. EBO TAYLOR
+0xabd9a24f	TextLabel32.AmbientObjective		Existing ID	Clock In
+0xac61a681	TextLabel32.Discovery		New ID	Cicada Ave - A
+0xac65cef7	TextLabel32.RadioTrack		New ID	Bad Love - ERIC CLAPTON
+0xacebafd0	TextLabel32.RobberyVenue		New ID	Quick Buck - Hamlet
+0xad75a26f	TextLabel32.RadioTrack		New ID	Forever More - MOLOKO
+0xad9c1d69	TextLabel32.Discovery		New ID	Westbrook Dr - H
+0xadc5771a	TextLabel32.RadioTrack		New ID	Maputo - BOB JAMES & DAVID SANBORN
+0xaddab64b	TextLabel32.RadioTrack		New ID	Love The One You're With - STEPHEN STILLS
+0xade20c9c	TextLabel32.RadioTrack		New ID	Bright Lights, Big City - KEITH RICHARDS
+0xadf79b3f	TextLabel32.Discovery		New ID	Vice City Airport Central
+0xae230f6a	TextLabel32.Discovery		New ID	NW 4th Ave - I
+0xae87c592	Content32.InventoryAward	award_story000_mo_tier_4	New ID	
+0xae9ceb59	TextLabel32.Discovery		New ID	Northside Ave - B
+0xaeab9088	TextLabel32.Discovery		New ID	Thompson Ave - K
+0xaec4bfb6	TextLabel32.RadioTrack		New ID	No Regrets - THE WALKER BROTHERS
+0xaecf6e80	TextLabel32.Discovery		New ID	Bayside Dr
+0xaf0a0bd3	TextLabel32.RobberyVenue		New ID	Kowalski
+0xaf46f16c	TextLabel32.RadioTrack		New ID	Baby Scratch My Back - SLIM HARPO
+0xb0432f0f	TextLabel32.RadioTrack		New ID	SEX BILLS BASS THRILLS - AYRA STARR
+0xb09f49e3	Opaque32Candidate.WeaponDamageMode	weapon_autorifle_assault_dm	New ID	
+0xb19a85b3	TextLabel32.RadioTrack		New ID	Chorrito Pa Las Animas - FEID
+0xb19ac701	TextLabel32.AmbientObjective		New ID	Annis Hellion
+0xb1e05496	Content32.WorldEvents.Family	switchscenesafehouseexithotel	New ID	
+0xb1f4a352	TextLabel32.RadioTrack		New ID	Someday - MARIAH CAREY
+0xb2974779	TextLabel32.RadioTrack		New ID	Get It Right Next Time - GERRY RAFFERTY
+0xb2a9a1a6	TextLabel32.AmbientObjective		Existing ID	BF Bandito
+0xb2b3546e	TextLabel32.RadioTrack		New ID	Kumbia Dark - Kumbia Queers
+0xb2e34099	TextLabel32.Discovery		New ID	Mirimar Dr - C
+0xb30a2147	TextLabel32.AmbientObjective		New ID	Find Sharktooth Island
+0xb31d2206	TextLabel32.Discovery		New ID	SW 10th Ave - B
+0xb32bc15c	TextLabel32.Discovery		New ID	Thompson Ave - E
+0xb32d0dea	TextLabel32.Discovery		New ID	Catalan Blvd - I
+0xb32d1066	TextLabel32.RadioUnlock		New ID	Money For Nothing - DIRE STRAITS
+0xb3604403	TextLabel32.RadioTrack		New ID	Who Found Who - JELLYBEAN FT. ELISA FIORILLO
+0xb3f6499e	TextLabel32.RadioTrack		New ID	Urgent - FOREIGNER
+0xb46d00eb	TextLabel32.RadioTrack		New ID	Kuku-Cha Ku-Cha - HANSEL Y RAUL
+0xb57e7ef6	TextLabel32.RadioTrack		New ID	All Again - ROSE GRAY
+0xb596671e	TextLabel32.Discovery		New ID	NW 4th Ave - F
+0xb59bc552	TextLabel32.Discovery		New ID	Waning Sands
+0xb5ae96aa	TextLabel32.RadioTrack		New ID	The Boy Is Mine - BRANDY & MONICA
+0xb5b62d98	TextLabel32.Discovery		New ID	Catalan Blvd - H
+0xb6d01c44	TextLabel32.RadioTrack		New ID	Rubber Band Man - T.I.
+0xb70b7289	TextLabel32.RadioTrack		New ID	Shine - BOOTY LUV
+0xb70efc2e	TextLabel32.RobberyVenue		New ID	Fleeca - Tequesta
+0xb73a23d6	TextLabel32.RadioTrack		New ID	Heart To Heart - KENNY LOGGINS
+0xb75f0eeb	TextLabel32.RadioTrack		New ID	Pavo Real - JOSÉ LUIS RODRÍGUEZ
+0xb79571c8	TextLabel32.Discovery		New ID	Thompson Ave - D
+0xb7e41696	TextLabel32.RadioTrack		New ID	OFF MY CHEST - DJ STEVIE J
+0xb821da19	TextLabel32.RadioUnlock		New ID	I Guess That's Why They Call It The Blues - ELTON JOHN
+0xb82478de	TextLabel32.RadioTrack		New ID	Besito De Coco - CELIA CRUZ, JUSTO BETANCOURT, JOHNNY PACHECO & PAPO LUCCA
+0xb83fa23d	TextLabel32.AmbientObjective		Existing ID	Pay Wyman for the Deviant
+0xb8820648	TextLabel32.RadioTrack		New ID	Voices - RUSS BALLARD
+0xb8930655	TextLabel32.Discovery		New ID	SR-25 - D
+0xb895392e	TextLabel32.MapEntry		New ID	Metro
+0xb90891e6	TextLabel32.Discovery		New ID	West Royale St - F
+0xb954516c	TextLabel32.Discovery		New ID	Vice City Arts Center
+0xb9652f7e	TextLabel32.Discovery		New ID	Atlantic Ave - J
+0xb9b8ee88	TextLabel32.RadioTrack		New ID	Player's Ball - OUTKAST
+0xba09494d	TextLabel32.AmbientObjective		Existing ID	Building the Transgressor
+0xbae04908	TextLabel32.RobberyVenue		New ID	Slushsquatch
+0xbafa9ddd	TextLabel32.RadioTrack		New ID	Freek-A-Leek - PETEY PABLO
+0xbb674de5	TextLabel32.Discovery		New ID	Tracked Vehicle
+0xbb8f42cf	TextLabel32.Discovery		New ID	Shoreline Park
+0xbb954506	TextLabel32.RadioTrack		New ID	Electric Feel - MGMT
+0xbbbe71d1	TextLabel32.RadioTrack		New ID	Smokestack Lightnin' - HOWLIN' WOLF
+0xbc0c6be8	TextLabel32.AmbientObjective		New ID	Meet with the Dodos Contact
+0xbc3bc2b2	Content32.InventoryAward	award_unlock_vehiclepreset_schafter3_cmp_guardia_stagingpoints_preset1	New ID	
+0xbc41916e	Content32.InventoryAward	award_lure_freshwater_special_001	New ID	
+0xbc5e7181	TextLabel32.RadioTrack		New ID	Coming Around Again - CARLY SIMON
+0xbc767d04	TextLabel32.Discovery		New ID	Rialto Cswy - Q
+0xbd1bdbbf	TextLabel32.RadioTrack		New ID	Working With Fire And Steel - CHINA CRISIS
+0xbd51cffe	TextLabel32.RadioTrack		New ID	Let's Rock - KODAK BLACK & DON TOLIVER
+0xbd762440	TextLabel32.RadioTrack		New ID	Blood In Your Eyes - TOVE LO
+0xbd8b7577	TextLabel32.Discovery		New ID	North Vice Ave - G
+0xbe396dcc	TextLabel32.RadioTrack		New ID	Who Dat - JT MONEY FT. SOLÉ
+0xbe59a0ca	TextLabel32.Discovery		New ID	NW 16th Ave - A
+0xbe746791	TextLabel32.RobberyVenue		New ID	Hair By Clair
+0xbec74f0b	TextLabel32.AmbientObjective		New ID	Investigate the Laptop
+0xbf33cf8f	TextLabel32.RobberyVenue		New ID	Neo Paloma Rooftop Bar
+0xbf97e82c	TextLabel32.RadioTrack		New ID	Got Your Money - OL' DIRTY BASTARD FT. KELIS
+0xbfbb67f9	Content32.InventoryAward	award_story000_mo_tier_5	New ID	
+0xbfc5ad93	TextLabel32.Discovery		New ID	Shore Dr - A
+0xbfe5813e	TextLabel32.Discovery		New ID	SND Data Center
+0xc0298c24	TextLabel32.Discovery		New ID	Black Dragon Mallard
+0xc050144f	TextLabel32.RadioTrack		New ID	I Gotta Try - MICHAEL MCDONALD
+0xc0fb53be	TextLabel32.RadioTrack		New ID	LEFT WRIST - BOSSMAN DLOW
+0xc19ba56c	Opaque32Candidate.WeaponDamageMode	weapon_pistol_polymer_dm	New ID	
+0xc1c46b8d	TextLabel32.AmbientObjective		New ID	Inkomplete Tattoo Co.
+0xc28114e8	TextLabel32.Discovery		New ID	Tequesta
+0xc283630c	TextLabel32.RadioTrack		New ID	Naughty Naughty - JOHN PARR
+0xc2d4784c	TextLabel32.Discovery		New ID	NE 17th St
+0xc2deddec	TextLabel32.RadioTrack		New ID	Gold Dust Woman - WAYLON JENNINGS
+0xc30e5225	TextLabel32.RadioTrack		New ID	Cheap Thrills - SIA
+0xc3f3cb76	TextLabel32.RadioTrack		New ID	Crush - JENNIFER PAIGE
+0xc450d263	TextLabel32.Discovery		New ID	NW 18th Ave - C
+0xc4939f5d	TextLabel32.Discovery		New ID	Atlantic Ave - R
+0xc4c8d1af	TextLabel32.RadioTrack		New ID	Bad Girl - USHER
+0xc4ec8e7a	TextLabel32.RadioTrack		New ID	Cocaine - ERIC CLAPTON
+0xc4fe5eb7	TextLabel32.Discovery		New ID	Thompson Ave - F
+0xc5608ae6	TextLabel32.RadioTrack		New ID	No Rain, No Flowers - THE BLACK KEYS
+0xc5896b4e	TextLabel32.Discovery		New ID	NW 4th Ave - D
+0xc5c2cd64	TextLabel32.Discovery		New ID	Thompson Ave - H
+0xc63a2c36	TextLabel32.Discovery		New ID	West Royale St - C
+0xc6830170	TextLabel32.RadioTrack		New ID	Get Your Number - MARIAH CAREY FT. JERMAINE DUPRI
+0xc6bd0bc7	TextLabel32.RadioTrack		New ID	Get It On Tonite - MONTELL JORDAN
+0xc6d022df	TextLabel32.RadioTrack		New ID	Let it Go - MIND AGAINST
+0xc6da1816	TextLabel32.RobberyVenue		New ID	Ayoka Jewelers
+0xc6df704b	TextLabel32.RadioTrack		New ID	Got Dat - POOH SHIESTY
+0xc6e29b0f	TextLabel32.RadioTrack		New ID	Black Pepper - YORUBA SINGERS
+0xc70c4630	TextLabel32.AmbientObjective		New ID	Join AudaCity?
+0xc71614d8	TextLabel32.Discovery		New ID	Rialto Cswy - O
+0xc7303bb8	TextLabel32.RadioTrack		New ID	4EVA - SHYGIRL, EMPRESS OF & KINGDOM
+0xc732a947	TextLabel32.Discovery		New ID	NE 5th Ave - C
+0xc737c2d9	TextLabel32.Discovery		New ID	SR-25 - B
+0xc765da2c	TextLabel32.Discovery		New ID	Kayak
+0xc77916b8	TextLabel32.Discovery		New ID	Discovery St - B
+0xc780c07a	TextLabel32.RobberyVenue		New ID	Marbles - Downtown
+0xc7bd422f	TextLabel32.Discovery		New ID	Suppressed Gun
+0xc7d35961	TextLabel32.RadioTrack		New ID	I Just Came To Pop It - OFFSET
+0xc7eb4c7a	TextLabel32.Discovery		New ID	Rental Vehicle
+0xc82b9eef	TextLabel32.RadioTrack		New ID	Turn Me On - KEVIN LYTTLE
+0xc89c771d	TextLabel32.RadioTrack		New ID	Step In The Arena - GANG STARR
+0xc8b89d3b	TextLabel32.RadioTrack		New ID	Black Cars - Gino Vannelli
+0xc930e978	TextLabel32.Discovery		New ID	Tracked Vehicle
+0xc994a2e9	TextLabel32.RadioTrack		New ID	Say It Right - ALIM QASIMOV & FARGANA QASIMOVA
+0xc9fd6894	TextLabel32.RadioTrack		New ID	Sandunguea - ARCA
+0xca20bc02	TextLabel32.Discovery		New ID	Mariner's Hwy - B
+0xca4d2d60	TextLabel32.RadioTrack		New ID	Que Bueno Baila Usted - BENNY MORÉ
+0xca51483a	TextLabel32.Discovery		New ID	Del Rio Blvd - J
+0xca6829cc	TextLabel32.Discovery		New ID	Thompson Ave - M
+0xca6e79f2	TextLabel32.RadioTrack		New ID	E=MC2 - BIG AUDIO DYNAMITE
+0xcab74455	Opaque32Candidate.WeaponDamageMode	weapon_thrown_bomb_dm	New ID	
+0xcb1dd5e1	TextLabel32.RadioTrack		New ID	Talkin' To Myself Again - TAMMY WYNETTE
+0xcb2320da	TextLabel32.RadioTrack		New ID	El Tigueron - JOSSIE ESTEBAN & LA PATRULLA 15
+0xcbcace69	Content32.InventoryAward	award_lure_saltwater_med_001	New ID	
+0xcc4188da	TextLabel32.RadioTrack		New ID	Feenin' - JODECI
+0xcc474fe2	TextLabel32.RobberyVenue		New ID	Hank's Waffles
+0xcc692393	TextLabel32.RadioTrack		New ID	Roller - APRIL WINE
+0xcc73653f	TextLabel32.RadioTrack		New ID	Winners - STANLEY CLARKE & GEORGE DUKE
+0xcca20739	TextLabel32.AmbientObjective		New ID	Access and search the Storage Unit
+0xcd4a16c2	TextLabel32.Discovery		New ID	Catalan Blvd - U
+0xcd6caa08	TextLabel32.AmbientObjective		New ID	Declasse Vamos
+0xcdb6edae	Content32.InventoryAward	award_collectible_weapon_pistol_service_character_raul_01	New ID	
+0xce49ad3c	TextLabel32.Discovery		New ID	NW 9th St - B
+0xceb9db02	Opaque32Candidate.WeaponDamageMode	weapon_sniper_country_dm_non_lethal	New ID	
+0xcefa9c34	TextLabel32.Discovery		New ID	Capri
+0xcf077169	TextLabel32.RobberyVenue		New ID	Asian Fusion
+0xcf53a2e1	TextLabel32.AmbientObjective		New ID	Rob the Party
+0xcf5c8196	TextLabel32.RobberyVenue		New ID	Roval Jewelry
+0xcfd0bdae	TextLabel32.Discovery		New ID	SW 9th Ave - A
+0xcfdfd158	TextLabel32.RobberyVenue		New ID	Skala
+0xcff99969	TextLabel32.RadioTrack		New ID	Blue Guitar - EARL HOOKER
+0xd004e5ee	TextLabel32.RadioTrack		New ID	Canalla - ROMEO SANTOS & EL CHAVAL DE LA BACHATA
+0xd01bc3c1	TextLabel32.RobberyVenue		New ID	ShoreFront - Ocean Beach
+0xd01f3df0	TextLabel32.AmbientObjective		New ID	Return to Shirley
+0xd053a6f4	TextLabel32.Discovery		New ID	Thompson Ave - G
+0xd0873ca0	TextLabel32.AmbientObjective		Existing ID	Building the Mamba GT
+0xd0ccf0be	TextLabel32.Discovery		New ID	South Vice Ave - C
+0xd18966be	TextLabel32.RobberyVenue		New ID	Avery Pawn
+0xd1ca326e	TextLabel32.Discovery		New ID	NE 1st Ave - E
+0xd211fef6	TextLabel32.AmbientObjective		New ID	Meet Under the Bridge
+0xd27c2645	TextLabel32.Discovery		New ID	NW 9th St - C
+0xd2c59a22	TextLabel32.RadioTrack		New ID	Walking On The Moon - THE POLICE
+0xd2c62eff	TextLabel32.Discovery		New ID	Stash Bag
+0xd3413af0	TextLabel32.RadioUnlock		New ID	Lazy - X-PRESS 2 FT. DAVID BYRNE
+0xd351ad4b	TextLabel32.RadioTrack		New ID	Mine O' Mine - ALUNA & JAYDA G
+0xd3e0c2a7	TextLabel32.RadioTrack		New ID	Kiss You All Over - EXILE
+0xd3fca6dc	JOAAT32.WorldEvents.Name	dinosaur world	New ID	
+0xd4309c9b	TextLabel32.RadioTrack		New ID	Better Be Good To Me - TINA TURNER
+0xd4ec61c1	Opaque32Candidate.ScenarioSchema	CScenarioPointCollectibleComponentDef	New ID	
+0xd515e611	TextLabel32.Discovery		New ID	Del Rio Blvd - A
+0xd57df41e	TextLabel32.RadioTrack		New ID	You Can Have Her - GEORGE JONES & JOHNNY PAYCHECK
+0xd5b2b56f	TextLabel32.RadioTrack		New ID	In The Air Tonight - PHIL COLLINS
+0xd5d5f06c	TextLabel32.Discovery		New ID	NW 4th Ave - B
+0xd6195a40	TextLabel32.MapEntry		New ID	Big Bank Jobs
+0xd6754bd4	TextLabel32.Discovery		New ID	Cicada Ave - B
+0xd6908799	TextLabel32.RadioTrack		New ID	Nothin' But A Good Time - POISON
+0xd6a34b79	TextLabel32.RadioTrack		New ID	Sports Car - TATE MCRAE
+0xd6c45b5e	TextLabel32.Discovery		New ID	Impounded Stash
+0xd6fac423	TextLabel32.Discovery		New ID	Harbor Sound Dr - B
+0xd74772d6	TextLabel32.Discovery		New ID	Thompson Ave - I
+0xd77d201f	TextLabel32.Discovery		New ID	NW 9th St - A
+0xd785cac3	TextLabel32.Discovery		New ID	NW 18th Ave - A
+0xd795536a	TextLabel32.RadioUnlock		New ID	Dr. Feelgood - MÖTLEY CRÜE
+0xd7db4ea9	Opaque32Candidate.WeaponDamageMode	weapon_smg_compact_dm	New ID	
+0xd8836957	TextLabel32.Discovery		New ID	Catalan Blvd - C
+0xd89f15ab	TextLabel32.RadioTrack		New ID	Over the Wall - TESTAMENT
+0xd8ebe8d5	TextLabel32.RadioTrack		New ID	Take Me Home Tonight - Eddie Money
+0xd8f1640f	TextLabel32.Discovery		New ID	Harbor Key Loop
+0xd993e016	TextLabel32.Discovery		New ID	Kyle's Mallard
+0xd9af49b7	TextLabel32.RadioTrack		New ID	Oe Batla Kae - DE MOGUL SA FT. MS MO & MAKHENSA
+0xd9c273dd	TextLabel32.RadioTrack		New ID	Blood And Thunder - MASTODON
+0xda4fafb6	TextLabel32.Discovery		New ID	SW 5th Ave - C
+0xda89f83d	TextLabel32.Discovery		New ID	Atlantic Ave - Q
+0xdb29e62c	TextLabel32.Discovery		New ID	NW 3rd St - C
+0xdb4c121c	TextLabel32.Discovery		New ID	Tracked Vehicle
+0xdb6ec2bd	TextLabel32.RadioTrack		New ID	Friends And Strangers - DAVE GRUSIN
+0xdba61108	TextLabel32.RadioTrack		New ID	Just Like Heaven - THE CURE
+0xdc3f064c	TextLabel32.Discovery		New ID	Catalan Blvd - J
+0xdc4ed606	Content32.WorldEvents.Family	ie_gngfs	New ID	
+0xdc9b9efe	TextLabel32.Discovery		New ID	SW 5th Ave - A
+0xdcfd9531	TextLabel32.RadioTrack		New ID	Ni Le Cabe - YOUNG MIKO
+0xdd15e527	TextLabel32.RadioTrack		New ID	Always There - RONNIE LAWS
+0xdd9dac37	TextLabel32.RadioTrack		New ID	COLLECT THE COMMAS - PAWSA
+0xddfc581e	TextLabel32.RadioTrack		New ID	Back To New Orleans - LIGHTNIN' HOPKINS
+0xde1e00c2	TextLabel32.Discovery		New ID	Catalan Blvd - B
+0xde1eb4e1	TextLabel32.AmbientObjective		Existing ID	Building the Riata
+0xde4544d4	TextLabel32.RadioTrack		New ID	Nobel - TOURÉ KUNDA
+0xde679878	Content32.WorldEvents.Family	freewayprotest	New ID	
+0xde8ea116	TextLabel32.Discovery		New ID	NW 19th St - C
+0xdf8dc55b	TextLabel32.RadioTrack		New ID	I Feel Love - CHLOÉ CAILLET & MYD
+0xdfe2c1dd	TextLabel32.Discovery		New ID	South Vice Ave - B
+0xe0198b6f	Content32.InventoryAward	award_unlock_vehiclepreset_gauntlet5_excon_shippingcontainer_preset1	New ID	
+0xe025fee4	TextLabel32.RobberyVenue		New ID	Cup & Squeeze
+0xe05b82c4	TextLabel32.Discovery		New ID	I-97 - A
+0xe0779562	TextLabel32.RadioTrack		New ID	Don Da Da - YOUNG NUDY
+0xe0cc0924	TextLabel32.AmbientObjective		New ID	Fence Stolen Goods
+0xe0ef1abc	TextLabel32.Discovery		New ID	Gloriana Key Rd - B
+0xe10acc3e	TextLabel32.RadioTrack		New ID	Love Song - SIMPLE MINDS
+0xe1354969	Content32.WorldEvents.Family	switchscenech2safehousemirrorlucia	New ID	
+0xe1393a56	TextLabel32.RadioTrack		New ID	I - BLACK SABBATH
+0xe179f5d0	TextLabel32.RadioTrack		New ID	Miss Me Blind - CULTURE CLUB
+0xe1bfe441	TextLabel32.RadioTrack		New ID	Disparate Youth - SANTIGOLD
+0xe1c45358	TextLabel32.Discovery		New ID	SW 4th St - B
+0xe22b5a66	TextLabel32.RobberyVenue		New ID	Cash Flow
+0xe2607c48	TextLabel32.RobberyVenue		New ID	Lombank - Ocean Beach
+0xe3624823	TextLabel32.RadioTrack		New ID	Fame Is A Gun - ADDISON RAE
+0xe3c55542	TextLabel32.RadioTrack		New ID	Do I (Remix) - PHYNO & BURNA BOY
+0xe3dcb107	TextLabel32.RadioUnlock		New ID	Prove It To You - BRITTANY HOWARD
+0xe4043396	TextLabel32.RadioTrack		New ID	Sicily' Box - VENNA, YUSSEF DAYES, MARCO BERNARDIS FT. ROCCO PALLADINO
+0xe47c425b	TextLabel32.Discovery		New ID	NW 12th St - A
+0xe4cee33c	TextLabel32.Discovery		New ID	Rialto Cswy - L
+0xe4f1b0a5	Content32.InventoryAward	award_lure_saltwater_large_001	New ID	
+0xe51166a6	TextLabel32.RadioTrack		New ID	Sober - TOOL
+0xe58bf67b	TextLabel32.RadioTrack		New ID	When the Lights Go Out - NAKED EYES
+0xe5b6ee06	TextLabel32.AmbientObjective		New ID	Blood Sweat and Gear
+0xe5bc7ec8	TextLabel32.AmbientObjective		New ID	Build a Nest Egg
+0xe61a5e22	TextLabel32.AmbientObjective		New ID	Painkiller Supplier
+0xe7086449	JOAAT32.WorldEvents.Name	motorcycle in tree	New ID	
+0xe7467541	TextLabel32.RadioTrack		New ID	White Horse - LAID BACK
+0xe753ab63	TextLabel32.Discovery		New ID	US-9 - A
+0xe7918e2d	TextLabel32.Discovery		New ID	NE 4th Ave - B
+0xe7bde5fe	Content32.WorldEvents.Family	luciabodybuilderdeadlift	New ID	
+0xe7cb8e2f	TextLabel32.AmbientObjective		Existing ID	Meet with the Dodos Contact
+0xe7cd1680	TextLabel32.RadioTrack		New ID	Shooting Shark - Blue Öyster Cult
+0xe7f0ec5f	TextLabel32.RadioTrack		New ID	How Far - NO11 & AYJAY BOBO FT. MONOCHROME
+0xe85f3586	TextLabel32.RobberyVenue		New ID	Richardson Jewelry & Diamonds
+0xe861713f	TextLabel32.RadioTrack		New ID	Another Life - KANO
+0xe8631ab8	TextLabel32.RadioTrack		New ID	Payback - SLAYER
+0xe9129180	TextLabel32.Discovery		New ID	Del Rio Blvd - H
+0xe9164d0f	TextLabel32.Discovery		New ID	Tracked Vehicle
+0xe9186953	TextLabel32.RadioTrack		New ID	Girls - TSHA FT. ROSE GRAY
+0xe97d8b07	TextLabel32.AmbientObjective		Existing ID	Meet with the Dodos Contact
+0xe98bbd9f	TextLabel32.RadioTrack		New ID	This Is The Day - THE THE
+0xea2ff965	TextLabel32.AmbientObjective		Existing ID	Buy a Fishing Lure
+0xea58417c	TextLabel32.AmbientObjective		New ID	Declasse Yosemite 1500
+0xea8eefe7	TextLabel32.RadioTrack		New ID	Giza - BURNA BOY FT. SEYI VIBEZ
+0xeb10c1b2	TextLabel32.RadioTrack		New ID	TRDWFE - RINA SAWAYAMA
+0xeb8d46a8	TextLabel32.Discovery		New ID	Westbrook Dr - D
+0xebdfb9a4	TextLabel32.RadioTrack		New ID	I'm Alright - Kenny Loggins
+0xebef8e8e	TextLabel32.RadioTrack		New ID	Modaji - DAVE GRUSIN
+0xec077dc6	TextLabel32.AmbientObjective		New ID	Practice on the Safe
+0xec175be6	TextLabel32.RobberyVenue		New ID	Pearl House Hair Salon
+0xec193524	TextLabel32.Discovery		New ID	Stockyard Speedshop Rentals
+0xec342d7b	TextLabel32.RadioTrack		New ID	Amanece - ANUEL AA & HAZE
+0xec6970ff	TextLabel32.RadioTrack		New ID	Águia Não Come Mosca - AZYMUTH
+0xec6ad8fd	TextLabel32.AmbientObjective		Existing ID	Help Papa Audacity
+0xec771cfc	Content32.WorldEvents.Family	switchscenesafehouseexitpenthouse	New ID	
+0xed0edaaf	TextLabel32.Discovery		New ID	West Royale St - A
+0xeda80a03	TextLabel32.Discovery		New ID	Koko Blvd - A
+0xee251418	TextLabel32.RadioTrack		New ID	Waymore's Blues - WAYLON JENNINGS
+0xee55f0f2	TextLabel32.Discovery		New ID	NE 19th St
+0xeebdbc43	TextLabel32.Discovery		New ID	Admiral Dr - B
+0xef33aef9	Opaque32Candidate.ScenarioSchema	PositionAndHeading	New ID	
+0xf01dba18	TextLabel32.Discovery		New ID	Peacock Bay
+0xf055b73e	TextLabel32.RadioTrack		New ID	Hai Capito O No? - RON
+0xf1122590	TextLabel32.Discovery		New ID	Rialto Cswy - D
+0xf14b2ec6	TextLabel32.Discovery		New ID	North Vice Ave - F
+0xf19a609c	TextLabel32.AmbientObjective		New ID	Meet at Frank's Waffles
+0xf1eade63	TextLabel32.Discovery		New ID	Omega Pkwy
+0xf1ff0df6	TextLabel32.Discovery		New ID	Tracked Vehicle
+0xf235c22f	TextLabel32.RadioTrack		New ID	Good Thing - FINE YOUNG CANNIBALS
+0xf2629293	TextLabel32.MapEntry		New ID	Pink Route
+0xf29f6aec	TextLabel32.Discovery		New ID	Admiral Dr - A
+0xf2b61147	TextLabel32.RadioUnlock		New ID	The Conversation - HANK WILLIAMS JR. & WAYLON JENNINGS
+0xf2c9b1f9	TextLabel32.RadioTrack		New ID	Give Me All Your Luvin' - MADONNA FT. NICKI MINAJ & M.I.A.
+0xf2c9c87d	Content32.WorldEvents.Family	switchsceneworkoutbenchpressbasement	New ID	
+0xf30619ec	JOAAT32.WorldEvents.Name	safehouse pet - jason	New ID	
+0xf3ad792c	TextLabel32.RadioTrack		New ID	Things Can Only Get Better - HOWARD JONES
+0xf3cd1206	TextLabel32.RadioTrack		New ID	Tennessee Flat Top Box - ROSANNE CASH
+0xf445131c	TextLabel32.RadioTrack		New ID	Time Machine - KITTY CA$H, THUNDERCAT & JAMES FAUNTLEROY
+0xf4eee740	TextLabel32.MapEntry		New ID	Towable ATMs
+0xf546b096	TextLabel32.RadioTrack		New ID	Good Ones - CHARLI XCX
+0xf570fa48	TextLabel32.RadioUnlock		New ID	LEFT WRIST - BOSSMAN DLOW
+0xf57a71e9	TextLabel32.RadioTrack		New ID	Abusadora - WILFRIDO VARGAS
+0xf598ec9e	TextLabel32.AmbientObjective		New ID	Join AudaCity?
+0xf5ddae29	TextLabel32.RadioTrack		New ID	Dancing On The Ceiling - LIONEL RICHIE
+0xf632a876	TextLabel32.AmbientObjective		New ID	Send More Money to Lorena
+0xf65be619	TextLabel32.RadioUnlock		New ID	Blood In Your Eyes - TOVE LO
+0xf68b8c45	Content32.InventoryAward	award_unlock_vehiclepreset_tempesta_unique_yellow_preset1	New ID	
+0xf6a3b889	TextLabel32.Discovery		New ID	Tracked Vehicle
+0xf6a804f4	TextLabel32.Discovery		New ID	SW 9th Ave - C
+0xf6ba785a	TextLabel32.RadioTrack		New ID	CeeSeeMee - PIONAL
+0xf6bff0da	TextLabel32.Discovery		New ID	NE 1st Ave - C
+0xf6d7935c	TextLabel32.RadioTrack		New ID	The Trooper - IRON MAIDEN
+0xf6f5dfab	TextLabel32.RadioTrack		New ID	Shattered Dreams - JOHNNY HATES JAZZ
+0xf7a469e2	TextLabel32.Discovery		New ID	NE 1st Ave - D
+0xf7aac57f	TextLabel32.RadioTrack		New ID	Ride Wit U - JOE FT. G-UNIT
+0xf7f889b5	TextLabel32.RadioTrack		New ID	Nonstop - DRAKE
+0xf7fa530b	TextLabel32.Discovery		New ID	Catalan Blvd - P
+0xf81b0c02	TextLabel32.RadioTrack		New ID	Rotation - HERB ALPERT
+0xf834fd08	TextLabel32.Discovery		New ID	Basin Dr
+0xf86687c8	TextLabel32.RadioTrack		New ID	Motivation - KELLY ROWLAND FT. LIL WAYNE
+0xf9003157	Content32.WorldEvents.Family	switchscenech4safehousetvlucia	New ID	
+0xf91a6ec4	Opaque32Candidate.WeaponDamageMode	weapon_launched_rpg_homing_dm	New ID	
+0xf934de1f	TextLabel32.Discovery		New ID	Gulf St
+0xf99716c4	TextLabel32.RadioTrack		New ID	Bring It On Home - SONNY BOY WILLIAMSON II
+0xf997b82d	TextLabel32.MapEntry		New ID	Bus Stops
+0xf9bd387a	TextLabel32.Discovery		New ID	Mariner's Hwy - A
+0xfa0eace5	TextLabel32.Discovery		New ID	Impounded Stash
+0xfa1eb46a	TextLabel32.Discovery		New ID	NE 5th Ave - D
+0xfa590228	TextLabel32.RadioTrack		New ID	Wanderlust - THE WEEKND
+0xfa5c4542	JOAAT32.WorldEvents.Name	club boss friend - lucia	New ID	
+0xfa6fd24b	TextLabel32.RadioTrack		New ID	Digits - YOUNG THUG
+0xfaf94e4c	TextLabel32.Discovery		New ID	NW 8th Ave - A
+0xfb363992	TextLabel32.RadioTrack		New ID	DVNO - JUSTICE
+0xfb4be36e	TextLabel32.RadioTrack		New ID	Shake You Down - GREGORY ABBOTT
+0xfb8cde8b	Content32.WorldEvents.Family	switchscenech2safehousemirrorjason	New ID	
+0xfc2e7c1c	TextLabel32.Discovery		New ID	Del Rio Blvd - I
+0xfc314156	TextLabel32.RadioTrack		New ID	Nuestra Canción - ELVIS CRESPO
+0xfca7162a	TextLabel32.RadioTrack		New ID	Sin City - AC/DC
+0xfcb9247a	TextLabel32.RadioTrack		New ID	Only Happy When It Rains - GARBAGE
+0xfcdd6cd2	TextLabel32.RadioTrack		New ID	Lie To Me - CHRIS ISAAK
+0xfd51b63f	TextLabel32.RadioTrack		New ID	Lost - FRANK OCEAN
+0xfd726420	Content32.InventoryAward	award_flow_voucher_mud_club_char_1_clothing_free_001	New ID	
+0xfdeb846e	TextLabel32.RadioUnlock		New ID	Just Like Paradise - DAVID LEE ROTH
+0xfdf36de9	TextLabel32.RadioTrack		New ID	I Got What It Takes - KOKO TAYLOR
+0xfe34feae	TextLabel32.RadioTrack		New ID	Baby - BRANDY
+0xfe4dc724	TextLabel32.RadioTrack		New ID	Choppa Style - CHOPPA STYLE FT. MASTER P
+0xfea22a86	TextLabel32.RadioTrack		New ID	Largate - KALI UCHIS & HELADO NEGRO
+0xfede4c29	TextLabel32.Discovery		New ID	Thompson Ave - C
+0xfeff70af	TextLabel32.RadioTrack		New ID	Pour Some Sugar On Me - DEF LEPPARD
+0xff44115c	Opaque32Candidate.WeaponDamageMode	weapon_autorifle_special_dm	New ID	
+0xff56e4a0	TextLabel32.Discovery		New ID	Rialto Cswy - B
+0xff78a9e9	TextLabel32.Discovery		New ID	SR-25 - A
+0xff7def3a	TextLabel32.RadioTrack		New ID	Only One - FCUKERS
+0x00f3c837	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_shop_bundle_dn09_01	New ID	
+0x03cc8ca3	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_shop_pawn_01	New ID	
+0x0453ca6b	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_shop_bundle_mar05_01	New ID	
+0x053f4310	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_shop_bundle_ds11_01	New ID	
+0x05561be6	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_fchapter_01	New ID	
+0x079032c5	Opaque32Candidate.WeaponRecipe	weaponrecipe_autorifle_carbine_mission_coa_helis_01	New ID	
+0x07ab00ff	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_shop_bundle_id17_01	New ID	
+0x080012a6	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_shop_featured_01	New ID	
+0x086fe8e8	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_auto_excon_discomdd_01	New ID	
+0x08aaee2f	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_generic_04	New ID	
+0x09be10b9	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_ptt_short_01	New ID	
+0x09edb236	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_shop_pawn_01	New ID	
+0x0a0d255d	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_ie_ha_01	New ID	
+0x0a8696bf	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_law_01	New ID	
+0x0b21cfe5	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_bonus_lucia_01	New ID	
+0x0b45c667	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_css_mmgmp_01	New ID	
+0x0cb78992	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_mission_bil_pent_b_01	New ID	
+0x0dee8477	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_mission_bil_boss_01	New ID	
+0x0df69fb8	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_s4s_01	New ID	
+0x0e73ce3a	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_ambient_generic_03	New ID	
+0x0ff4db92	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_generic_05	New ID	
+0x13063ede	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_ambient_fchapter_short_01	New ID	
+0x134e3c23	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_ambient_generic_03	New ID	
+0x15952d15	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_ambient_kolt_short_01	New ID	
+0x15b07e6c	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_ambient_kfish_01	New ID	
+0x161f97be	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_reward_m7_01	New ID	
+0x1763010a	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_short_shop_bundle_tw10_01	New ID	
+0x17cbc51e	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_ambient_generic_01	New ID	
+0x181a8492	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_combat_shop_featured_01	New ID	
+0x1a07e589	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_standard_excon_discomc_01	New ID	
+0x1ae67080	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_m7_01	New ID	
+0x1afbda4c	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_shop_bundle_shl04_01	New ID	
+0x1c586962	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_mission_bil_final_01	New ID	
+0x1c7c8295	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_shop_bundle_spl06_01	New ID	
+0x1f2c5640	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_ambient_kfish_01	New ID	
+0x1f4579e4	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_mission_collehunt_01	New ID	
+0x20c27767	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_cashcity_short_02	New ID	
+0x215c642b	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_adv_ie_gunnt_01	New ID	
+0x21b6e8b7	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_kfish_02	New ID	
+0x22b4fa64	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_character_raul_01	New ID	
+0x247b5f96	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_bonus_lucia_01	New ID	
+0x251cfa78	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_combat_shop_bundle_ss72_01	New ID	
+0x258fb0df	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_generic_01	New ID	
+0x26b0ae57	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_character_vinny_01	New ID	
+0x26beb67e	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_combat_mission_bil_final_01	New ID	
+0x26f16f71	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_excon_secrearo_01	New ID	
+0x26fd9692	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_law_03	New ID	
+0x27c95a72	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_fchapter_01	New ID	
+0x29ff5a41	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_kfish_01	New ID	
+0x2aa06420	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_excon_discohs2_01	New ID	
+0x2b4fab35	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_short_shop_bundle_ds11_01	New ID	
+0x2bbec938	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_mission_coa_raid_02	New ID	
+0x2c44aaca	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_combat_cmp_grlab_01	New ID	
+0x2d2dde5f	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_combat_mission_bil_final_01	New ID	
+0x2e780da1	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_mission_bil_final_02	New ID	
+0x2f9abf12	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_mission_mnykidnp_flash_01	New ID	
+0x30d06fa4	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_shop_bundle_tw3_01	New ID	
+0x31a41bc4	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_mission_collehunt_01	New ID	
+0x322f8770	Opaque32Candidate.WeaponRecipe	weaponrecipe_pistol_polymer_ambient_law_01	New ID	
+0x3568918e	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_shop_pawn_01	New ID	
+0x37912ba9	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_reward_guardia_01	New ID	
+0x37ae200d	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_mission_bil_final_03	New ID	
+0x38520e80	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_ambient_ptt_01	New ID	
+0x38645ad9	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_adv	New ID	
+0x3a3665eb	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_mission_bil_final_02	New ID	
+0x3aef0641	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_shop_bundle_tw3_01	New ID	
+0x3c4cfedc	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_kfish_02	New ID	
+0x3c67e586	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_reward_kfish_01	New ID	
+0x3cca7f30	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_short_shop_featured_01	New ID	
+0x3d53d1f2	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_excon_puzzbwsh_01	New ID	
+0x3daf48ea	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_shop_featured_01	New ID	
+0x3e0d0dbd	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_mission_bil_final_01	New ID	
+0x3f29e6d3	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_excon_discoeb_01	New ID	
+0x400f8bb1	Opaque32Candidate.WeaponPreset	weaponpreset_thrown_grenade_standard	New ID	
+0x4057de69	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_reward_kolt_02	New ID	
+0x42d8a042	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_reward_lpn_01	New ID	
+0x44e546b4	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_cashcity_01	New ID	
+0x44e904cf	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_kolt_01	New ID	
+0x458c3c6d	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_military_01	New ID	
+0x45bf7363	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_guardia_short_01	New ID	
+0x46e2cb02	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_mission_bil_final_01	New ID	
+0x472f2001	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_mission_bil_final_02	New ID	
+0x474361e5	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_shop_bundle_tw2_01	New ID	
+0x47a500ac	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_mission_bil_final_01	New ID	
+0x47a94c06	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_shop_featured_01	New ID	
+0x47c73196	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_ambient_kolt_01	New ID	
+0x484ecc35	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_generic_08	New ID	
+0x48a95aec	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_ambient_ptt_auto_01	New ID	
+0x48aaec6c	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_short_shop_featured_01	New ID	
+0x49086d5e	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_cashcity_auto_01	New ID	
+0x4a689053	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_guardia_01	New ID	
+0x4a96f2e7	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_reward_kolt_01	New ID	
+0x4c328aef	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_shop_bundle_tw7_01	New ID	
+0x4c6cf6f6	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_shop_featured_01	New ID	
+0x4d81b9d5	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_reward_kolt_01	New ID	
+0x4d89dbfe	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_mission_bil_pent_b_01	New ID	
+0x510d1b96	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_character_able_01	New ID	
+0x52525811	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_ambient_s4s_01	New ID	
+0x54740ea7	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_generic_04	New ID	
+0x55fada5b	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_excon_discodps_01	New ID	
+0x569c0c3c	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_auto_ie_dump_01	New ID	
+0x56a537a8	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_short	New ID	
+0x583a2c70	Opaque32Candidate.WeaponRecipe	weaponrecipe_pistol_polymer_vdpd_armoury_law_01	New ID	
+0x5848ce40	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_generic_07	New ID	
+0x58d96eef	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_mission_bil_final_02	New ID	
+0x590137d5	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_reward_s4s_01	New ID	
+0x5981c4a6	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_mission_bil_final_03	New ID	
+0x5a0c5ad5	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_shop_pawn_03	New ID	
+0x5ae936ed	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_reward_kolt_short_01	New ID	
+0x5d3372e7	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_shop_bundle_tw7_01	New ID	
+0x5e1e9fad	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_mission_steal_helis_01	New ID	
+0x5e1fc41f	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_reward_cmp_wpnex_02	New ID	
+0x5ec75c60	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_reward_kolt_02	New ID	
+0x5f4d1340	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_reward_m7_01	New ID	
+0x60566769	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_shop_pawn_02	New ID	
+0x607526a9	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_generic_05	New ID	
+0x608fe651	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_kolt_01	New ID	
+0x62632dca	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_combat_mission_bil_final_02	New ID	
+0x628c474f	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_shop_bundle_dn09_01	New ID	
+0x6298826d	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_mission_bil_final_03	New ID	
+0x6315c127	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_short_ie_ccrash_01	New ID	
+0x63838d0f	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_kolt_01	New ID	
+0x63a022d5	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_shop_featured_01	New ID	
+0x65628981	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_reward_s4s_01	New ID	
+0x65a1b134	Opaque32Candidate.WeaponDamageMode	weapon_autorifle_special_arcade_dm	New ID	
+0x65d4f223	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_shop_bundle_id23d_01	New ID	
+0x66ab446f	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_character_kordell_01	New ID	
+0x679ef873	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_shop_bundle_tw2_01	New ID	
+0x6958366f	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_character_lucia_01	New ID	
+0x6b265fb5	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_shop_bundle_tw3_01	New ID	
+0x6b2e9fd0	Opaque32Candidate.WeaponRecipe	weaponrecipe_autorifle_special_vdpd_armoury_law_01	New ID	
+0x6b482829	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_short_shop_featured_01	New ID	
+0x6bbb0b42	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_shop_bundle_tw4_01	New ID	
+0x6c9f9546	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_generic_03	New ID	
+0x6cd6840a	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_law_02	New ID	
+0x6d931dee	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_shop_featured_01	New ID	
+0x6dcbe4b7	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_ptt_01	New ID	
+0x7441b430	Opaque32Candidate.WeaponRecipe	weaponrecipe_smg_compact_vdpd_armoury_law_01	New ID	
+0x75de096a	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_generic_05	New ID	
+0x77414997	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_ambient_kfish_01	New ID	
+0x774eb433	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_m7_01	New ID	
+0x776701f4	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_ambient_generic_01	New ID	
+0x779e70ed	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_shop_bundle_shl04_01	New ID	
+0x77cdd55a	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_generic_02	New ID	
+0x78a0ce1d	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_generic_06	New ID	
+0x7a23107e	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_reward_lpn_01	New ID	
+0x7a9956b5	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_combat_ambient_generic_01	New ID	
+0x7b589cfb	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_short	New ID	
+0x7b81b667	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_arcade_topdown	New ID	
+0x7bcfb99b	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_reward_s4s_01	New ID	
+0x7c31b63b	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_shop_bundle_mar05_01	New ID	
+0x7e236863	Opaque32Candidate.WeaponPreset	weaponpreset_launched_rpg_ambient_generic_01	New ID	
+0x7f539ad9	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_ptt_01	New ID	
+0x7f58bab8	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_generic_04	New ID	
+0x7f5ba23f	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_ptt_01	New ID	
+0x803ecaaf	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_excon_discodps_01	New ID	
+0x80cbbe30	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_cashcity_02	New ID	
+0x8209e9d2	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_generic_03	New ID	
+0x8471ba8e	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_combat_character_nate_01	New ID	
+0x848977fd	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_reward_kolt_short_01	New ID	
+0x87319642	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_reward_cmp_wpnex_01	New ID	
+0x87b2ad13	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_generic_08	New ID	
+0x87f0b163	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_character_raul_01	New ID	
+0x88c87a41	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_shop_bundle_ky34_01	New ID	
+0x892a4e5b	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_generic_01	New ID	
+0x8a3f64be	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_ambient_kfish_01	New ID	
+0x8b64b383	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_shop_featured_01	New ID	
+0x8d3f7148	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_shop_bundle_spl06_01	New ID	
+0x8e2583b9	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_short_ie_tortr_01	New ID	
+0x905e4d2f	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_excon_discoeb_01	New ID	
+0x90a381e1	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_auto_excon_discomdd_01	New ID	
+0x92620e20	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_mission_coa_raid_01	New ID	
+0x92ebbd08	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_reward_kfish_01	New ID	
+0x936adcaa	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_excon_secrearo_01	New ID	
+0x947bb062	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_adv_ie_gunnt_01	New ID	
+0x94a8e587	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_auto_shop_bundle_ss72_01	New ID	
+0x94d301f4	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_bank_heist_04	New ID	
+0x95bee43c	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_ptt_short_01	New ID	
+0x95fbedc9	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_ambient_generic_02	New ID	
+0x96afd369	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_reward_cmp_wpnex_02	New ID	
+0x96b79c27	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_shop_bundle_tw3_01	New ID	
+0x96c4c20c	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_character_dwnply_01	New ID	
+0x96f0162a	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_ambient_generic_03	New ID	
+0x97151678	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_ambient_generic_05	New ID	
+0x972ff370	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_shop_bundle_ky34_01	New ID	
+0x996cf9a5	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_combat_shop_featured_01	New ID	
+0x997118a0	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_generic_07	New ID	
+0x99db9747	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_combat_cmp_grlab_01	New ID	
+0x9a6911ad	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_generic_09	New ID	
+0x9ab8d31f	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_generic_03	New ID	
+0x9cfb9e71	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_ambient_military_01	New ID	
+0x9d6eb8ed	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_shop_pawn_01	New ID	
+0x9e72d60e	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_shop_bundle_abi02_01	New ID	
+0x9efd6404	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_reward_cmp_wpnex_01	New ID	
+0x9f78521a	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_ambient_generic_05	New ID	
+0x9fd96347	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_shop_bundle_ky34_01	New ID	
+0xa0843b73	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_m7_01	New ID	
+0xa24f066f	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_ambient_generic_03	New ID	
+0xa31b45f0	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_shop_bundle_tw7_01	New ID	
+0xa525b295	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_ambient_generic_04	New ID	
+0xa6d3647e	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_reward_ptt_01	New ID	
+0xa75d1a0a	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_s4s_01	New ID	
+0xa9ad6299	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_shop_bundle_id17_01	New ID	
+0xaaddcda3	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_ie_psmug_01	New ID	
+0xab27bc0d	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_generic_08	New ID	
+0xae75aedb	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_standard	New ID	
+0xae9bd9ad	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_excon_discopsu_01	New ID	
+0xaeeb4df7	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_auto	New ID	
+0xaf9ea90c	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_shop_bundle_ss41_01	New ID	
+0xafbc8322	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_shop_bundle_id23d_01	New ID	
+0xb118a402	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_ambient_generic_04	New ID	
+0xb1f6ceba	Opaque32Candidate.WeaponRecipe	weaponrecipe_shotgun_sbs_ambient_modded_01	New ID	
+0xb2787a16	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_character_pete_01	New ID	
+0xb4633ac7	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_excon_discocs2_01	New ID	
+0xb53fb73c	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_ambient_law_04	New ID	
+0xb5b9cc40	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_excon_discopsu_01	New ID	
+0xb71d1389	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_short	New ID	
+0xba455bcb	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_excon_secresdr2_01	New ID	
+0xbac48805	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_ambient_kolt_short_01	New ID	
+0xbc92c1ce	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_law_05	New ID	
+0xbcf5d0c6	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_excon_discohs2_01	New ID	
+0xbd2e1cb6	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_excon_discocs2_01	New ID	
+0xbd93afa2	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_adv_excon_secresdr3_01	New ID	
+0xbe339a14	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_generic_01	New ID	
+0xbe3ba966	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_ambient_military_01	New ID	
+0xbe6cf8c3	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_short_shop_bundle_tw10_01	New ID	
+0xbe9be581	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_ambient_generic_01	New ID	
+0xbf559146	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_shop_featured_01	New ID	
+0xbff441b9	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_ambient_generic_05	New ID	
+0xc3c3131a	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_ambient_generic_02	New ID	
+0xc4883370	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_law_06	New ID	
+0xc5041d31	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_ambient_generic_03	New ID	
+0xc5ac1654	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_short_shop_bundle_id24_01	New ID	
+0xc5edf691	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_css_mmgmp_01	New ID	
+0xc6e07f21	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_mission_bil_final_03	New ID	
+0xc721f092	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_standard_excon_discomc_01	New ID	
+0xc7bbf5d1	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_character_pete_01	New ID	
+0xc7c3910a	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_law_04	New ID	
+0xc8b956df	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_reward_ptt_01	New ID	
+0xc8f6b31d	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_standard	New ID	
+0xc8f6ba9f	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_dirtycop_01	New ID	
+0xc9a27b8e	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_ambient_generic_02	New ID	
+0xc9a87358	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_short_shop_featured_01	New ID	
+0xc9ba2cf8	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_fchapter_01	New ID	
+0xcaa6fb0b	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_generic_06	New ID	
+0xcb9ceb5a	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_shop_featured_01	New ID	
+0xcdc3e3df	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_ambient_fchapter_short_01	New ID	
+0xce4d6543	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_law_04	New ID	
+0xd0bc3f25	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_generic_04	New ID	
+0xd145ee25	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_guardia_short_01	New ID	
+0xd217c99a	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_kfish_01	New ID	
+0xd23b379f	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_ambient_generic_04	New ID	
+0xd2699075	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_excon_discodca_01	New ID	
+0xd31a3195	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_sbs_shop_bundle_tw7_01	New ID	
+0xd3453415	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_shop_bundle_tw4_01	New ID	
+0xd5545868	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_shop_bundle_abi02_01	New ID	
+0xd5ed826d	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_hunter_adv	New ID	
+0xd6f00aba	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_generic_05	New ID	
+0xd9013e7d	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_s4s_01	New ID	
+0xd9205bac	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_ambient_kolt_01	New ID	
+0xd94654d7	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_adv_excon_secresdr3_01	New ID	
+0xd9511c3b	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_shop_bundle_ss41_01	New ID	
+0xd9793e86	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_ambient_generic_01	New ID	
+0xda08f476	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_short_shop_bundle_id24_01	New ID	
+0xda0a3597	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_law_05	New ID	
+0xdb9665d3	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_short	New ID	
+0xde9723e6	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_special_reward_lpn_01	New ID	
+0xe0e0e5f5	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_mission_air_final_01	New ID	
+0xe1c8e7a7	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_ambient_law_02	New ID	
+0xe3b65445	Opaque32Candidate.WeaponReward	reward_weapon_launched_rpg_ambient_generic_01	New ID	
+0xe57a869e	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_generic_06	New ID	
+0xe6b31396	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_fap_01	New ID	
+0xe6ff6be3	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_standard	New ID	
+0xe9e8bdbd	Opaque32Candidate.WeaponReward	reward_weapon_sniper_country_ie_ha_01	New ID	
+0xea6cd65c	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_law_02	New ID	
+0xeab4ee4d	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_shop_bundle_ky34_01	New ID	
+0xeaedecb3	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_auto_shop_bundle_ss72_01	New ID	
+0xeb84f62a	Opaque32Candidate.WeaponReward	reward_weapon_sniper_hunter_excon_secresdr2_01	New ID	
+0xed0b417f	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_shop_bundle_ds11_01	New ID	
+0xee33f57c	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_character_kordell_01	New ID	
+0xef62c00e	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_ptt_auto_01	New ID	
+0xf023153d	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_s4s_01	New ID	
+0xf17a97f0	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_character_raul_02	New ID	
+0xf24d2043	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_ambient_generic_07	New ID	
+0xf3343ddd	Opaque32Candidate.WeaponPreset	weaponpreset_pistol_polymer_ambient_m7_01	New ID	
+0xf3776139	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_character_jasir_01	New ID	
+0xf3a8f360	Opaque32Candidate.WeaponRecipe	weaponrecipe_autorifle_carbine_ambient_law_01	New ID	
+0xf3ddaa54	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_carbine_ambient_m7_01	New ID	
+0xf471dcea	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_shop_featured_01	New ID	
+0xf4d7eb32	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_ambient_law_03	New ID	
+0xf514f5bd	Opaque32Candidate.WeaponReward	reward_weapon_smg_compact_ambient_generic_03	New ID	
+0xf5adfe84	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_ambient_generic_02	New ID	
+0xf5ea10cd	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_guardia_01	New ID	
+0xf6d59013	Opaque32Candidate.WeaponPreset	weaponpreset_sniper_country_shop_featured_01	New ID	
+0xf6e01a1b	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_assault_ambient_s4s_01	New ID	
+0xf708c7bd	Opaque32Candidate.WeaponReward	reward_weapon_shotgun_combat_shop_bundle_ss72_01	New ID	
+0xf727a80a	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_ambient_m7_01	New ID	
+0xf85ea641	Opaque32Candidate.WeaponPreset	weaponpreset_smg_compact_reward_guardia_01	New ID	
+0xf8d6ce8e	Opaque32Candidate.WeaponReward	reward_weapon_autorifle_special_reward_lpn_01	New ID	
+0xfb3f47ad	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_assault_short_shop_bundle_ds11_01	New ID	
+0xfbcb2fa9	Opaque32Candidate.WeaponPreset	weaponpreset_shotgun_sbs_short_ie_tortr_01	New ID	
+0xfc094361	Opaque32Candidate.WeaponReward	reward_weapon_pistol_polymer_reward_s4s_01	New ID	
+0xfd652c23	Opaque32Candidate.WeaponReward	reward_weapon_launched_rpg_homing	New ID	
+0xffcf68fd	Opaque32Candidate.WeaponPreset	weaponpreset_autorifle_carbine_excon_puzzbwsh_01	New ID	

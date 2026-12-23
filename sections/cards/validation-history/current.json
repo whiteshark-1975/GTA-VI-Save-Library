@@ -1,14 +1,13 @@
 {
   "world": "../../../generated/card-world.tsv",
-  "results": "results-f279c7039fc73c41.json",
+  "results": "results-c06cbe5129ee372f.json",
   "runs": {
     "1": {
       "report": "run-01-a7b4b37c9ea23d5c.tsv",
       "observations": 15,
       "stops": 15,
       "unresolved": [
-        "collectible-card-020",
-        "card-liberty-city-swingers-015"
+        "collectible-card-020"
       ]
     },
     "2": {
@@ -22,7 +21,6 @@
       "observations": 16,
       "stops": 15,
       "unresolved": [
-        "card-ed-comics-012",
         "card-liberty-city-wrath-001",
         "collectible-card-042"
       ]
@@ -93,9 +91,7 @@
       "report": "run-13-6c255b6e5721d524.tsv",
       "observations": 13,
       "stops": 14,
-      "unresolved": [
-        "card-liberty-city-swingers-021"
-      ]
+      "unresolved": []
     },
     "14": {
       "report": "run-14-d0a2850723b6163a.tsv",
@@ -109,8 +105,7 @@
       "stops": 15,
       "unresolved": [
         "card-vice-city-manatees-019",
-        "card-vice-city-manatees-009",
-        "card-liberty-city-swingers-025"
+        "card-vice-city-manatees-009"
       ]
     },
     "16": {
@@ -159,6 +154,31 @@
       "stops": 15,
       "unresolved": [
         "card-vice-city-narcos-024"
+      ]
+    },
+    "23": {
+      "report": "run-23-556d732fab157003.tsv",
+      "observations": 13,
+      "stops": 14,
+      "unresolved": [
+        "card-vice-city-narcos-002"
+      ]
+    },
+    "24": {
+      "report": "run-24-492863ed8442e692.tsv",
+      "observations": 16,
+      "stops": 15,
+      "unresolved": [
+        "collectible-card-087",
+        "card-los-santos-pounders-001"
+      ]
+    },
+    "25": {
+      "report": "run-25-5aeaf626531ea1b0.tsv",
+      "observations": 5,
+      "stops": 5,
+      "unresolved": [
+        "collectible-card-042"
       ]
     }
   }

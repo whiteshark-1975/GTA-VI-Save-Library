@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added 18 verified card locations from Run 24 and the first cleanup booklet. The shared table now pairs 342 of 466 world records. The revisit confirmed Mario Rugama (Deep Red) beside the chair after the first ladder. Vanessa (Gold) remains unpaired because the recorded object was the safe.
+
+- Skiller’s 23 December snapshot (8d6d7291b6a5) contains 605,981 IDs. The combined lookup grew from 607,826 to 609,157 IDs. Of the 1,645 changes, 1,331 are new IDs, 29 cover previously local-only IDs and 285 add display names to existing source entries. All 548 known alternate names remain available.
+
 - Skiller’s 22 December snapshot (8a675f4826cf) has 604,621 rows. It adds 23,275 IDs, covers 3,804 existing local IDs, adds 2,130 display names and fills one internal name. The combined lookup has 607,826 IDs. Preserve 548 alternate names, including 65 new capitalization differences. Two new tutorial conflicts remain open. For 0x71666395 keep sustransactions and LuciaReleaseEarlyReminder. For 0x1e00987f keep opensafehousedronemode and PlayerSpottedByCCTV.
 
 - Race Challenges now show the saved map result beside Progress. Editing a best score or time updates its existing map record. Use **Sync map to Progress** to repair an older mismatch without changing Progress or the medal.

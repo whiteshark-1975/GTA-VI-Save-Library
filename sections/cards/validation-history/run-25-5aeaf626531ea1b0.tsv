@@ -1,0 +1,6 @@
+Pickup time	Slot	Card	Collectible32	Inventory32	Prop64	World GUID	X	Y	Z	Atlas label	Evidence
+02:59:15	SARC0013	Lalo Velasco (Bronze)	0xa12d802f	0x061fac9b	0xc732a0c3949a0396	0x8a5ef97b34e09b57	-3156.540039	4030.387695	26.470446	Lalo Velasco (Bronze) · Liberty City Swingers card	Matching prop, coordinates, collectible and inventory delta (Jason)
+02:52:57	SARC0013	Ratface (Bronze)	0x58309dfa	0xe5d65d0f	0x9beef8adf42032a1	0x62c26c5014f23c06	-1164.467285	1216.441040	4.794127	Ratface (Bronze) · Ed Comics Universe card	Matching prop, coordinates, collectible and inventory delta (Jason)
+02:44:40	SARC0013	Vanessa (Gold)	0x62afce89	0xcc1c0c00						Vanessa (Gold) · Jack of Hearts card	Jason inventory +1. Reinforced safe 0x298e91b88f725cfb at 5.9 m. No separate card GUID.
+03:15:36	SARC0013	Mario Rugama (Red)	0x9c327f87	0x8b3f214d	0xfd756441efc59c40	0xd3ecc14de3bb0051	1435.166382	1825.809692	8.475978	Mario Rugama (Deep Red) · Liberty City Swingers card	Isolated revisit. Jason gained one card and one matching Deep Red world record 9.9 m from the pin.
+02:29:47	SARC0013	Lalo Velasco (Silver)	0x470093f0	0x025ed890	0xa53c422ce627db1d	0x276510156c1df4b3	1914.335449	393.356750	7.592330	Lalo Velasco (Silver) · Liberty City Swingers card	Matching prop, coordinates, collectible and inventory delta (Jason)

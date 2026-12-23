@@ -20,3 +20,11 @@ DisplayName preserves the rendered text from the source export, including escape
 Skiller’s 22 December snapshot (8a675f4826cf) has 604,621 rows. It adds 23,275 IDs, covers 3,804 existing local IDs, adds 2,130 display names and fills one internal name. The combined lookup has 607,826 IDs. Preserve 548 alternate names, including 65 new capitalization differences. Two new tutorial conflicts remain open. For 0x71666395 keep sustransactions and LuciaReleaseEarlyReminder. For 0x1e00987f keep opensafehousedronemode and PlayerSpottedByCCTV.
 
 [Import changes](../../generated/hashmap-8a675f4826cf-additions.tsv)
+
+## 23 December 2026 import
+
+Skiller’s 23 December snapshot (8d6d7291b6a5) contains 605,981 IDs. The combined lookup grew from 607,826 to 609,157 IDs. Of the 1,645 changes, 1,331 are new IDs, 29 cover previously local-only IDs and 285 add display names to existing source entries. All 548 known alternate names remain available.
+
+The 230 matches to project references include 28 newly labelled objectives, Off-Road Mod Shop and 201 newly populated display names. Examples include Pay Wyman for the Mamba GT (0x0255e860), Race Against Yago (0x57b4d816) and Seaside Meditation (0x098d243f). The 161 weapon reward and 135 weapon preset candidates require independent evidence before use in edits. No new pickup or mission-stage mapping was established.
+
+[Import changes](../../generated/hashmap-8d6d7291b6a5-additions.tsv)
