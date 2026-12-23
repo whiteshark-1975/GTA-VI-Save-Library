@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-23 - Story, Garage and inventory evidence
+
+- Compared 16 additional mission records with the reference save. Documented safehouse parking and optional overrides, carried loot, tool evidence and checks for wardrobe and balance edits.
+
 ## 2026-12-23 - Character appearance research
 
 - Corrected the saved-outfit section from inventory to PlayerAppearance. Documented how to distinguish 31 appearance records from 11 saved-outfit candidates, protect empty named looks and verify linked moves and recovery copies.

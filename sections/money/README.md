@@ -33,3 +33,7 @@ Check balances against ledger records.
 - [money__CHECKING_BOXES.json](../../generated/named/full/money__CHECKING_BOXES.json)
 - [money__K_SUBLISTS.json](../../generated/named/full/money__K_SUBLISTS.json)
 - [money__TIERS.json](../../generated/named/full/money__TIERS.json)
+
+## Balance verification after row insertion
+
+A new money row can move the first row of a shared account. Match shared balances by inventory and kind when unique. For individual balances retain the row identity as well. Check all requested values after reopening, unchanged neighbouring balances and no unintended account additions or losses. Detect ambiguous parent paths before editing nested fields.

@@ -85,3 +85,7 @@ The named 37-member attribute set lines up with the capacity and body anchors. R
 | Skill 7 | 35 | PA_ShootingSkill |
 
 Compare before and after a single measurable change per attribute, with the same active character. For position 24 compare separate pairs for health recovery and for ability use. Record the HUD and elapsed time. Training Strength remains independent.
+
+## Wardrobe verification
+
+Preserve all 11 candidate slots on read-back for each character, including hidden slots. An external implementation excludes group 20 (a1205245) from the ten visible positions. Confirm visibility in game before generalizing. Preserve the active look pointer and verify unchanged groups after additions. Eye colour research links a worn kit with its drawing cache. Check both before treating a change as persistent.

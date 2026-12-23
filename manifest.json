@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 8692,
-    "sha256": "518d75e3a9cbca1f1db41bd91eb29ff72703eb50f0dca2588696f69598d2963b"
+    "bytes": 8937,
+    "sha256": "d69f621a6f8192c9496607d4163b1dfa4917ee53dc9747793a335a3f4c57407e"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -5736,8 +5736,8 @@
     "sha256": "cc1c3a9978b05f3dd2c1f95fa7d84d9232933ecd6eca74ce2ae0c2786f22bd33"
   },
   "sections/characters/README.md": {
-    "bytes": 5659,
-    "sha256": "c6bcdb4f013c6f28adadcd9f714dcc65caf11f079a8f3a32958a9d8c4ecbc84c"
+    "bytes": 6101,
+    "sha256": "67ceed0dcdd8acb759c1dd737fdb41a169c7c8a4725836dc13c0c4a12d3a6463"
   },
   "sections/characters/appearance-places.tsv": {
     "bytes": 176110,
@@ -5964,8 +5964,8 @@
     "sha256": "25bfe6080db17ec2d4ea9566e5cbc7ced05293a625b4c7805ab623c4fde5adfa"
   },
   "sections/garage/README.md": {
-    "bytes": 15624,
-    "sha256": "92951fe03dedba0df8fd808cc1bebaa93fa0f559ebef3ea666131fe3f23b1f0d"
+    "bytes": 17451,
+    "sha256": "b8a8deebaa7968bd0c79a010354f418c30d8f6d5e285b2cc121e02b24af04281"
   },
   "sections/garage/build_garage_tyre_references.py.txt": {
     "bytes": 4752,
@@ -6176,8 +6176,8 @@
     "sha256": "73fe0114633a1176d68f0a2a104227baf7a884b16285dd434558dc53611fec1d"
   },
   "sections/inventory/README.md": {
-    "bytes": 7281,
-    "sha256": "913c68af61da7dae8e01f473344597c291cd1a44488267e053f3d739ac7559c3"
+    "bytes": 8389,
+    "sha256": "df998a92c524eb7f36dcaf2113408df1da3b77ca41e8ac6fad1cff3c0f47e4c3"
   },
   "sections/inventory/equipment-fields.tsv": {
     "bytes": 3609,
@@ -6212,8 +6212,8 @@
     "sha256": "5ffb223a392bafb77df20e8c62c0e37f0e71f12d8e98f63ef430bf8cbacbc739"
   },
   "sections/money/README.md": {
-    "bytes": 1379,
-    "sha256": "8f56ebf55bace64042dbc32b5e07debe0353f62acb7f2ff04b8811525ecfbf8b"
+    "bytes": 1782,
+    "sha256": "6987eeafe80daf0f93a26998e0891ca5ac67ea53811adda2265f2fc14b727932"
   },
   "sections/money/history-fields.tsv": {
     "bytes": 41329,
@@ -6452,8 +6452,8 @@
     "sha256": "de2643eba61c866bd683d5c4d54808f20220f7cb372c9e85b7d2d4ceed1e5636"
   },
   "sections/story/README.md": {
-    "bytes": 5663,
-    "sha256": "10794b316a52f7651b68f094a4dc05f225e56cf81c99d5a16163a140def3c4be"
+    "bytes": 7727,
+    "sha256": "49371d94e2e593f4ba6935f1ff13261f8525404c718c4576203cf282ef609963"
   },
   "sections/story/capture-guide.md": {
     "bytes": 3668,
