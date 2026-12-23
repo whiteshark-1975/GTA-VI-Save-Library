@@ -66,3 +66,9 @@ Skiller’s 23 December snapshot (8d6d7291b6a5) contains 605,981 IDs. The combin
 Skiller’s second 23 December snapshot (673cae63fb06) brings the lookup to 613,769 IDs. Its 610,613 entries add 4,612 new IDs, cover 20 formerly local-only IDs and fill 853 display names. All 548 alternate names are preserved.
 
 [Import changes](../../generated/hashmap-673cae63fb06-additions.tsv)
+
+## 23 December 2026 · third import
+
+Skiller’s third 23 December snapshot (0b4304954f34) contains 618,841 IDs. It adds 8,228 IDs, bringing the shared lookup to 621,997. All 548 alternate names are preserved.
+
+[Import changes](../../generated/hashmap-0b4304954f34-additions.tsv)

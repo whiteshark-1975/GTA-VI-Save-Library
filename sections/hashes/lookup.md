@@ -36,3 +36,11 @@ Skiller’s second 23 December snapshot (673cae63fb06) brings the lookup to 613,
 The 20 newly covered project IDs include 15 Wyman parts, four appearance kits and one reconstructed category. Treat the 624 collectible placement GUIDs as location labels. They do not prove a pickup, map removal or a magazine read. No card associations or editor writes changed.
 
 [Import changes](../../generated/hashmap-673cae63fb06-additions.tsv)
+
+## 23 December 2026 · third import
+
+Skiller’s third 23 December snapshot (0b4304954f34) contains 618,841 IDs. It adds 8,228 IDs, bringing the shared lookup to 621,997. All 548 alternate names are preserved.
+
+The import adds 7,027 candidate IDs, 988 model IDs, 163 reconstructed model IDs and 50 bagged item GUIDs. Four of the 50 occur in the v1.0.2 reference save. None of the additions match the 466 recorded card GUIDs or their prop IDs. No editor writes changed.
+
+[Import changes](../../generated/hashmap-0b4304954f34-additions.tsv)
