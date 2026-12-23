@@ -104,3 +104,7 @@ Read-only comparison of both characters in Genesis and 999% v1.0.3 found holder 
 Both characters have c7b2d735 in both saves. Both have cbbc1170 only in 999%. These are list 1 entries in slot c4de1c03. Keep physical presence separate from checklist acquisition, compendium and award flags. Metal Detector spec d17e2826 is named in the lookup but absent from all four inventories. The proposed list 3 weapon-container pairing needs a controlled pickup comparison.
 
 Research sources include [carried items](https://github.com/Whattaxes/Vice-Vault/blob/aebc902335db143ffd362676828d93ac79b413df/engine/carried.py#L36-L81) and [tool references](https://github.com/Joshhooger/twist-it-gta/blob/32a3fdd740a776972d2ff1ce411f16589dafc80c/app/tools-library.json).
+
+## Equipment parent and slot checks
+
+In Genesis, the 999% v1.0.3 save and the sample SARC0000, all 38 observed rows across eight checklist tool identities were direct children of the respective character root in slotid_tool (c4de1c03). Binoculars and Flashlight use list 3. The other six use list 1. Count exact structural matches. Treat unexpected parents, slots or lists as unknown. Do not equate an acquired flag with physical possession. Screwdriver and Police Scanner use the same parent and slot, outside the 12 objectives. Keep the empty carried holder separate from its bag and contents.
