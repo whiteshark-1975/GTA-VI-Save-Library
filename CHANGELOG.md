@@ -1,6 +1,8 @@
 # Change history
 
-## Unreleased
+## 2026-12-23 - Editor Preview 11
+
+- Documented per-edition pickup updates and inventory-preserving repairs in the editor.
 
 - Added the 480-edition audit, measured pickup coordinates and before-and-after count comparisons. Separate world records from inventory and count-only evidence.
 
