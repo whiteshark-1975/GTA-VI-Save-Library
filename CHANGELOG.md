@@ -1,5 +1,11 @@
 # Change history
 
+## 2026-12-23 - Character appearance research
+
+- Corrected the saved-outfit section from inventory to PlayerAppearance. Documented how to distinguish 31 appearance records from 11 saved-outfit candidates, protect empty named looks and verify linked moves and recovery copies.
+
+- Added a character appearance reference and drawing places for 3,173 kits. The table keeps 2,966 matching words separate from 207 zero or unresolved entries. Documented the distinction between fitness, build and shape overrides. No editor writes changed.
+
 ## 2026-12-23 - Editor Preview 11
 
 - Documented per-edition pickup updates and inventory-preserving repairs in the editor.

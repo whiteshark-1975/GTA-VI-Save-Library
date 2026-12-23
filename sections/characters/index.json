@@ -3,6 +3,8 @@
   "entry": "sections/characters/README.md",
   "files": [
     "21-gym-player-news.md",
+    "22-outfits-tattoos-styles.md",
+    "sections/characters/appearance-places.tsv",
     "sections/characters/character-fields.tsv",
     "generated/player-catalog.json",
     "generated/growth-catalog.json",

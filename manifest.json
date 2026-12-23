@@ -8,8 +8,8 @@
     "sha256": "bbfa1ee9efde8aceb5079070bf1bb60f8a871ff75d5a5dda6d15a7fcf695c66b"
   },
   "02-save-format-and-sections.md": {
-    "bytes": 3355,
-    "sha256": "6a9d9a92f402ebb91309d683a61f4d2a1fbb90028e6933299d9ab26256601243"
+    "bytes": 3698,
+    "sha256": "80f15c022723eec815447876c7e9f17167802e9b1d1ac6d021c0d98dbbfae9d0"
   },
   "03-engine-modules.md": {
     "bytes": 3224,
@@ -88,8 +88,8 @@
     "sha256": "d640a3d2c48266a4eb92381d390790e81c37c6c1d33d0e11c6852cdd9940c352"
   },
   "22-outfits-tattoos-styles.md": {
-    "bytes": 5005,
-    "sha256": "b5252e95ff236eea43ee85cecb30b695e76b173cf4de34856754cb2315cf8f5a"
+    "bytes": 13239,
+    "sha256": "e00e4194c362e6bf28a9b3edfbeb06efc055a6d5649fbc408e1420552cef54fa"
   },
   "23-challenges-cheats.md": {
     "bytes": 6875,
@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 8158,
-    "sha256": "b80fac62bab1459c5e6f564381efe6d1199881c24e7acd0182414b1e8eeadbf2"
+    "bytes": 8692,
+    "sha256": "518d75e3a9cbca1f1db41bd91eb29ff72703eb50f0dca2588696f69598d2963b"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -5736,8 +5736,12 @@
     "sha256": "cc1c3a9978b05f3dd2c1f95fa7d84d9232933ecd6eca74ce2ae0c2786f22bd33"
   },
   "sections/characters/README.md": {
-    "bytes": 5496,
-    "sha256": "95ccca35acc26a22b4e2f466521857983cfe270fc458bd1f71582cf11409426d"
+    "bytes": 5659,
+    "sha256": "c6bcdb4f013c6f28adadcd9f714dcc65caf11f079a8f3a32958a9d8c4ecbc84c"
+  },
+  "sections/characters/appearance-places.tsv": {
+    "bytes": 176110,
+    "sha256": "67a33e8a286155fa154831560679f689c32aab56f347e81d09af43a5885a2562"
   },
   "sections/characters/character-fields.tsv": {
     "bytes": 8202,
@@ -5748,8 +5752,8 @@
     "sha256": "a4cd6b87569a5f41528e6dfb84016d7b2182cb8f10ddcec4c6bdabfe4dff6208"
   },
   "sections/characters/index.json": {
-    "bytes": 1927,
-    "sha256": "2edfc5725d07578ad781a14758fae3320c97b0c22b17dff59b5ea1f463ccc03b"
+    "bytes": 2012,
+    "sha256": "9ab9930b6f872a1ee2ca8e0e61bc54fd8c390e92653f92705bc6b8d7734d74d6"
   },
   "sections/clothing/README.md": {
     "bytes": 13234,

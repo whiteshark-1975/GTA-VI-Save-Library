@@ -7,6 +7,8 @@ Read each character separately. See section 21 for checking, savings, pending de
 ## Guides and data
 
 - [21-gym-player-news.md](../../21-gym-player-news.md)
+- [Character appearance and persistence](../../22-outfits-tattoos-styles.md#character-appearance-and-persistence)
+- [Drawing places by kit](appearance-places.tsv)
 - [character-fields.tsv](../../sections/characters/character-fields.tsv)
 
 ## Catalogs

@@ -23,7 +23,9 @@ Catalogs: `generated/sarc-sections.json`, `generated/section-aliases-live.json`
 
 | Hash | Role | Module |
 |------|------|--------|
-| `d3f59a5e` | **Inventory** | `money.SEC_INV` — guns, kits, pocket, wardrobe |
+| `d3f59a5e` | **Inventory** | `money.SEC_INV` — guns, kits, pocket, clothing ownership and equipped flags |
+| `9653b39d` | **PlayerAppearance** | [Saved outfits, worn look, ordered pieces and drawing cache](22-outfits-tattoos-styles.md#character-appearance-and-persistence) |
+| `46f14889` | **ScriptCharacterPhysique** | Fitness and growth, including body value `98a91935`. Individual appearance overrides are separate. |
 | `0635cbd9` | **Stats** | `money.SEC_STAT` — Records, wanted times, counters |
 | `6296c122` | **Ledger** | `money.SEC_LEDGER` |
 | `940e954d` | **Discovery (map)** | `discovery.SEC` |
