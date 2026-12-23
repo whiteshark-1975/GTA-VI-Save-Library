@@ -1,5 +1,10 @@
 # Change history
 
+## 2026-12-24 - Editor evidence
+
+- Garage separates Big Pine and Salton from standard unlocks. Review parking occupancy and the Key Lento estate flag separately from ownership.
+
+
 ## 2026-12-23 - Story, Garage and inventory evidence
 
 - Compared 16 additional mission records with the reference save. Documented safehouse parking and optional overrides, carried loot, tool evidence and checks for wardrobe and balance edits.

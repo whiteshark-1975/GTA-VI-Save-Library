@@ -197,3 +197,9 @@ The two snapshots establish a changed flags value with the same owner. They do n
 Treat reactivating previous homes, opening future garages and enabling the two player-reported non-vanilla mega garages as explicit overrides. Exclude these from normal completion actions. Verify each property's ID, prerequisites and usable parking independently before assigning a chapter rule. Do not infer the same lock sequence for every house.
 
 For vehicle modifications, check whether a customization word also has an inventory child. The reported engine level 4 pair is e76c57be and 05f7b77f. Both IDs are known. Check them on the same vehicle before treating the relationship as established. Generated axle and tyre choices require per-model testing.
+
+## Non-vanilla garages
+
+Big Pine (3bb3ec12) and Salton (242f09fb) are working locations reported by the player outside normal progression. Non-vanilla describes access through modification. The layout source alone does not determine whether a garage works. Do not extend the classification to Ocean Beach or unnamed properties based on the same layout tag.
+
+The current inventory reader exposes one planned indoor position per location on Genesis. That measures addressable records in this reader, not the size of the building. A normal completion action must not change property ownership. Keep intentional garage unlocks available and review their scope before applying.
