@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 9504,
-    "sha256": "eefd2c90f586e83ab2f1d77848690ac1a3b12cde504552e6a976489f1dd09a4e"
+    "bytes": 9611,
+    "sha256": "c59237d30dd3241bfe6fddb64444294ab12bd3aa178eb0c87fca32b1da84812e"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -3964,8 +3964,8 @@
     "sha256": "54935a2c514835519c32dfda93f8d2baaf005b976faaf724f276da9896857d2f"
   },
   "sections/activities/README.md": {
-    "bytes": 8051,
-    "sha256": "786d9a0bd09b6d079aeac3000224c68c8bae74d929d02bf879a4becedd9ade96"
+    "bytes": 8338,
+    "sha256": "14be25afc21f9c2bd7e5df3e70129a7d09e76642a0d978f06ddddfab88d24b30"
   },
   "sections/activities/access-flags.tsv": {
     "bytes": 2362,
@@ -4068,8 +4068,8 @@
     "sha256": "dd692a156682beb58e0b1ddbc02f73e7bbc2ef83ec44ab5e3237708695dd1cab"
   },
   "sections/cards/README.md": {
-    "bytes": 1747,
-    "sha256": "a64533efec873c3d8c86e492221a75a26de3c421c15a4cc7c1ff7a1078c3f6f9"
+    "bytes": 2101,
+    "sha256": "f2e4f4cff7cd4b6d6b48196a22490d4f4aa8bbd4e3b849d6b9451d86bd855045"
   },
   "sections/cards/card-family-definitions-without-exported-point.tsv": {
     "bytes": 1079,
@@ -5700,8 +5700,8 @@
     "sha256": "913a3b200b9b35020a1a7040c3e2bbdde636914e3378a5af5fb6b439b68750ad"
   },
   "sections/challenges/README.md": {
-    "bytes": 5898,
-    "sha256": "d805cf54fb1a1770759aa23f2aa0934eb1170602e4ff3f1d24c4f99018551285"
+    "bytes": 6175,
+    "sha256": "1c46514e9f3650fb1d3d53ccfa076d43306eca0544be64ef42c3d3cc7d420a8a"
   },
   "sections/challenges/challenge_counters.py.txt": {
     "bytes": 12163,

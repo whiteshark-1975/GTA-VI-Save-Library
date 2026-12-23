@@ -2,6 +2,8 @@
 
 ## 2026-12-24 - Editor evidence
 
+- Save health checks range records, earned challenge rewards and pickup evidence for found or sold cards.
+
 - Equipment checks each tool’s inventory list, parent and slot. The reference dataset adds 12 observed inventory relationships.
 
 - Wardrobe includes appearance records in its section metadata and checks untouched saved outfits for both characters.
