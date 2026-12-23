@@ -111,3 +111,7 @@ Ambulance Chaser, Play Nurse and Daily Driver use the stats fallback in 999%. Oc
 | `de5b4ebf` | Dubious Provenance | Absent |
 | `e0f59574` | Checking Out | Absent |
 | `ea21629b` | Play Nurse | Absent |
+
+## Chapter presentation
+
+The 101-title catalogue preserves distinct editable result owners. Keep the 99-ID chapter order as a historical placement index, then resolve aliases through the catalogue. Respect existing side mission placements when they differ from reference chapter numbers. Treat a positive medal without a matching completion record as inferred progress. A zero result is not a pass. Editing replay stats can change the inference but does not advance the story.

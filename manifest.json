@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 9116,
-    "sha256": "9b1a1dafdfd91220653f722e52df36c5b9300868d4215215877e18388b0b8d75"
+    "bytes": 9253,
+    "sha256": "13059e3dc5ba43d41dbe415e18886c36b22e227d38c89677a73b9e8086918f11"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -6452,8 +6452,8 @@
     "sha256": "de2643eba61c866bd683d5c4d54808f20220f7cb372c9e85b7d2d4ceed1e5636"
   },
   "sections/story/README.md": {
-    "bytes": 7727,
-    "sha256": "49371d94e2e593f4ba6935f1ff13261f8525404c718c4576203cf282ef609963"
+    "bytes": 8205,
+    "sha256": "cdf6f3ea8b384d8c3724a44a0086037f9bed219f869057b564bc115b60cc60e2"
   },
   "sections/story/capture-guide.md": {
     "bytes": 3668,
