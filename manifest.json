@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 9611,
-    "sha256": "c59237d30dd3241bfe6fddb64444294ab12bd3aa178eb0c87fca32b1da84812e"
+    "bytes": 9784,
+    "sha256": "5b2bedff015c11181dd2ef808cc0663d4955411932169046e76772ebf904a6d3"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -5964,8 +5964,8 @@
     "sha256": "25bfe6080db17ec2d4ea9566e5cbc7ced05293a625b4c7805ab623c4fde5adfa"
   },
   "sections/garage/README.md": {
-    "bytes": 18570,
-    "sha256": "d02cb6aa7216abdda155e99e7b752f2839b114972f9be6a02345a15297a9328a"
+    "bytes": 19085,
+    "sha256": "270e0aae7ea7bd4cf64bea4de0d8fb410e3f68f90e02519ebc5892163557832c"
   },
   "sections/garage/build_garage_tyre_references.py.txt": {
     "bytes": 4752,
