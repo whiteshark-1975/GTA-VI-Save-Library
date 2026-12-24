@@ -144,44 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 10410,
-    "sha256": "0a6a123b97fe895535bfd1078d5ccd2bdc616048f9c177c2f2e1bd672930688d"
-  },
-  "ISLAND-POACHER-SARC0001.md": {
-    "bytes": 2570,
-    "sha256": "8c74269302272e7ca7d07eafbb65fb28c53799679025a6ba145b649f2687bcb9"
-  },
-  "LICENSE": {
-    "bytes": 35149,
-    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
-  },
-  "NOTICE": {
-    "bytes": 5053,
-    "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
-  },
-  "README.md": {
-    "bytes": 2383,
-    "sha256": "9cd167613444a28df2f068344d7462a73a102f4be4d3e4e005bb4cee1b5a9aab"
-  },
-  "VARIANT-OWNERSHIP.md": {
-    "bytes": 2153,
-    "sha256": "acfcdb858e56b9fe12c9f96c4c1c2acf6fa7d7af036c81ac44b8c9e3c1b48c66"
-  },
-  "VERSION": {
-    "bytes": 6,
-    "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
-  },
-  "engine/LICENSE": {
-    "bytes": 35149,
-    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
-  },
-  "engine/NOTICE": {
-    "bytes": 5053,
-    "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
-  },
-  "engine/README.md": {
-    "bytes": 1529,
-    "sha256": "8297cfa475044af99b0e08c11c1206b01044c7aa06e12e9ed4e990ea3e5e6d51"
+    "bytes": 10698,
+    "sha256": "9b86c6c7f455ed5b83157cb225f7e2168701e54d58f8a7a212906aa4f72a70a1"
   },
   "engine/activities.py": {
     "bytes": 8856,
@@ -483,6 +447,10 @@
     "bytes": 41693,
     "sha256": "f63d6e8c1a49bac1129c588d6ec5980eed0ee20fd76006fd475487d47857d614"
   },
+  "engine/LICENSE": {
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
   "engine/lookrepair.py": {
     "bytes": 26540,
     "sha256": "3c7c9a97f6caacfa9f668029ac141a8a6fa823f89e2dc0f625ee1c9b53ec1964"
@@ -519,6 +487,10 @@
     "bytes": 5395,
     "sha256": "e3bdc2cd7aad0400f04f420f45a03b5a9a246c7f68ca78a8916852029df73565"
   },
+  "engine/NOTICE": {
+    "bytes": 5053,
+    "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
+  },
   "engine/npcgarments.py": {
     "bytes": 45558,
     "sha256": "24a1d31a4a7913357c2034bd3a348d8245987350af48bf523f2a811bbcedd82c"
@@ -554,6 +526,10 @@
   "engine/rangerewards.py": {
     "bytes": 15988,
     "sha256": "f64969e06a540c924af90fef1e0ff34267ef8f7607ff33b92f13e360fc9913af"
+  },
+  "engine/README.md": {
+    "bytes": 1529,
+    "sha256": "8297cfa475044af99b0e08c11c1206b01044c7aa06e12e9ed4e990ea3e5e6d51"
   },
   "engine/removeclothes.py": {
     "bytes": 13100,
@@ -723,22 +699,6 @@
     "bytes": 833,
     "sha256": "ca8e8291a4fa126a4d44aa68c8f3ef3ee07b09d3fa211278129a7093757219c9"
   },
-  "generated/CATALOG-INDEX.json": {
-    "bytes": 13225,
-    "sha256": "b2591ad2f179969e56ccca7cbc85ce57bbd81c1b1ce29b986e6823bfc0b724e7"
-  },
-  "generated/LIBRARY-AUDIT.json": {
-    "bytes": 1640,
-    "sha256": "e43ee28c7d9ffd985a703994ef8112d3bace135dc442662d5e1f4ccc32f2ae3b"
-  },
-  "generated/NEEDS-BY-DOMAIN.json": {
-    "bytes": 106,
-    "sha256": "9f30d5baa788392aa7456adc7979203c37e6e8733df98205db0b31cf1c8eaea5"
-  },
-  "generated/NEEDS-TRANSLATION.json": {
-    "bytes": 12225,
-    "sha256": "113bc940491cffb1878f815f5192d47b6e217c01c41969ea1691b283b76a7fd1"
-  },
   "generated/activities-catalog.json": {
     "bytes": 556,
     "sha256": "b89d1a452f47154eeea4dcd0c1f5b6649098bc9e2380184e251d44e94c806bdd"
@@ -814,6 +774,10 @@
   "generated/carddata-catalog.json": {
     "bytes": 778,
     "sha256": "3dcd5cca6916eff9d823964e5db8ba5ac8b12993f0e4e379125a83ccf948b17f"
+  },
+  "generated/CATALOG-INDEX.json": {
+    "bytes": 13225,
+    "sha256": "b2591ad2f179969e56ccca7cbc85ce57bbd81c1b1ce29b986e6823bfc0b724e7"
   },
   "generated/challenges-catalog.json": {
     "bytes": 1502,
@@ -1048,8 +1012,8 @@
     "sha256": "0937de5cf1c9c39bbd78bb976908997b8a3468fd774dcc647a337dc7b366615d"
   },
   "generated/hashes-and-pairings.tsv": {
-    "bytes": 259828096,
-    "sha256": "eccdf55d34f41a7a3823f38e724befe5c171177d7d9e768501e8bf9039bdd969"
+    "bytes": 278267827,
+    "sha256": "863a6316def37859afc9879793894408c8b2c814af24358622cf3cf46651ea9f"
   },
   "generated/hashmap-07bcec962e7d-additions.tsv": {
     "bytes": 1165690,
@@ -1078,6 +1042,10 @@
   "generated/hashmap-673cae63fb06-additions.tsv": {
     "bytes": 457161,
     "sha256": "89f6c0eb21f0173786bee53c339beda33e045c66a5b53f179598c560cff63647"
+  },
+  "generated/hashmap-81a50840bc2c-additions.tsv": {
+    "bytes": 17978,
+    "sha256": "aacd5c1c43620b1564fe6aaa0fe7ed8c2917f8e9a6e25fcf7a433896f6c57cdb"
   },
   "generated/hashmap-8a675f4826cf-additions.tsv": {
     "bytes": 2924829,
@@ -1142,6 +1110,10 @@
   "generated/levels-catalog.json": {
     "bytes": 4523,
     "sha256": "ca1e81c06edc680bd8bcae4445f7fc1c640f7bcf8a19e664f06281c4f2a65d61"
+  },
+  "generated/LIBRARY-AUDIT.json": {
+    "bytes": 1640,
+    "sha256": "e43ee28c7d9ffd985a703994ef8112d3bace135dc442662d5e1f4ccc32f2ae3b"
   },
   "generated/lookrepair-catalog.json": {
     "bytes": 235,
@@ -1295,17 +1267,13 @@
     "bytes": 241,
     "sha256": "e8389850632a63de2f1cf3399592f77e2b41cae26a5ade1172dec508d284a49f"
   },
-  "generated/named/full/activities2__RACES.json": {
-    "bytes": 767,
-    "sha256": "94d79dcaa2fc437add99c6eb2159922986b666072cbc6080a5315458fdbccc84"
+  "generated/named/full/activities2__RACE_CHALLENGE_UNLOCKS.json": {
+    "bytes": 317,
+    "sha256": "18c96b3ae988d4e98c41346381cf8cd25be6c8271ab8c71066c835a4369e8aa3"
   },
   "generated/named/full/activities2__RACE_CHALLENGES.json": {
     "bytes": 1132,
     "sha256": "32f2e31075b0d3fb65c56f283bba505b9660f128963fa919e616f56b596b12ab"
-  },
-  "generated/named/full/activities2__RACE_CHALLENGE_UNLOCKS.json": {
-    "bytes": 317,
-    "sha256": "18c96b3ae988d4e98c41346381cf8cd25be6c8271ab8c71066c835a4369e8aa3"
   },
   "generated/named/full/activities2__RACE_CHILD.json": {
     "bytes": 162,
@@ -1322,6 +1290,10 @@
   "generated/named/full/activities2__RACE_SERIES.json": {
     "bytes": 216,
     "sha256": "7460a943f3004e3b577ffd1228bc922bc066f5ee4b05209fe0e56b607f05e580"
+  },
+  "generated/named/full/activities2__RACES.json": {
+    "bytes": 767,
+    "sha256": "94d79dcaa2fc437add99c6eb2159922986b666072cbc6080a5315458fdbccc84"
   },
   "generated/named/full/activities2__RANGE_CHILD.json": {
     "bytes": 159,
@@ -1579,13 +1551,13 @@
     "bytes": 101,
     "sha256": "f32386702169c0b7639623aa0d7e4f592e4a0a05d4151a275274d6ab6a8f0a9a"
   },
-  "generated/named/full/barberdata__BEARDS.json": {
-    "bytes": 2613,
-    "sha256": "aa601f97045168e1ac9ce705c5de5f867563004472f0f2bfbfd9989d12c82eed"
-  },
   "generated/named/full/barberdata__BEARD_COLOURS.json": {
     "bytes": 384,
     "sha256": "09b21d1335559bb47d1807b8b71032f5bcb2abe4db23ff1580ee9795dca1abae"
+  },
+  "generated/named/full/barberdata__BEARDS.json": {
+    "bytes": 2613,
+    "sha256": "aa601f97045168e1ac9ce705c5de5f867563004472f0f2bfbfd9989d12c82eed"
   },
   "generated/named/full/barberdata__COLOURS.json": {
     "bytes": 7882,
@@ -1611,6 +1583,10 @@
     "bytes": 644,
     "sha256": "7b697932573e5909b0dd6eb5f7d9af6bd6caab26038f08b416ebd9fa317e162d"
   },
+  "generated/named/full/challenges__CHEAT_PAIRS.json": {
+    "bytes": 2346,
+    "sha256": "c774906819649086913701ef39cfa27e90d8d499cde98cfe04d5e76d5c30dc8f"
+  },
   "generated/named/full/challenges__CHEATS.json": {
     "bytes": 3649,
     "sha256": "042b541f2a1a2aedc66d97cacb9d60be61dea84d7fda29b51d339d50190839eb"
@@ -1622,10 +1598,6 @@
   "generated/named/full/challenges__CHEATS_UNMATCHED_IDS.json": {
     "bytes": 482,
     "sha256": "92a5aea997750fa5c301702e40fee3842371ceb28f69bbfd7fd8fc478ea58ca6"
-  },
-  "generated/named/full/challenges__CHEAT_PAIRS.json": {
-    "bytes": 2346,
-    "sha256": "c774906819649086913701ef39cfa27e90d8d499cde98cfe04d5e76d5c30dc8f"
   },
   "generated/named/full/challenges__KNOWN.json": {
     "bytes": 881,
@@ -1731,13 +1703,13 @@
     "bytes": 219,
     "sha256": "b0d8fa1d7e8a9e32f8b4fd9808275270b7867e7c6cb06c6acae1a82564112ab2"
   },
-  "generated/named/full/collectibles2__GATED.json": {
-    "bytes": 123,
-    "sha256": "35aad4f065a73f8fc825346703669aac38b0812b2e77670fb30dcbe2c5586497"
-  },
   "generated/named/full/collectibles2__GATE_NEEDS.json": {
     "bytes": 194,
     "sha256": "d0ad0d00c7231f62f4d17db00e777d56497edb05929f59b82cff3ac0d434dad2"
+  },
+  "generated/named/full/collectibles2__GATED.json": {
+    "bytes": 123,
+    "sha256": "35aad4f065a73f8fc825346703669aac38b0812b2e77670fb30dcbe2c5586497"
   },
   "generated/named/full/collectibles2__HIDEOUT_WATCHES.json": {
     "bytes": 720,
@@ -1779,13 +1751,13 @@
     "bytes": 173,
     "sha256": "393adb2e12ca21c0b4795aafe60880c96d067207aa1f842bb34ce85b192ec624"
   },
-  "generated/named/full/collectibles2__NO_SELECT.json": {
-    "bytes": 116,
-    "sha256": "0544eb168208d3bda0c56265d4e4f111fb3f41954156222727f9812b22ec23b8"
-  },
   "generated/named/full/collectibles2__N_ENTRIES.json": {
     "bytes": 116,
     "sha256": "9e9c607d265d1120c0a7520b8dd9dead9c8fdbbfa712f0e694a35fe02f361c3a"
+  },
+  "generated/named/full/collectibles2__NO_SELECT.json": {
+    "bytes": 116,
+    "sha256": "0544eb168208d3bda0c56265d4e4f111fb3f41954156222727f9812b22ec23b8"
   },
   "generated/named/full/collectibles2__OCIO_COUNTS.json": {
     "bytes": 120,
@@ -1795,13 +1767,13 @@
     "bytes": 3017,
     "sha256": "fb99b95f53d9ae16aaf554fc567a4610e9f2550709f0e8973fd0c20dbcdba388"
   },
-  "generated/named/full/collectibles2__REPAIRS.json": {
-    "bytes": 247,
-    "sha256": "dec6eeb594f1dba9f21001d4f0549eeebfe15787e42a15f4517c8d3f30abb051"
-  },
   "generated/named/full/collectibles2__REPAIR_EXP.json": {
     "bytes": 292,
     "sha256": "712945e57bdb1f2bf3abccdc49456245efa2f2c89d0e757a418f02b20fa02a6f"
+  },
+  "generated/named/full/collectibles2__REPAIRS.json": {
+    "bytes": 247,
+    "sha256": "dec6eeb594f1dba9f21001d4f0549eeebfe15787e42a15f4517c8d3f30abb051"
   },
   "generated/named/full/collectibles2__SEL_CODES.json": {
     "bytes": 449,
@@ -1915,13 +1887,13 @@
     "bytes": 297,
     "sha256": "8a54b4e672d47a474a050dbf3ede9c524771159e25ce4c0fa5fa70e81b66f7d9"
   },
-  "generated/named/full/fencing__LINES.json": {
-    "bytes": 435,
-    "sha256": "633208f95fb8e7153d59f6513642b2d707025e975ce14e47dc67c7ac5fabc412"
-  },
   "generated/named/full/fencing__LINE_ORDER.json": {
     "bytes": 152,
     "sha256": "2ad9e8408ed260807a06f834a23005fd02eb201f10b94062d8ec0fbe595cce40"
+  },
+  "generated/named/full/fencing__LINES.json": {
+    "bytes": 435,
+    "sha256": "633208f95fb8e7153d59f6513642b2d707025e975ce14e47dc67c7ac5fabc412"
   },
   "generated/named/full/fog__AVOID.json": {
     "bytes": 128,
@@ -2027,13 +1999,13 @@
     "bytes": 151,
     "sha256": "e5b59b2a64799d0d828370e18d52a28c116492fa300ba2ee3b734614c27ed683"
   },
-  "generated/named/full/garage__CALLED_TRACKER_WORDS.json": {
-    "bytes": 148,
-    "sha256": "8214b7767042217c31f6c6ac0946281869fae1fabf5a8d50140c49075fd8d578"
-  },
   "generated/named/full/garage__CALL_CLASSES_EXP.json": {
     "bytes": 282,
     "sha256": "4e258170c832127b9ed20e503702b6fd6b1fd839d16f4605eda499065c81cc63"
+  },
+  "generated/named/full/garage__CALLED_TRACKER_WORDS.json": {
+    "bytes": 148,
+    "sha256": "8214b7767042217c31f6c6ac0946281869fae1fabf5a8d50140c49075fd8d578"
   },
   "generated/named/full/garage__EXPERIMENTAL_KINDS.json": {
     "bytes": 156,
@@ -2735,13 +2707,13 @@
     "bytes": 106,
     "sha256": "4e862719e5339ee6e80357f80da1115a75f8acb756449f6e3ac08a54414c3882"
   },
-  "generated/named/full/magstyleunlocks__GROUPS_NOT_WRITTEN.json": {
-    "bytes": 112,
-    "sha256": "ab88698b4b554507e0b9b716f68b5b81567fc5d8f0abf8c81561431576cb70d7"
-  },
   "generated/named/full/magstyleunlocks__GROUP_ITEMS.json": {
     "bytes": 735,
     "sha256": "6247e922ce64f2a2cafeb8c8393d7dbe069ad697e925716dcfde57b80a58f583"
+  },
+  "generated/named/full/magstyleunlocks__GROUPS_NOT_WRITTEN.json": {
+    "bytes": 112,
+    "sha256": "ab88698b4b554507e0b9b716f68b5b81567fc5d8f0abf8c81561431576cb70d7"
   },
   "generated/named/full/magstyleunlocks__TATTOOS_KNOWN.json": {
     "bytes": 659,
@@ -2919,13 +2891,13 @@
     "bytes": 98,
     "sha256": "a10369136b2da2520dd4822a934030edfc234257b4fbabb3cb4ca128f210a7e6"
   },
-  "generated/named/full/player__CHARACTERS.json": {
-    "bytes": 172,
-    "sha256": "14de7ee69ca4b6c5b99b6b6313b3faa5627b07950465c1c18fbd29f870cad6f7"
-  },
   "generated/named/full/player__CHAR_KEYS.json": {
     "bytes": 215,
     "sha256": "d781169b4718a6d37da650f0ec868eac859a079dace0f294c4dad398d55efae2"
+  },
+  "generated/named/full/player__CHARACTERS.json": {
+    "bytes": 172,
+    "sha256": "14de7ee69ca4b6c5b99b6b6313b3faa5627b07950465c1c18fbd29f870cad6f7"
   },
   "generated/named/full/player__KEYS.json": {
     "bytes": 149,
@@ -3547,6 +3519,14 @@
     "bytes": 203,
     "sha256": "a4d75dd0aa09536565982b1cc22c3f5e60715c61d7fa2dc51823bddd41d67916"
   },
+  "generated/NEEDS-BY-DOMAIN.json": {
+    "bytes": 106,
+    "sha256": "9f30d5baa788392aa7456adc7979203c37e6e8733df98205db0b31cf1c8eaea5"
+  },
+  "generated/NEEDS-TRANSLATION.json": {
+    "bytes": 12225,
+    "sha256": "113bc940491cffb1878f815f5192d47b6e217c01c41969ea1691b283b76a7fd1"
+  },
   "generated/newsapp-catalog.json": {
     "bytes": 408,
     "sha256": "3bebcc3f349e439daea3f1c49d824fa0b00f8d2685e938715dbc80139f629e6a"
@@ -3915,37 +3895,53 @@
     "bytes": 1380,
     "sha256": "a6812ffa4ab795855a958f082987d00aaf3ec46b7869dd4a26ab48ae0daafb7a"
   },
-  "parts.json": {
-    "bytes": 452,
-    "sha256": "468b861fc2bc429a3257b59f190d1478b0f23a70b37f2e55edec4ba16cc505d6"
+  "ISLAND-POACHER-SARC0001.md": {
+    "bytes": 2570,
+    "sha256": "8c74269302272e7ca7d07eafbb65fb28c53799679025a6ba145b649f2687bcb9"
+  },
+  "LICENSE": {
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "NOTICE": {
+    "bytes": 5053,
+    "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
   },
   "parts/hashes-and-pairings.tsv.000": {
-    "bytes": 41952754,
-    "sha256": "59a0dcacf50dc2b503169d19176999d0269c4a624e8c94f1d6e195f994c8021d"
+    "bytes": 41943040,
+    "sha256": "4df3d82a430b5c2be7e58f48c3fe47d1b7b0317c330bf60854ac72f122524a3c"
   },
   "parts/hashes-and-pairings.tsv.001": {
     "bytes": 41943040,
-    "sha256": "5723bca568a499cc7fd5408d3a209247660237ffcda45ae3021c30b085b8fe04"
+    "sha256": "2df28e826e9f787e818655d4904c9e4f68be20a105b6b010748015ebadff77a1"
   },
   "parts/hashes-and-pairings.tsv.002": {
     "bytes": 41943040,
-    "sha256": "a6ae50895dd967dd83359d93388e8d84cd1a847901adc98f38ef3e551bce6738"
+    "sha256": "2c5290071e76be71cc86b312117c20faa4a3ad8bc6563e2b7a325abf6f67acbb"
   },
   "parts/hashes-and-pairings.tsv.003": {
     "bytes": 41943040,
-    "sha256": "f16c66c28677447449edfd6a4b2d576fbd79d8961f251f1b9199fa291cbe8051"
+    "sha256": "f88df90337d5f5d231d7bb684f4121320bef1a4aaecac49b9fcf71d3f5aa329f"
   },
   "parts/hashes-and-pairings.tsv.004": {
     "bytes": 41943040,
-    "sha256": "0beedc11bed6f4c77af6902ec4d6555a308bb079319ad1ee5f2a4d923987d3b3"
+    "sha256": "9d867af7e08d448bacb5044a04ee1e05bf76505babaece8aeea99738554b5f7a"
   },
   "parts/hashes-and-pairings.tsv.005": {
     "bytes": 41943040,
-    "sha256": "990d6b267e9842f2184b32f1dc24768e9937c51e60e6f426cf81420779bce8f6"
+    "sha256": "af7ff407b7b11a1336e44a84844b00b9fb35c72a798a214655460019a42a85ab"
   },
   "parts/hashes-and-pairings.tsv.006": {
-    "bytes": 8160142,
-    "sha256": "359729d87204e8d1795dd38780c14b074d9845e1fd56f2757434d1a62ff1db47"
+    "bytes": 26609587,
+    "sha256": "092511e9cf979289483c779c1af3b828396569867626de053092f4aae2a466a8"
+  },
+  "parts.json": {
+    "bytes": 452,
+    "sha256": "ff3ef1638a0e388233942b3197c3cf7e9689731720b4706de38f770d3ff0de99"
+  },
+  "README.md": {
+    "bytes": 2383,
+    "sha256": "9cd167613444a28df2f068344d7462a73a102f4be4d3e4e005bb4cee1b5a9aab"
   },
   "restore.py": {
     "bytes": 744,
@@ -3954,18 +3950,6 @@
   "sample-save/SARC0001": {
     "bytes": 2570336,
     "sha256": "2fd917afb9e3df4bbe5fb72ce4187fc10a7d3cd0ed10af7d237af7d480e82eb2"
-  },
-  "sections/AI-GUIDE.md": {
-    "bytes": 1448,
-    "sha256": "719ddd16eead66529ec9e89e7fc72cee72fa89b97ff07dfe76e73dc1c00a0fd1"
-  },
-  "sections/README.md": {
-    "bytes": 1628,
-    "sha256": "02b04ee56d700b952b0cad30a312606b94c52d6fd46bbfae30a988aff9254a21"
-  },
-  "sections/activities/README.md": {
-    "bytes": 8338,
-    "sha256": "14be25afc21f9c2bd7e5df3e70129a7d09e76642a0d978f06ddddfab88d24b30"
   },
   "sections/activities/access-flags.tsv": {
     "bytes": 2362,
@@ -4007,6 +3991,10 @@
     "bytes": 147,
     "sha256": "874c62c679a73b16729772393df045ecf714adc865f913f515c134be5f18c69e"
   },
+  "sections/activities/README.md": {
+    "bytes": 8338,
+    "sha256": "14be25afc21f9c2bd7e5df3e70129a7d09e76642a0d978f06ddddfab88d24b30"
+  },
   "sections/activities/sports-fields.tsv": {
     "bytes": 132638,
     "sha256": "44c4f929379bc5e55df87015e0b1a231fb953afb6e9ea733b8aea1f503bbe8a8"
@@ -4014,10 +4002,6 @@
   "sections/activities/upstream-1.65.md": {
     "bytes": 873,
     "sha256": "6f29fd5c4e3e117597c414873ae2be2ea25ab110f0776a4254bdd3881f126282"
-  },
-  "sections/ahol/README.md": {
-    "bytes": 523,
-    "sha256": "62bd93694af319550c0f9ff19fb1a812703efc87c4ea04f8625e5e09d649e1fa"
   },
   "sections/ahol/index.json": {
     "bytes": 269,
@@ -4027,13 +4011,17 @@
     "bytes": 10002,
     "sha256": "6aa63ebb8e742e1ecc92d3b5cb2e3eaa4ce06a14e165f906fc75b5ad11c84d2b"
   },
+  "sections/ahol/README.md": {
+    "bytes": 523,
+    "sha256": "62bd93694af319550c0f9ff19fb1a812703efc87c4ea04f8625e5e09d649e1fa"
+  },
   "sections/ahol/records.md": {
     "bytes": 3849,
     "sha256": "07cd5b23a4ad6593666d6bbcf798b5a28a48a2a5d9bed13ea5ed9f5e7da32520"
   },
-  "sections/animals/README.md": {
-    "bytes": 2959,
-    "sha256": "1c05e498abf3b1f853302ed677782dce4ee13a105ad99d8eb17c862ac9fdbc18"
+  "sections/AI-GUIDE.md": {
+    "bytes": 1448,
+    "sha256": "719ddd16eead66529ec9e89e7fc72cee72fa89b97ff07dfe76e73dc1c00a0fd1"
   },
   "sections/animals/animal-matrix.tsv": {
     "bytes": 1366,
@@ -4067,9 +4055,9 @@
     "bytes": 513,
     "sha256": "dd692a156682beb58e0b1ddbc02f73e7bbc2ef83ec44ab5e3237708695dd1cab"
   },
-  "sections/cards/README.md": {
-    "bytes": 2243,
-    "sha256": "935af057b59212e417fe23a4a6411a781355d4f645578476c1a3ca05e531adcd"
+  "sections/animals/README.md": {
+    "bytes": 2959,
+    "sha256": "1c05e498abf3b1f853302ed677782dce4ee13a105ad99d8eb17c862ac9fdbc18"
   },
   "sections/cards/card-family-definitions-without-exported-point.tsv": {
     "bytes": 1079,
@@ -4122,14 +4110,6 @@
   "sections/cards/index.json": {
     "bytes": 1237,
     "sha256": "d6eff7a2a942631986995abfb5c6f9619f847725bcd1a780e66e198165a5fc6d"
-  },
-  "sections/cards/locations/LICENSE-DATA-gtadb.txt": {
-    "bytes": 670,
-    "sha256": "036e4cbc37369bdc5e2b8523e9f1d721b3d3cc55ad6570d6ae85a4c0694d285a"
-  },
-  "sections/cards/locations/README.md": {
-    "bytes": 129953,
-    "sha256": "1ed16b0d64c972b01e74866190e44d8523b0294a34ddb49204fea8002a0ce401"
   },
   "sections/cards/locations/card-americas-next-top-hooker-036.webp": {
     "bytes": 24120,
@@ -5567,9 +5547,17 @@
     "bytes": 31158,
     "sha256": "edf07b0a78cc505d572a89e55dc0754ace181a39421b95f9d9298159fa75eb08"
   },
+  "sections/cards/locations/LICENSE-DATA-gtadb.txt": {
+    "bytes": 670,
+    "sha256": "036e4cbc37369bdc5e2b8523e9f1d721b3d3cc55ad6570d6ae85a4c0694d285a"
+  },
   "sections/cards/locations/mario-rugama-deep-red-ladder.png": {
     "bytes": 824940,
     "sha256": "3bef4dd4692e062d21c93149c47e0f6920f75c62f83ff30dac26560a87a4378a"
+  },
+  "sections/cards/locations/README.md": {
+    "bytes": 129953,
+    "sha256": "1ed16b0d64c972b01e74866190e44d8523b0294a34ddb49204fea8002a0ce401"
   },
   "sections/cards/pickup-runs.tsv": {
     "bytes": 1137,
@@ -5578,6 +5566,10 @@
   "sections/cards/pickup-scope.tsv": {
     "bytes": 672,
     "sha256": "020d8e637ad59fe8536c1449ebdbe65f0ab8b90e81f4e4845e902e7c00ec7234"
+  },
+  "sections/cards/README.md": {
+    "bytes": 2243,
+    "sha256": "935af057b59212e417fe23a4a6411a781355d4f645578476c1a3ca05e531adcd"
   },
   "sections/cards/run-verification.md": {
     "bytes": 5558,
@@ -5699,10 +5691,6 @@
     "bytes": 9270,
     "sha256": "25ddb684d70c4d49badea262e33a494df2dbed91f6ddc1ec83688d46b022af5f"
   },
-  "sections/challenges/README.md": {
-    "bytes": 6326,
-    "sha256": "59e4f9f480696fc566ed0d3c38d1279aba67658b0e13c68cf78610e0c58adb31"
-  },
   "sections/challenges/challenge-groups.tsv": {
     "bytes": 17343,
     "sha256": "ee933df46f59624c60c77b62d2b2d3b30eeea9d60c936b9ee18dd096cf7b2a29"
@@ -5747,9 +5735,9 @@
     "bytes": 7500,
     "sha256": "6f2ab40a07ba79042198d1c4267f661fbe04a90d0e1de43fab02cbc617d0055c"
   },
-  "sections/characters/README.md": {
-    "bytes": 6653,
-    "sha256": "86808adaf6d83d16990e6fbab80591e378d959793f7e4ba7edfd677fd270e9b6"
+  "sections/challenges/README.md": {
+    "bytes": 6326,
+    "sha256": "59e4f9f480696fc566ed0d3c38d1279aba67658b0e13c68cf78610e0c58adb31"
   },
   "sections/characters/appearance-places.tsv": {
     "bytes": 176110,
@@ -5767,9 +5755,9 @@
     "bytes": 2012,
     "sha256": "9ab9930b6f872a1ee2ca8e0e61bc54fd8c390e92653f92705bc6b8d7734d74d6"
   },
-  "sections/clothing/README.md": {
-    "bytes": 13383,
-    "sha256": "2c3051bca44c052fefffc2a5bbbc4ba43fe4d8f3acbf40a8ef737dadf7e6e0e6"
+  "sections/characters/README.md": {
+    "bytes": 6653,
+    "sha256": "86808adaf6d83d16990e6fbab80591e378d959793f7e4ba7edfd677fd270e9b6"
   },
   "sections/clothing/alien_reference.py.txt": {
     "bytes": 29926,
@@ -5819,6 +5807,10 @@
     "bytes": 3635514,
     "sha256": "f2aac4df4bc876054c337204b83de7f30de8e66bc3787d24f75ba6e5e7edc498"
   },
+  "sections/clothing/README.md": {
+    "bytes": 13383,
+    "sha256": "2c3051bca44c052fefffc2a5bbbc4ba43fe4d8f3acbf40a8ef737dadf7e6e0e6"
+  },
   "sections/clothing/style_rewards.py.txt": {
     "bytes": 3534,
     "sha256": "dcce89bc3a08b06adcb4d5c991e3d72978c1ceca540adb001dd12cd3a76ccd1a"
@@ -5842,14 +5834,6 @@
   "sections/clothing/watch_rewards.py.txt": {
     "bytes": 4741,
     "sha256": "091fb4e80ef9dc944b44fd4ca5d9f893dced56bfdab89ba060becbe8fd68272f"
-  },
-  "sections/collectibles/KENTON-PAIRINGS.md": {
-    "bytes": 1913,
-    "sha256": "ee2daceb85708dc794f0e06a90125cf1c4b1b06f4f203ef07d73467cc2733e1d"
-  },
-  "sections/collectibles/README.md": {
-    "bytes": 6625,
-    "sha256": "e9153056a79a20c8413a5348ca96af14094e3d76722750104caf141167439739"
   },
   "sections/collectibles/bottles-fields.tsv": {
     "bytes": 989,
@@ -5879,6 +5863,10 @@
     "bytes": 2911,
     "sha256": "07b536c2fadf9053ba0c12087c3edfad9528195b57217eda1897c8d8617b4145"
   },
+  "sections/collectibles/KENTON-PAIRINGS.md": {
+    "bytes": 1913,
+    "sha256": "ee2daceb85708dc794f0e06a90125cf1c4b1b06f4f203ef07d73467cc2733e1d"
+  },
   "sections/collectibles/kenton-treasures.json": {
     "bytes": 2087,
     "sha256": "d292a3663b6c798e5493080a3fa917f88f77b4f630180af02bce6ff2fee71949"
@@ -5887,9 +5875,9 @@
     "bytes": 182,
     "sha256": "a065bc2190e4d502911800b03dc9f5bd8e6c4e0242b6e9ab19b29e0a84f1535e"
   },
-  "sections/contacts/README.md": {
-    "bytes": 3487,
-    "sha256": "a1c7c7034839d8dc61131128cb643ecf83aed75410f589586ee9e2afb3b03622"
+  "sections/collectibles/README.md": {
+    "bytes": 6625,
+    "sha256": "e9153056a79a20c8413a5348ca96af14094e3d76722750104caf141167439739"
   },
   "sections/contacts/contact_progress.py.txt": {
     "bytes": 4441,
@@ -5907,17 +5895,17 @@
     "bytes": 10842,
     "sha256": "1de5406762704d1acf8d6ca90a573570c65184b011889bea44333f4d86caf0d5"
   },
-  "sections/fishing/README.md": {
-    "bytes": 406,
-    "sha256": "3a1c66886b2587a921a3e4ed08ce0a53b38b8cebb8758943005f6b3652405b0a"
+  "sections/contacts/README.md": {
+    "bytes": 3487,
+    "sha256": "a1c7c7034839d8dc61131128cb643ecf83aed75410f589586ee9e2afb3b03622"
   },
   "sections/fishing/index.json": {
     "bytes": 203,
     "sha256": "b758f4b6d0e43b7dc805a6cda327c790cbc3f0c887676cd635aadae8422f1ea5"
   },
-  "sections/format/README.md": {
-    "bytes": 4689,
-    "sha256": "a1c6e663bb339a667a7ca0c31a7c2e778e8a28696df9aec6750030207e788e6f"
+  "sections/fishing/README.md": {
+    "bytes": 406,
+    "sha256": "3a1c66886b2587a921a3e4ed08ce0a53b38b8cebb8758943005f6b3652405b0a"
   },
   "sections/format/editor.py.txt": {
     "bytes": 147880,
@@ -5935,6 +5923,10 @@
     "bytes": 84676,
     "sha256": "2e9b3c79af30f0f1321d91669d2107ea1a90bb7e5f25ddbdebae738c5acf444f"
   },
+  "sections/format/README.md": {
+    "bytes": 4689,
+    "sha256": "a1c6e663bb339a667a7ca0c31a7c2e778e8a28696df9aec6750030207e788e6f"
+  },
   "sections/format/studio.py.txt": {
     "bytes": 120213,
     "sha256": "8d4e5311ae62e319abee8d619d9f2b1d1d13390d773ec739a6a8be5cb433600b"
@@ -5947,17 +5939,13 @@
     "bytes": 6437,
     "sha256": "a7b5324b70495c99bd59c661b38bc7d9b3a1c82b25249c7483dc659fb1ca2065"
   },
-  "sections/gangs/GANG-LOOT.md": {
-    "bytes": 11706,
-    "sha256": "1ff843a434afaecd08968095e1591da2b2365753781f3516f79352cf1d70f201"
-  },
-  "sections/gangs/README.md": {
-    "bytes": 4331,
-    "sha256": "89572cb8ba878a02ac7b6abbeb5d4843b9b7b8f8b6ee61f96af1172c395b8385"
-  },
   "sections/gangs/gang-loot-tasks.json": {
     "bytes": 2947,
     "sha256": "e3515c7cce4f17a99511cc7d2fef970237ba60ccdd6a4ec87afbcf7ab184fc5e"
+  },
+  "sections/gangs/GANG-LOOT.md": {
+    "bytes": 11706,
+    "sha256": "1ff843a434afaecd08968095e1591da2b2365753781f3516f79352cf1d70f201"
   },
   "sections/gangs/gang_fields.py.txt": {
     "bytes": 48248,
@@ -5983,13 +5971,13 @@
     "bytes": 186,
     "sha256": "85ca58bf4941bf7ff79564d2c304531605494c5d6a1b4c66cad4753e0e62fb15"
   },
+  "sections/gangs/README.md": {
+    "bytes": 4331,
+    "sha256": "89572cb8ba878a02ac7b6abbeb5d4843b9b7b8f8b6ee61f96af1172c395b8385"
+  },
   "sections/gangs/records.md": {
     "bytes": 9990,
     "sha256": "25bfe6080db17ec2d4ea9566e5cbc7ced05293a625b4c7805ab623c4fde5adfa"
-  },
-  "sections/garage/README.md": {
-    "bytes": 19478,
-    "sha256": "e4610af55ef1772948388c8bf9e55a48d123fed15f22e91814278df0cd79c074"
   },
   "sections/garage/build_garage_tyre_references.py.txt": {
     "bytes": 4752,
@@ -6051,6 +6039,10 @@
     "bytes": 1178793,
     "sha256": "92b3b746e7cf09b7d5209ecf0ea7293a004395562abdf9336d3962512624a937"
   },
+  "sections/garage/README.md": {
+    "bytes": 19478,
+    "sha256": "e4610af55ef1772948388c8bf9e55a48d123fed15f22e91814278df0cd79c074"
+  },
   "sections/garage/studio_garagedata.py.txt": {
     "bytes": 173155,
     "sha256": "c409bdd9d95a3d57754a6b90d2d4ca34a2043613431790d842a234a7ab8adfb8"
@@ -6070,10 +6062,6 @@
   "sections/garage/wyman_cars.py.txt": {
     "bytes": 2668,
     "sha256": "fcbc8e2151eb70d0d64cbd98011c12d9d06c9c2fc89e9f58248856c7b0133fe7"
-  },
-  "sections/guns/README.md": {
-    "bytes": 8535,
-    "sha256": "2c84c06c2b4b8c12edd7302b0fb7a87aa977e8b4cb01e504c5e39b23e46ca856"
   },
   "sections/guns/additional.tsv": {
     "bytes": 1877,
@@ -6143,6 +6131,10 @@
     "bytes": 75,
     "sha256": "5e80ff32d05830efdab4fd09b9f26ca3642296a2ac29a88f00069e1f87d725f1"
   },
+  "sections/guns/README.md": {
+    "bytes": 8535,
+    "sha256": "2c84c06c2b4b8c12edd7302b0fb7a87aa977e8b4cb01e504c5e39b23e46ca856"
+  },
   "sections/guns/variant_fields.py.txt": {
     "bytes": 14665,
     "sha256": "96e7efc9b47549908b80dad1fe0cdf5716ecb66a1b3ea9793e514814f31e8ecb"
@@ -6163,18 +6155,6 @@
     "bytes": 332418,
     "sha256": "00c522f0a310936de828f9672cfcdea57d87f196172ea00b8e4314a3c3910d30"
   },
-  "sections/hashes/PAIRED-HASHES.md": {
-    "bytes": 762,
-    "sha256": "17e3d2033bfb7e7d4e9aa3413e1c21efbfa9aa31988d5b27281179ec94128c20"
-  },
-  "sections/hashes/README.md": {
-    "bytes": 4085,
-    "sha256": "6a24a8d37d2f979b691545cc4072268d35a715384140a598e9344c71303c2e9b"
-  },
-  "sections/hashes/STANDOUT-PAIRINGS.tsv": {
-    "bytes": 29474,
-    "sha256": "8a162a1125fa2a0ce60b11693570b25bb3d1a4d60f6fd7dbf337522cee4cae68"
-  },
   "sections/hashes/dataset-comparison.md": {
     "bytes": 3766,
     "sha256": "e60d0b34c2e1a5f517069ee0f8c8871c07d31dc16f36d949e9773c6e4fd7670b"
@@ -6184,24 +6164,32 @@
     "sha256": "933b5578fb9d41943817128eed798ad1ee63ac2c40b77a44c728ee21babc9936"
   },
   "sections/hashes/index.json": {
-    "bytes": 2044,
-    "sha256": "8e19706401b6f74232777525fab4947f3df85831d294448874c8cb943f961422"
+    "bytes": 2096,
+    "sha256": "659175dec8dfa41b66cd80a6b67c9da99e29ad16510b4aa9474c1168285fedb9"
   },
   "sections/hashes/lookup.md": {
-    "bytes": 4210,
-    "sha256": "eca2eef964dec133c1f2257f7a66b0dcabcc16d607f372e975997d72e97948d9"
+    "bytes": 4996,
+    "sha256": "119d988911f654b191d239df0d372a54546db521aff25b05b5bc5c022fba9afa"
+  },
+  "sections/hashes/PAIRED-HASHES.md": {
+    "bytes": 762,
+    "sha256": "17e3d2033bfb7e7d4e9aa3413e1c21efbfa9aa31988d5b27281179ec94128c20"
+  },
+  "sections/hashes/README.md": {
+    "bytes": 4446,
+    "sha256": "8a4a1b6f7df91e8062cef6ddf8a81514f71023e5637839554b0e83d6f541e439"
   },
   "sections/hashes/research-progress.md": {
     "bytes": 4705,
     "sha256": "0434fb378f84d0629a2ed5ac1b0b2d5694cd5ae8305b55a6979b392041a87efd"
   },
+  "sections/hashes/STANDOUT-PAIRINGS.tsv": {
+    "bytes": 29474,
+    "sha256": "8a162a1125fa2a0ce60b11693570b25bb3d1a4d60f6fd7dbf337522cee4cae68"
+  },
   "sections/hashes/triaged-names.tsv": {
     "bytes": 1245,
     "sha256": "73fe0114633a1176d68f0a2a104227baf7a884b16285dd434558dc53611fec1d"
-  },
-  "sections/inventory/README.md": {
-    "bytes": 9087,
-    "sha256": "b4b0e429b29d600cc00c268a251db55c8f7514a115446482477b35ab948d6ef4"
   },
   "sections/inventory/catalogue-membership.md": {
     "bytes": 1185,
@@ -6227,13 +6215,17 @@
     "bytes": 2995,
     "sha256": "1d96989db4674d3539ec7147ccf15c2af9f081529c669883152219f9c18b8889"
   },
-  "sections/map/README.md": {
-    "bytes": 2252,
-    "sha256": "f002f2fe10a6cf56ef7f290aa9d7ecbd90912ed9db4dcd5e2ba3d43909be49c8"
+  "sections/inventory/README.md": {
+    "bytes": 9087,
+    "sha256": "b4b0e429b29d600cc00c268a251db55c8f7514a115446482477b35ab948d6ef4"
   },
   "sections/map/index.json": {
     "bytes": 1347,
     "sha256": "5544f1de68b498607546c0db5138e90e624eee32aca4dd87b67ad95a185dc58d"
+  },
+  "sections/map/README.md": {
+    "bytes": 2252,
+    "sha256": "f002f2fe10a6cf56ef7f290aa9d7ecbd90912ed9db4dcd5e2ba3d43909be49c8"
   },
   "sections/map/region-visits-fields.tsv": {
     "bytes": 8240,
@@ -6242,10 +6234,6 @@
   "sections/map/region_visits.py.txt": {
     "bytes": 3169,
     "sha256": "5ffb223a392bafb77df20e8c62c0e37f0e71f12d8e98f63ef430bf8cbacbc739"
-  },
-  "sections/money/README.md": {
-    "bytes": 1782,
-    "sha256": "6987eeafe80daf0f93a26998e0891ca5ac67ea53811adda2265f2fc14b727932"
   },
   "sections/money/history-fields.tsv": {
     "bytes": 41329,
@@ -6259,13 +6247,9 @@
     "bytes": 10086,
     "sha256": "991c91f4821d7e90eb7c5eb23967bbca81193f2a03008fc83640476b08c0a858"
   },
-  "sections/racing/RACE-CHALLENGES-VERIFIED.tsv": {
-    "bytes": 1153,
-    "sha256": "b0260852753ac035549e38b31f94e49bf6ec49568cf8e1b35f1df0c207537bea"
-  },
-  "sections/racing/README.md": {
-    "bytes": 1359,
-    "sha256": "2c42725df6441ed71dd6e7a29533171024f39f4b39b13909adea74386a0385f5"
+  "sections/money/README.md": {
+    "bytes": 1782,
+    "sha256": "6987eeafe80daf0f93a26998e0891ca5ac67ea53811adda2265f2fc14b727932"
   },
   "sections/racing/course-aliases.tsv": {
     "bytes": 4083,
@@ -6279,6 +6263,10 @@
     "bytes": 1748,
     "sha256": "33c37ea5cdaa3b460790d4f0f2b0f1e300e1432aab44cb6766bbde6dd0adb738"
   },
+  "sections/racing/RACE-CHALLENGES-VERIFIED.tsv": {
+    "bytes": 1153,
+    "sha256": "b0260852753ac035549e38b31f94e49bf6ec49568cf8e1b35f1df0c207537bea"
+  },
   "sections/racing/race_course_names.py.txt": {
     "bytes": 1711,
     "sha256": "5485445af53a60e77825568eaaefe3a05df24fdfc654fffa1330009df2d0a2d9"
@@ -6291,6 +6279,10 @@
     "bytes": 33565,
     "sha256": "56eb46c369df297611e1211530c51cfae47b2c7ac107329cfe9876511afde5cd"
   },
+  "sections/racing/README.md": {
+    "bytes": 1359,
+    "sha256": "2c42725df6441ed71dd6e7a29533171024f39f4b39b13909adea74386a0385f5"
+  },
   "sections/racing/records.md": {
     "bytes": 4587,
     "sha256": "c05c5c5c60b0eedf30ddf4f9a704dadd938817f4875f8cffb8194c85fbcc2245"
@@ -6299,21 +6291,17 @@
     "bytes": 4566,
     "sha256": "44c7b4eba4a0b59b6a51423849d0077dfa5861af1cc1930c414eef30fe2ab179"
   },
-  "sections/radio/README.md": {
-    "bytes": 578,
-    "sha256": "41dac998813bdae68007233f6ca0889d2a202dd5ddad3e58db292a299cca41f1"
-  },
   "sections/radio/index.json": {
     "bytes": 329,
     "sha256": "66a4277349adbe12e319e2818a4182274f3586f48eb7b2bff9d22761a704c28f"
   },
+  "sections/radio/README.md": {
+    "bytes": 578,
+    "sha256": "41dac998813bdae68007233f6ca0889d2a202dd5ddad3e58db292a299cca41f1"
+  },
   "sections/radio/records.md": {
     "bytes": 402,
     "sha256": "458a559ee8bba2c9edc28b49e630b795e0efd0c4a572288eaf547160f1a95890"
-  },
-  "sections/ranges/README.md": {
-    "bytes": 1063,
-    "sha256": "f9a24feb885299ae9cbeec03fbee0563b68b8cb23211d86b865d80a5f3c738e7"
   },
   "sections/ranges/field-guide.md": {
     "bytes": 1770,
@@ -6335,6 +6323,10 @@
     "bytes": 9558,
     "sha256": "5c92d3cdf8a19508951b13c60d5ed664cda0c41ab00bbcd383c4054294118fd1"
   },
+  "sections/ranges/README.md": {
+    "bytes": 1063,
+    "sha256": "f9a24feb885299ae9cbeec03fbee0563b68b8cb23211d86b865d80a5f3c738e7"
+  },
   "sections/ranges/records.md": {
     "bytes": 7701,
     "sha256": "7b062388ef414b97324dafdce0f8c4461442dddf24fbe1284f26427d58b1b6fb"
@@ -6343,17 +6335,17 @@
     "bytes": 85187,
     "sha256": "57732f8e74987290b26fdf557725e690aca1b9bc07495a73039714a4ba3c41c3"
   },
-  "sections/robberies/README.md": {
-    "bytes": 3498,
-    "sha256": "f2e301831ab070639bf3c3f53b72ac226a57c15b7adac2790756254c2342dcc2"
-  },
-  "sections/robberies/ROBBERIES.md": {
-    "bytes": 5573,
-    "sha256": "f27a6c0adc844b2a7a15bd47cc14660dcb14aa3975d7bf48d5957d5a880d2e85"
+  "sections/README.md": {
+    "bytes": 1628,
+    "sha256": "02b04ee56d700b952b0cad30a312606b94c52d6fd46bbfae30a988aff9254a21"
   },
   "sections/robberies/index.json": {
     "bytes": 830,
     "sha256": "d2e8cf21d53976fd90a7a00e24199329723f5cdb590ad82b49c704296f142caa"
+  },
+  "sections/robberies/README.md": {
+    "bytes": 3498,
+    "sha256": "f2e301831ab070639bf3c3f53b72ac226a57c15b7adac2790756254c2342dcc2"
   },
   "sections/robberies/records.md": {
     "bytes": 7456,
@@ -6363,13 +6355,13 @@
     "bytes": 82186,
     "sha256": "89dd0d856320baefa06f552d19a6bcd412746e31c706441f805394e314c1dba7"
   },
+  "sections/robberies/ROBBERIES.md": {
+    "bytes": 5573,
+    "sha256": "f27a6c0adc844b2a7a15bd47cc14660dcb14aa3975d7bf48d5957d5a880d2e85"
+  },
   "sections/robberies/robbery_fields.py.txt": {
     "bytes": 43024,
     "sha256": "185b6b7586ab5c86a30c14b5bbafb6f40c7fcd775d12b641a7532615cbe8f5af"
-  },
-  "sections/stats/README.md": {
-    "bytes": 5917,
-    "sha256": "f9c1cd3f66a138bab7c4ceb4999e3797dc3ea577df63d2a13f7dd79b8a931524"
   },
   "sections/stats/additional_stats.py.txt": {
     "bytes": 14470,
@@ -6431,6 +6423,10 @@
     "bytes": 34529,
     "sha256": "d726d57aba5c716ea7e56ae8688abe39cf647b02ba22a407950b17a0aee2d401"
   },
+  "sections/stats/README.md": {
+    "bytes": 5917,
+    "sha256": "f9c1cd3f66a138bab7c4ceb4999e3797dc3ea577df63d2a13f7dd79b8a931524"
+  },
   "sections/stats/shop_categories.json": {
     "bytes": 16153,
     "sha256": "b68c51832aa552c03c9a7a11123c4d4588ec1df4f344b6151eacda1b2edcfd55"
@@ -6483,10 +6479,6 @@
     "bytes": 5690,
     "sha256": "de2643eba61c866bd683d5c4d54808f20220f7cb372c9e85b7d2d4ceed1e5636"
   },
-  "sections/story/README.md": {
-    "bytes": 8326,
-    "sha256": "19977638792013a73bc9e4d00c5383e451dc8beb09f4f63c488a9ab4cc62e4e5"
-  },
   "sections/story/capture-guide.md": {
     "bytes": 3668,
     "sha256": "04f47131385497ef7114367484f9d16674d91ba4b57e9a357dc19ffe2e4e4f10"
@@ -6519,6 +6511,10 @@
     "bytes": 4039,
     "sha256": "fe651b0459137733d02378d3fd2e2f6642503d8d1fe45d88883e61d734d9ffb4"
   },
+  "sections/story/README.md": {
+    "bytes": 8326,
+    "sha256": "19977638792013a73bc9e4d00c5383e451dc8beb09f4f63c488a9ab4cc62e4e5"
+  },
   "sections/story/story-links.tsv": {
     "bytes": 10620,
     "sha256": "e8ae0912b7c34220772f8dc987221fe7c3169a9490d3bc7e0cf96259a4c088ab"
@@ -6538,10 +6534,6 @@
   "sections/story/story_events.py.txt": {
     "bytes": 5171,
     "sha256": "a2d31a4a7b43732eb0ed7dfa3638821649092db2052c870ae1d2f494b595953c"
-  },
-  "sections/stunts/README.md": {
-    "bytes": 1235,
-    "sha256": "e4d131ec2ec20213c420a8b507c498ecf4012107c59627a0d36958e489b32498"
   },
   "sections/stunts/base-jumps.tsv": {
     "bytes": 3673,
@@ -6563,6 +6555,10 @@
     "bytes": 8012,
     "sha256": "58ef3d522c13d21bd03802f1175a6e3c6b29e9111f0e712d72c7e5a9cd4570f2"
   },
+  "sections/stunts/README.md": {
+    "bytes": 1235,
+    "sha256": "e4d131ec2ec20213c420a8b507c498ecf4012107c59627a0d36958e489b32498"
+  },
   "sections/stunts/stunt-names.json": {
     "bytes": 3838,
     "sha256": "1b44ae3c6ac032fc767e03da84ac0670345900e7c3989457b21c39d3ab242e77"
@@ -6574,10 +6570,6 @@
   "sections/topics.json": {
     "bytes": 4132,
     "sha256": "91bd147652ce7b90d62df147edede3dfdcc38b2fc93e6a49f2a29bdfa1edef0b"
-  },
-  "sections/vehicles/README.md": {
-    "bytes": 5848,
-    "sha256": "743dbcb56a643b598c6668b49d65ae900bea1b96dc5cebd9749ab183275ef685"
   },
   "sections/vehicles/discovery-keys.tsv": {
     "bytes": 15691,
@@ -6603,6 +6595,10 @@
     "bytes": 116,
     "sha256": "856dd6d6dbb57787a068227d6c45852b014f2de28f80e1461a6d2b548de47a9d"
   },
+  "sections/vehicles/README.md": {
+    "bytes": 5848,
+    "sha256": "743dbcb56a643b598c6668b49d65ae900bea1b96dc5cebd9749ab183275ef685"
+  },
   "sections/vehicles/standout-pages.json": {
     "bytes": 19028,
     "sha256": "b9f69c288630ffec3c7f3b9d38d54ffa7b126c2d594ab253db37e08f80b7d7e8"
@@ -6623,10 +6619,6 @@
     "bytes": 51919,
     "sha256": "7573cf0d6a3f28dbf4a80022ccf9b300566fd9fb94c5b45f863da746100520e6"
   },
-  "sections/waink/README.md": {
-    "bytes": 1444,
-    "sha256": "98733ed37a69fa996374358bc5316b5138df6c578e883766bdc6aac1ad526f5f"
-  },
   "sections/waink/index.json": {
     "bytes": 775,
     "sha256": "c4426203fdd49faba3c476ebaff16642300ae1d3ff3b7727a19c72926cc78aa8"
@@ -6634,6 +6626,10 @@
   "sections/waink/open.tsv": {
     "bytes": 2765,
     "sha256": "de62d683dadf1b179d58e27fcccdd1aa0fdbee6f90fbed1dd43167da065efbe0"
+  },
+  "sections/waink/README.md": {
+    "bytes": 1444,
+    "sha256": "98733ed37a69fa996374358bc5316b5138df6c578e883766bdc6aac1ad526f5f"
   },
   "sections/waink/records.md": {
     "bytes": 5829,
@@ -6646,5 +6642,13 @@
   "tools/decode_english_row965.py": {
     "bytes": 5038,
     "sha256": "880f5df32d9149721a4fa3e347b965620e59c084f6d7ea9f3cbe0eefa1d9545d"
+  },
+  "VARIANT-OWNERSHIP.md": {
+    "bytes": 2153,
+    "sha256": "acfcdb858e56b9fe12c9f96c4c1c2acf6fa7d7af036c81ac44b8c9e3c1b48c66"
+  },
+  "VERSION": {
+    "bytes": 6,
+    "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
   }
 }

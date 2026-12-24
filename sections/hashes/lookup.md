@@ -44,3 +44,11 @@ Skiller’s third 23 December snapshot (0b4304954f34) contains 618,841 IDs. It a
 The import adds 7,027 candidate IDs, 988 model IDs, 163 reconstructed model IDs and 50 bagged item GUIDs. Four of the 50 occur in the v1.0.2 reference save. None of the additions match the 466 recorded card GUIDs or their prop IDs. No editor writes changed.
 
 [Import changes](../../generated/hashmap-0b4304954f34-additions.tsv)
+
+## 24 December 2026 import
+
+Skiller's 24 December hashmap contains 619,014 IDs. It adds 168 new IDs, covers five existing wardrobe IDs and adds 49 task display names. Ten additional local catalogue references bring the combined lookup to 622,175 IDs. All 548 alternate names are preserved.
+
+The v1.0.3 reference save contains all 112 artwork IDs, all 30 card pickup IDs and both card placements. The 30 pickups and Gerry Northgate match the card catalogue. The other placement matches the isolated Gold suppression record in the Genesis tests. The Chastity and Bryson Powers scenario IDs are absent and do not replace the fixed pickup IDs. The nine opaque item candidates remain unverified. No save writes changed.
+
+[Import changes](../../generated/hashmap-81a50840bc2c-additions.tsv)

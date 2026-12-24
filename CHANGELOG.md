@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Hashmap
+
+Skiller's 24 December hashmap contains 619,014 IDs. It adds 168 new IDs, covers five existing wardrobe IDs and adds 49 task display names. Ten additional local catalogue references bring the combined lookup to 622,175 IDs. All 548 alternate names are preserved.
+
 ## 2026-12-24 - Progression evidence
 
 Documented 43 additional discovery fields, profile and action score handling, and ten pairs of shared cheat targets.
