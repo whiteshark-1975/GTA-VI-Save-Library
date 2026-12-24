@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 10292,
-    "sha256": "2efe95b2ca8f41be635dd0beb59a84dedd0a74291018650304d57a8de66371e1"
+    "bytes": 10410,
+    "sha256": "0a6a123b97fe895535bfd1078d5ccd2bdc616048f9c177c2f2e1bd672930688d"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -5744,8 +5744,8 @@
     "sha256": "ddfdda76912f443c241d9461a9233459007f64c46a2d17e6c477481cdcd5b20e"
   },
   "sections/challenges/progression-evidence.md": {
-    "bytes": 5875,
-    "sha256": "6cb3d921cdcebb91eb675e90d6cb1d1262fecec5b159f28c5fb3e65545493d50"
+    "bytes": 7052,
+    "sha256": "f398b573f9c6aecd048fd9487940d09c3f5553bb6930b71aea47e6dfd2f48415"
   },
   "sections/characters/README.md": {
     "bytes": 6653,
@@ -5872,8 +5872,8 @@
     "sha256": "7dcaf195931025ddbc8f18217ef6403b57a5303baded82ac03e81808c5016989"
   },
   "sections/collectibles/group-evidence.md": {
-    "bytes": 503,
-    "sha256": "db06d2bd49e3e808b86d5eecad93bff741bd9ca043f4c649f32f720059a83a0a"
+    "bytes": 1493,
+    "sha256": "d8ee8c859f340594daaa3347e139bf301c4bf8ca68a520705ab5e8ddb9e10540"
   },
   "sections/collectibles/index.json": {
     "bytes": 2911,
