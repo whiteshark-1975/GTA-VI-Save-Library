@@ -152,8 +152,8 @@
     "sha256": "2a1a722c40f857680a03e5eedeca17f151705e45956ab005c63894f117755848"
   },
   "engine/activities2.py": {
-    "bytes": 107804,
-    "sha256": "1c5178f51b804f73fad1d46e10f6603a44f3cb93bc1a7c3eec3a7816515813a2"
+    "bytes": 107814,
+    "sha256": "98808561cf8b41e14926bd5177124a35e9ba94ac8b0aa87974f8aa532467e94b"
   },
   "engine/ammo.py": {
     "bytes": 12513,
@@ -4056,8 +4056,8 @@
     "sha256": "dd692a156682beb58e0b1ddbc02f73e7bbc2ef83ec44ab5e3237708695dd1cab"
   },
   "sections/animals/README.md": {
-    "bytes": 5913,
-    "sha256": "d7d708390692185740275552f14b91833a2d5865ef6ef5fb30e7edb69c945d04"
+    "bytes": 7291,
+    "sha256": "35994f60083568fc6830413255cf0e417db69125abab497a1d47e0dd1bb2e313"
   },
   "sections/cards/card-family-definitions-without-exported-point.tsv": {
     "bytes": 1079,
@@ -5917,7 +5917,7 @@
   },
   "sections/format/packaged-engine.tsv": {
     "bytes": 13821,
-    "sha256": "d0cf93f7b0da1ba4cc0d2124f10e8d6b711ed7d32abd0551909d764c868d7d9d"
+    "sha256": "64eedc735ae953716bb185f262d5a166ea3ef5830f6cefe5cc985e44550f198a"
   },
   "sections/format/progress_compare.py.txt": {
     "bytes": 84676,
