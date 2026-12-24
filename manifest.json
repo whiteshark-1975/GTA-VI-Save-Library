@@ -44,8 +44,8 @@
     "sha256": "8199aab8d270a1cb75cda0bc8cb90775367ac14cda83243bfd2b1c0f82e3487c"
   },
   "11-collectible-cards.md": {
-    "bytes": 27401,
-    "sha256": "d7db2d03712a06b9478f3525cdd690223fcca7907a51ca271640b839cc943014"
+    "bytes": 27545,
+    "sha256": "2baff59d102dfd6994ef407daab6ec83161cba0a5b5c3c2aff8a8c055e5c9a87"
   },
   "12-animals.md": {
     "bytes": 13859,
@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 9857,
-    "sha256": "b2ca70a5534f0ff23addca487f559db478d857ddb25c25840c7d60cc99050257"
+    "bytes": 9998,
+    "sha256": "5f8a52151e9667f44a8899a832c65aa6209fa9e6add41a193b1e8c4338cc48a6"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -5696,8 +5696,8 @@
     "sha256": "5aeaf626531ea1b0b224e507c4e289feb4f51ca2cb856a49b073ba091345235f"
   },
   "sections/cards/world-pickups.md": {
-    "bytes": 8162,
-    "sha256": "913a3b200b9b35020a1a7040c3e2bbdde636914e3378a5af5fb6b439b68750ad"
+    "bytes": 9270,
+    "sha256": "25ddb684d70c4d49badea262e33a494df2dbed91f6ddc1ec83688d46b022af5f"
   },
   "sections/challenges/README.md": {
     "bytes": 6175,

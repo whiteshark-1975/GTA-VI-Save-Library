@@ -1,6 +1,6 @@
 # 11 — Collectible cards (480 / 18 sets)
 
-The editor now links the selected collectible IDs to pickup records when granting or marking cards found. **Bulk card progress → Record pickups for found cards** repairs an existing collection without changing ownership. Each transaction uses the [480-edition audit](sections/cards/fixed-card-audit.tsv) and preserves unrelated pickups. A positive pickup count is retained. The [Hotfix booklet](https://borderlands.be/card-booklets/index.html?region=hotfix) covers the 12 count-based sites still awaiting in-game verification.
+The editor now links the selected collectible IDs to pickup records when granting or marking cards found. **Bulk card progress → Record pickups for found cards** repairs an existing collection without changing ownership. Each transaction uses the [480-edition audit](sections/cards/fixed-card-audit.tsv) and preserves unrelated pickups. A positive pickup count is retained. The [Hotfix booklet](https://borderlands.be/card-booklets/index.html?region=hotfix) covers 12 count-based sites. The tester found all 10 visited cards gone. Only stops 01 and 05 remain unchecked. See the [verification table](sections/cards/world-pickups.md#hotfix-verification--24-december-2026).
 
 [Current coverage](sections/cards/world-pickups.md) · [480-edition table](sections/cards/fixed-card-audit.tsv). Older run totals below describe historical evidence.
 

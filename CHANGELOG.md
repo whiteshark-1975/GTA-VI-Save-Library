@@ -1,5 +1,10 @@
 # Change history
 
+## 2026-12-24 - Card verification
+
+- Ten of ten visited hotfix sites were clear. Two sites remain unchecked. The project score is 478/480.
+
+
 ## 2026-12-24 - Editor evidence
 
 - Ocean Beach and Big Pine show individual non-vanilla Unlock switches.

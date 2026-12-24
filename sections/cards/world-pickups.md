@@ -1,6 +1,6 @@
 # Fixed card pickups · Runs 1–25 and Genesis
 
-**468/480 resolved under the project rule (97.50%). 12 unresolved.** Use the [480-edition audit](fixed-card-audit.tsv) before planning visits. Count each collectible ID once across both players. One fixed location suffices. Do not send players to alternate sites to complete an edition.
+**478/480 resolved under the project rule (99.58%). 2 unchecked.** Use the [480-edition audit](fixed-card-audit.tsv) before planning visits. Count each collectible ID once across both players. One fixed location suffices. Do not send players to alternate sites to complete an edition.
 
 | Evidence | Editions |
 |---|---:|
@@ -9,6 +9,7 @@
 | Single scenario point with two sibling editions | 10 |
 | Gold suppression test using a proxy | 1 |
 | Quinton Bronze count-only suppression | 1 |
+| Hotfix tester reported absent | 10 |
 
 The binary score records identification. It does not claim that every location has passed a console suppression test. Only use observed, compatible records for writes. Keep the [pickup evidence table](../../generated/card-guid-pairings.tsv) separate from the identification score.
 
@@ -30,9 +31,28 @@ The [sixteen-candidate sheet](genesis-16.tsv) records the specific injected hypo
 
 On 23 December 2026 the player observed MonaLi$a Gold absent with the full pool, absent with 70 additions ($6,000), absent with the single added record ($3,000), and visible again with the original 101 world records ($1,000). The single addition used GUID 0xd2c8e7da35c2b2cb with the Bronze prop, Bronze coordinates and a borrowed expiration record. This supports suppression at the island site with that test record. The game did not write a Gold ClearData row during three repeated pickups. Native Gold prop, position, expiration and the effect of the GUID alone remain unverified.
 
+## Hotfix verification · 24 December 2026
+
+Tester report from the hotfix booklet. All ten visited sites were clear. Two were not visited. This records the result of the hotfix, not an isolated count-only test or a new GUID. Stop 12 was reported as Maleek Rivers and is listed as Maleek River in the audit.
+
+| Stop | Card | Collectible ID | Report |
+|---|---|---|---|
+| 01 | Quinton Allen (Silver) | 0x2e054e23 | Unchecked |
+| 02 | Leroy Rook (Gold) | 0x7f0a9519 | Gone |
+| 03 | Robbie Stine (Gold) | 0xe08f15a2 | Gone |
+| 04 | Vanessa (Gold) | 0x62afce89 | Gone |
+| 05 | Anthony Herndon (Gold) | 0x0db76332 | Unchecked |
+| 06 | Leroy Rook (Silver) | 0x351ae1d5 | Gone |
+| 07 | Leroy Rook (Bronze) | 0xdc287a59 | Gone |
+| 08 | Laki Maivia (Bronze) | 0x1f241309 | Gone |
+| 09 | Quinton Allen (Gold) | 0x2643e352 | Gone |
+| 10 | Lexi Campbell (Gold) | 0x514c6370 | Gone |
+| 11 | Dominic Brizzolato (Bronze) | 0x7341ab52 | Gone |
+| 12 | Maleek River (Gold) | 0xd477ad69 | Gone |
+
 ## What still needs work
 
-The audit has 467 GUID associations. Of the 13 editions without an assigned GUID, Quinton Bronze has confirmed count-only suppression. The remaining 12 need visibility evidence. See [staged pickups](final-14.md). Container and ammo records remain separate.
+The audit has 467 GUID associations. Of the 13 editions without an assigned GUID, Quinton Bronze has confirmed count-only suppression. The hotfix tester reported ten more absent. Only Quinton Allen (Silver) and Anthony Herndon (Gold) remain unchecked. See [staged pickups](final-14.md). Container and ammo records remain separate.
 
 The scenario export has 13 definitions without an exported point. Missing points do not prove the game has no pickup state. Do not assign missing GUIDs from sequence alone.
 
