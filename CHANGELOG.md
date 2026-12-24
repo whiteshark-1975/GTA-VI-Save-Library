@@ -2,6 +2,8 @@
 
 ## 2026-12-24 - Editor evidence
 
+- Ocean Beach and Big Pine show individual non-vanilla Unlock switches.
+
 - Garage offers individual parking records for safehouses and special locations, with confirmation and separate access information. Bulk unlocks leave these records alone.
 
 - Save health checks range records, earned challenge rewards and pickup evidence for found or sold cards.
