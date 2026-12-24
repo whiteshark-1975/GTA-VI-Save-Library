@@ -420,8 +420,8 @@
     "sha256": "7f2cbc1957923f5f3366f33fc97bd28a9fca8665fbdeaa3a94e567089b8b6a7c"
   },
   "engine/itemcatalog.py": {
-    "bytes": 1048841,
-    "sha256": "dd6a221e75db71af8625622e8f4e7c3cf13e30edaf18316b13fc1c7944fb7b4c"
+    "bytes": 1048938,
+    "sha256": "de747a6c274240d40355c3c9f0e47eb53748f97b180cf00fc5e424093f4b7fc4"
   },
   "engine/itemcode.py": {
     "bytes": 12167,
@@ -5756,8 +5756,8 @@
     "sha256": "9ab9930b6f872a1ee2ca8e0e61bc54fd8c390e92653f92705bc6b8d7734d74d6"
   },
   "sections/characters/README.md": {
-    "bytes": 8918,
-    "sha256": "056d70629ce1db6486cf5f152871d145b5025b1d1c4a187bd2e4b7ad6932c715"
+    "bytes": 10176,
+    "sha256": "8fa655b2a8d43040e1aa0f3c8da8861b1bb6db31bf52df3007b19c00203fbc3e"
   },
   "sections/clothing/alien_reference.py.txt": {
     "bytes": 29926,
@@ -5808,8 +5808,8 @@
     "sha256": "f2aac4df4bc876054c337204b83de7f30de8e66bc3787d24f75ba6e5e7edc498"
   },
   "sections/clothing/README.md": {
-    "bytes": 20761,
-    "sha256": "01fad710eaa632e8522cd3a4e8a4116b1aa41f5fec5ec7d899a4fe002eea189e"
+    "bytes": 20693,
+    "sha256": "c456a40cc7e31c483562e05e5c34b56f75da9547c0bcbf0d76443a4cb798bfa0"
   },
   "sections/clothing/style_rewards.py.txt": {
     "bytes": 3534,
@@ -5917,7 +5917,7 @@
   },
   "sections/format/packaged-engine.tsv": {
     "bytes": 13821,
-    "sha256": "4ff76d79766acd5f262f092439a968ef1672db92896e2a2195732a469956e3a8"
+    "sha256": "7af0eca4412ffd30bb5fc31c0a7dae8be060d917085ba2fed7ad4ff6aba0eafb"
   },
   "sections/format/progress_compare.py.txt": {
     "bytes": 84676,
