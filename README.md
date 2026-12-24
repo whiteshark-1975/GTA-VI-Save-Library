@@ -1,5 +1,7 @@
 # GTA VI save knowledge
 
+[Progression evidence and cross-table lookups](sections/README.md)
+
 [Browse by section](sections/README.md) · [AI topic map](sections/topics.json) · [Lookup rules](AGENTS.md)
 
 [Local engine rules](03-engine-modules.md) · [Packaged modules](sections/format/packaged-engine.tsv) · [Editor field index](sections/stats/field-index.tsv)

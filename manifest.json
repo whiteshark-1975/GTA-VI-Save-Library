@@ -144,8 +144,8 @@
     "sha256": "f93162c17cab69d524969688cbd19db14420694de121f51d0d016a1de6ea64cf"
   },
   "CHANGELOG.md": {
-    "bytes": 9998,
-    "sha256": "5f8a52151e9667f44a8899a832c65aa6209fa9e6add41a193b1e8c4338cc48a6"
+    "bytes": 10292,
+    "sha256": "2efe95b2ca8f41be635dd0beb59a84dedd0a74291018650304d57a8de66371e1"
   },
   "ISLAND-POACHER-SARC0001.md": {
     "bytes": 2570,
@@ -160,8 +160,8 @@
     "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
   },
   "README.md": {
-    "bytes": 2315,
-    "sha256": "19dcf9ac44b1d81ae5411a46cf25abcf483e507017297bd42a08eed236deb1f4"
+    "bytes": 2383,
+    "sha256": "9cd167613444a28df2f068344d7462a73a102f4be4d3e4e005bb4cee1b5a9aab"
   },
   "VARIANT-OWNERSHIP.md": {
     "bytes": 2153,
@@ -1048,8 +1048,8 @@
     "sha256": "0937de5cf1c9c39bbd78bb976908997b8a3468fd774dcc647a337dc7b366615d"
   },
   "generated/hashes-and-pairings.tsv": {
-    "bytes": 259818382,
-    "sha256": "6ea91373d21e986fe67aa8502071db5c8f4af6fdc7b12a9ce8a3618aea1742fd"
+    "bytes": 259828096,
+    "sha256": "eccdf55d34f41a7a3823f38e724befe5c171177d7d9e768501e8bf9039bdd969"
   },
   "generated/hashmap-07bcec962e7d-additions.tsv": {
     "bytes": 1165690,
@@ -3917,11 +3917,11 @@
   },
   "parts.json": {
     "bytes": 452,
-    "sha256": "8630d51bff9d7db6f04d5befd80d7e1000492bf89856434f8b4c593f1f364a1f"
+    "sha256": "468b861fc2bc429a3257b59f190d1478b0f23a70b37f2e55edec4ba16cc505d6"
   },
   "parts/hashes-and-pairings.tsv.000": {
-    "bytes": 41943040,
-    "sha256": "54963ca6f528c47d11e55064068dbfd573321a0cce2c00c5927f958b491ac9f4"
+    "bytes": 41952754,
+    "sha256": "59a0dcacf50dc2b503169d19176999d0269c4a624e8c94f1d6e195f994c8021d"
   },
   "parts/hashes-and-pairings.tsv.001": {
     "bytes": 41943040,
@@ -3960,8 +3960,8 @@
     "sha256": "719ddd16eead66529ec9e89e7fc72cee72fa89b97ff07dfe76e73dc1c00a0fd1"
   },
   "sections/README.md": {
-    "bytes": 1410,
-    "sha256": "54935a2c514835519c32dfda93f8d2baaf005b976faaf724f276da9896857d2f"
+    "bytes": 1628,
+    "sha256": "02b04ee56d700b952b0cad30a312606b94c52d6fd46bbfae30a988aff9254a21"
   },
   "sections/activities/README.md": {
     "bytes": 8338,
@@ -4068,8 +4068,8 @@
     "sha256": "dd692a156682beb58e0b1ddbc02f73e7bbc2ef83ec44ab5e3237708695dd1cab"
   },
   "sections/cards/README.md": {
-    "bytes": 2101,
-    "sha256": "f2e4f4cff7cd4b6d6b48196a22490d4f4aa8bbd4e3b849d6b9451d86bd855045"
+    "bytes": 2243,
+    "sha256": "935af057b59212e417fe23a4a6411a781355d4f645578476c1a3ca05e531adcd"
   },
   "sections/cards/card-family-definitions-without-exported-point.tsv": {
     "bytes": 1079,
@@ -5700,8 +5700,12 @@
     "sha256": "25ddb684d70c4d49badea262e33a494df2dbed91f6ddc1ec83688d46b022af5f"
   },
   "sections/challenges/README.md": {
-    "bytes": 6175,
-    "sha256": "1c46514e9f3650fb1d3d53ccfa076d43306eca0544be64ef42c3d3cc7d420a8a"
+    "bytes": 6326,
+    "sha256": "59e4f9f480696fc566ed0d3c38d1279aba67658b0e13c68cf78610e0c58adb31"
+  },
+  "sections/challenges/challenge-groups.tsv": {
+    "bytes": 17343,
+    "sha256": "ee933df46f59624c60c77b62d2b2d3b30eeea9d60c936b9ee18dd096cf7b2a29"
   },
   "sections/challenges/challenge_counters.py.txt": {
     "bytes": 12163,
@@ -5728,16 +5732,24 @@
     "sha256": "4bf8b2297f512de6acdaf11f48e4adaccf308b1815fceccae8f088d960d8a60c"
   },
   "sections/challenges/index.json": {
-    "bytes": 1276,
-    "sha256": "f7ccae6b4e1e7d89092ae49feb605718d7c31b16c56ab4b14c6791d1705f9a67"
+    "bytes": 1427,
+    "sha256": "972aa52d02b9ad82bb709d3799da5c0773cac286f956315ab07aa9b6c358fa7c"
   },
   "sections/challenges/progress-counts.json": {
     "bytes": 108,
     "sha256": "cc1c3a9978b05f3dd2c1f95fa7d84d9232933ecd6eca74ce2ae0c2786f22bd33"
   },
+  "sections/challenges/progression-analysis.tsv": {
+    "bytes": 6701,
+    "sha256": "ddfdda76912f443c241d9461a9233459007f64c46a2d17e6c477481cdcd5b20e"
+  },
+  "sections/challenges/progression-evidence.md": {
+    "bytes": 5875,
+    "sha256": "6cb3d921cdcebb91eb675e90d6cb1d1262fecec5b159f28c5fb3e65545493d50"
+  },
   "sections/characters/README.md": {
-    "bytes": 6550,
-    "sha256": "d674ae659f8a45d574524c6d128f86e51264c1d5da70e41d6290a29f813b935f"
+    "bytes": 6653,
+    "sha256": "86808adaf6d83d16990e6fbab80591e378d959793f7e4ba7edfd677fd270e9b6"
   },
   "sections/characters/appearance-places.tsv": {
     "bytes": 176110,
@@ -5756,8 +5768,8 @@
     "sha256": "9ab9930b6f872a1ee2ca8e0e61bc54fd8c390e92653f92705bc6b8d7734d74d6"
   },
   "sections/clothing/README.md": {
-    "bytes": 13234,
-    "sha256": "be3a25acb7df8cc278cf8e4967284d919382c95b0eda317bec9208c9be175cc2"
+    "bytes": 13383,
+    "sha256": "2c3051bca44c052fefffc2a5bbbc4ba43fe4d8f3acbf40a8ef737dadf7e6e0e6"
   },
   "sections/clothing/alien_reference.py.txt": {
     "bytes": 29926,
@@ -5836,12 +5848,20 @@
     "sha256": "ee2daceb85708dc794f0e06a90125cf1c4b1b06f4f203ef07d73467cc2733e1d"
   },
   "sections/collectibles/README.md": {
-    "bytes": 6476,
-    "sha256": "984e04f202c1ca27f33541e4ab460cc8f9d1a99af3001e453aea0955796ad056"
+    "bytes": 6625,
+    "sha256": "e9153056a79a20c8413a5348ca96af14094e3d76722750104caf141167439739"
   },
   "sections/collectibles/bottles-fields.tsv": {
     "bytes": 989,
     "sha256": "27075366b645f9b3fa9c08ca15b0c03036297565e1f6e95d96f4fd7a578e5e56"
+  },
+  "sections/collectibles/collection-groups.tsv": {
+    "bytes": 1773,
+    "sha256": "d1999a3c5416529a98ddc44673ef5b5afb8eaf654d20d3e723ff251bd90849d4"
+  },
+  "sections/collectibles/collection-membership.tsv": {
+    "bytes": 119314,
+    "sha256": "9230584344ea1e9906eb1e0928f9f2c5718d73bb1a3b64ee1102b242d675b46b"
   },
   "sections/collectibles/collection_bulk.py.txt": {
     "bytes": 6472,
@@ -5851,9 +5871,13 @@
     "bytes": 2655,
     "sha256": "7dcaf195931025ddbc8f18217ef6403b57a5303baded82ac03e81808c5016989"
   },
+  "sections/collectibles/group-evidence.md": {
+    "bytes": 503,
+    "sha256": "db06d2bd49e3e808b86d5eecad93bff741bd9ca043f4c649f32f720059a83a0a"
+  },
   "sections/collectibles/index.json": {
-    "bytes": 2758,
-    "sha256": "111f558bff7b3a038a77f8a94c39dd174694601d7941c09329e18da5421a84d7"
+    "bytes": 2911,
+    "sha256": "07b536c2fadf9053ba0c12087c3edfad9528195b57217eda1897c8d8617b4145"
   },
   "sections/collectibles/kenton-treasures.json": {
     "bytes": 2087,
@@ -6144,8 +6168,8 @@
     "sha256": "17e3d2033bfb7e7d4e9aa3413e1c21efbfa9aa31988d5b27281179ec94128c20"
   },
   "sections/hashes/README.md": {
-    "bytes": 3920,
-    "sha256": "5b41ce6be24251791db0a5b1ef3ff3d6dd77d7cfceed341f5a4772f748db0319"
+    "bytes": 4085,
+    "sha256": "6a24a8d37d2f979b691545cc4072268d35a715384140a598e9344c71303c2e9b"
   },
   "sections/hashes/STANDOUT-PAIRINGS.tsv": {
     "bytes": 29474,
@@ -6156,8 +6180,8 @@
     "sha256": "e60d0b34c2e1a5f517069ee0f8c8871c07d31dc16f36d949e9773c6e4fd7670b"
   },
   "sections/hashes/english-row965.md": {
-    "bytes": 3007,
-    "sha256": "d9c68f6d6ca467477ce3f07a7765d88704da087df80228dfdb5d9959b3077e1d"
+    "bytes": 3455,
+    "sha256": "933b5578fb9d41943817128eed798ad1ee63ac2c40b77a44c728ee21babc9936"
   },
   "sections/hashes/index.json": {
     "bytes": 2044,
@@ -6176,8 +6200,16 @@
     "sha256": "73fe0114633a1176d68f0a2a104227baf7a884b16285dd434558dc53611fec1d"
   },
   "sections/inventory/README.md": {
-    "bytes": 8986,
-    "sha256": "85fa6e128404522bfbfbf6c15a6321ffd9f492af598f972506c2326826e46402"
+    "bytes": 9087,
+    "sha256": "b4b0e429b29d600cc00c268a251db55c8f7514a115446482477b35ab948d6ef4"
+  },
+  "sections/inventory/catalogue-membership.md": {
+    "bytes": 1185,
+    "sha256": "839ecb4700912d803b98bbc8fea78fd102b342b68b78546b042cdffbb6f51b82"
+  },
+  "sections/inventory/catalogue-overlap.tsv": {
+    "bytes": 1008,
+    "sha256": "f122977cb08a89bf4a0f36285068ea8067cccfde3956121d97ec500b57810b2d"
   },
   "sections/inventory/equipment-fields.tsv": {
     "bytes": 3609,
@@ -6192,8 +6224,8 @@
     "sha256": "3afa8dec20bd87dcf9f5302669ef93211da13e30890d51fca945b41d09267986"
   },
   "sections/inventory/index.json": {
-    "bytes": 2897,
-    "sha256": "1d64d822ff04659a190567565d121c7641975bdf87bc9368247c7e5f6541204c"
+    "bytes": 2995,
+    "sha256": "1d96989db4674d3539ec7147ccf15c2af9f081529c669883152219f9c18b8889"
   },
   "sections/map/README.md": {
     "bytes": 2252,
@@ -6452,8 +6484,8 @@
     "sha256": "de2643eba61c866bd683d5c4d54808f20220f7cb372c9e85b7d2d4ceed1e5636"
   },
   "sections/story/README.md": {
-    "bytes": 8205,
-    "sha256": "cdf6f3ea8b384d8c3724a44a0086037f9bed219f869057b564bc115b60cc60e2"
+    "bytes": 8326,
+    "sha256": "19977638792013a73bc9e4d00c5383e451dc8beb09f4f63c488a9ab4cc62e4e5"
   },
   "sections/story/capture-guide.md": {
     "bytes": 3668,
@@ -6464,12 +6496,20 @@
     "sha256": "cefa6c92366d1e74c36b0f5dfd8932e40920fa83de253347e64416e0b9637fa1"
   },
   "sections/story/index.json": {
-    "bytes": 2057,
-    "sha256": "ff89c0ea8ed414d00d240ba84199eecaeae8377916ad06ce348e6960d99084e0"
+    "bytes": 2176,
+    "sha256": "40096fc7ce3a1b8bbd15dfda65a70bd442d757180d970b335742591d6ba9eaa4"
   },
   "sections/story/mission-captures.tsv": {
     "bytes": 2216,
     "sha256": "bd1bf5165e53ed141c239878c11f3beb294ccd1dd9b79c23a5c779f3ecc59077"
+  },
+  "sections/story/mission-evidence.md": {
+    "bytes": 2643,
+    "sha256": "cd9592211ff667bbb6ec303cfc2afb1207ad76a9183b3f492a81a621853f53ec"
+  },
+  "sections/story/mission-keys.tsv": {
+    "bytes": 16306,
+    "sha256": "40ea0ac79a44e315bbacb072d49f1f0f96976033835bb6aa349fe0298bfddda1"
   },
   "sections/story/mission-layout-leads.tsv": {
     "bytes": 2603,
@@ -6478,6 +6518,10 @@
   "sections/story/mission_totals.py.txt": {
     "bytes": 4039,
     "sha256": "fe651b0459137733d02378d3fd2e2f6642503d8d1fe45d88883e61d734d9ffb4"
+  },
+  "sections/story/story-links.tsv": {
+    "bytes": 10620,
+    "sha256": "e8ae0912b7c34220772f8dc987221fe7c3169a9490d3bc7e0cf96259a4c088ab"
   },
   "sections/story/story-order.json": {
     "bytes": 1219,

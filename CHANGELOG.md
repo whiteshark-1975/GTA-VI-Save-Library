@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Progression evidence
+
+Cross-checked all 145 mission indices, the 106 completion records in v1.0.3, the order of the 80 menu challenges, 62 cheat grants and 480 card inventory pairs. Added group membership and catalogue coverage. Existing save writes and samples are unchanged.
+
 ## 2026-12-24 - Card verification
 
 - Ten of ten visited hotfix sites were clear. Two sites remain unchecked. The project score is 478/480.
