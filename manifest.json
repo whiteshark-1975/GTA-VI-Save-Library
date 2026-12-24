@@ -6040,8 +6040,8 @@
     "sha256": "92b3b746e7cf09b7d5209ecf0ea7293a004395562abdf9336d3962512624a937"
   },
   "sections/garage/README.md": {
-    "bytes": 20053,
-    "sha256": "370abbb6de629f3c547407c774810cbeee12d884d0ac30ff880707f0ea5b95fb"
+    "bytes": 20775,
+    "sha256": "a106ff7f4d7892c07ba559d194eaea0fbb5b101c80c86b205f636248f371a740"
   },
   "sections/garage/studio_garagedata.py.txt": {
     "bytes": 173155,
