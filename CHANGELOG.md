@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Shooting ranges
+
+Correct all 12 pool labels and link each of 42 tiers to an exact 64-bit content ID. The old map joined two lists by position. The new mapping checks every member by identity.
+
 ## 2026-12-24 - Hashmap
 
 Skiller's 24 December hashmap contains 619,014 IDs. It adds 168 new IDs, covers five existing wardrobe IDs and adds 49 task display names. Ten additional local catalogue references bring the combined lookup to 622,175 IDs. All 548 alternate names are preserved.
