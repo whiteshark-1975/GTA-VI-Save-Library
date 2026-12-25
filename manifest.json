@@ -6224,8 +6224,8 @@
     "sha256": "5544f1de68b498607546c0db5138e90e624eee32aca4dd87b67ad95a185dc58d"
   },
   "sections/map/README.md": {
-    "bytes": 3380,
-    "sha256": "d678aa7033c5a75ba935710b49ee9105dfda217bfbb8a4b20dacd18fdc2c6756"
+    "bytes": 4375,
+    "sha256": "9fbdf8bd148acb8280d1b0123b2d9c541bf7bd93692df0d5af88826d9426d1a5"
   },
   "sections/map/region-visits-fields.tsv": {
     "bytes": 8240,
