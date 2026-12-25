@@ -16,7 +16,7 @@ All 619 observed pairs of specification and runtime slot map to one inventory sl
 
 ## Typed weapon specifications and part sets
 
-The retained OpenSix weaponinfo files contain 112 primary definitions and 168 specifications. The 96 recognized editor specifications are a subset. The primary type is 454c2e3b and the specification type is bc92474a. Field 43ab621f lists component references. Preset field 8be4f909 lists individual items. The direct specification field replaces proximity as evidence for matching references. Of 1,081 links, 268 agree with previous adjacent pairs and 813 extend the table. Six previously unresolved references remain unresolved.
+The retained OpenSix weaponinfo files contain 112 primary definitions and 168 specifications. The 96 recognized editor specifications are a subset. The primary type is 454c2e3b and the specification type is bc92474a. Field 43ab621f lists component references. Preset field 8be4f909 lists individual items. The direct specification field replaces proximity as evidence for matching references. Of 1,081 links, 268 agree with previous adjacent pairs and 813 extend the table. Five reference definitions remain missing. One further reference names a nested loadout.
 
 Across 2,055 references, 1,584 match the default kit, engine slot and item compatibility. The pre-import editor had 1,088 of those. The additional 496 include 495 attachments and one finish across 44 guns. Exclude 252 absent engine entries, 192 other item types, 23 slot or ownership disagreements and four default kit differences. A declared part is not necessarily owned or currently selectable.
 
