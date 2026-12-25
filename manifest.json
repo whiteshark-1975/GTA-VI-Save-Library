@@ -6216,8 +6216,8 @@
     "sha256": "1d96989db4674d3539ec7147ccf15c2af9f081529c669883152219f9c18b8889"
   },
   "sections/inventory/README.md": {
-    "bytes": 21732,
-    "sha256": "7394117bf1746b383be8255b1241fd68ebe8020acc34df838c2912e5e76d1dd6"
+    "bytes": 23040,
+    "sha256": "5a7429ea447e89bbfd8e079c7eff6370ad065d04d1ce544e65c84bcaba7edd62"
   },
   "sections/map/index.json": {
     "bytes": 1347,
