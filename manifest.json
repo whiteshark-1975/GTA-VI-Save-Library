@@ -6040,8 +6040,8 @@
     "sha256": "92b3b746e7cf09b7d5209ecf0ea7293a004395562abdf9336d3962512624a937"
   },
   "sections/garage/README.md": {
-    "bytes": 25551,
-    "sha256": "d16fb7d6d6fa91bef49eaba7f1b3111e8035f6524ac16d30b432815a2b00893e"
+    "bytes": 26005,
+    "sha256": "e2040ff0a4d19302a5c66d6af25881854cbda7ff94f413ea1758581455f97a03"
   },
   "sections/garage/studio_garagedata.py.txt": {
     "bytes": 173155,
@@ -6512,8 +6512,8 @@
     "sha256": "fe651b0459137733d02378d3fd2e2f6642503d8d1fe45d88883e61d734d9ffb4"
   },
   "sections/story/README.md": {
-    "bytes": 13016,
-    "sha256": "6efade4d7fbded77ce55a3be4ac521d1a8b8d6f30435f75427fbc0581c44094e"
+    "bytes": 14485,
+    "sha256": "b1dbaaa4ff071c1a7d91563d33b5c3f797b643728d0b300fd24361901d3098ae"
   },
   "sections/story/story-links.tsv": {
     "bytes": 10620,
