@@ -1,5 +1,15 @@
 # Garage, parts and paint
 
+## Direct vehicle construction and compatibility evidence
+
+The 1,941 0DRP payloads contain 367 unique specs and 3,879 explicit presets after matching both copies of every definition. All 184 prior standout constructions reproduce the same ordered parts after status and tracker exclusions. The engine stock child builder matches the wear and trunk tuples of all 184, including the 56 empty tuples.
+
+Of 3,879 presets, 256 already have standout identities, 104 have different item identities and five need special handling. Of the 3,514 additional constructions, 1,598 have an identical prior child layout on the same model. The remaining 1,916 use stock child layouts. These include 66 requiring aircraft_tracker or military_tracker removal under the existing tracker policy. Passing structural checks does not prove a vehicle survives a console reload.
+
+Model-set links now have 802 exact preset matches, 11 missing and three conflicts. Coquette2 links 19d4d1ae and abf1aaf5 target Coquette4 specs. V-STR link ae6205f0 targets Phoenix. All 25 recipe model references resolve. Two observed Comet presets use the same source spec but their saved child inventories differ. Never transplant those child lists to pristine source builds.
+
+The mod index reconciles 61,439 IDs. 13,826 mod-item pairs have independent matching catalogue evidence. 104 additional direct spec options in existing slots across 71 models have a matching item. They include 98 liveries, three rim sizes, two towing options and one aerial. 36 have source conditions. Preserve these conditions and do not assume game availability. For the other sources, the 59 PMAP resources index descriptor layouts and the ZASD records include 279 exact vehicle model IDs. Neither directly grants additional player inventory.
+
 ## Vehicle handling and model-set evidence
 
 The four model-set families contain 3,505 sets and 7,039 model rows. Among 816 unambiguous preset-to-model links, 198 match prior standout labels and 618 establish only the associated model. A further 25 unique recipe links identify one model each.
