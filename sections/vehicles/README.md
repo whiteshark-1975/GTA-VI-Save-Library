@@ -2,7 +2,7 @@
 
 ## Vehicle performance maps from OpenSix
 
-The XML root CVehiclePerformanceMaps supplies 285 stock model records with ten parameters per model. The two retained files are VehiclePerformanceData_nonWater.meta and VehiclePerformanceData_water.meta. All 251 non-water IDs match the stock rating table. The 34 water IDs add performance data where that table has none. 275 IDs match the picker. Keep catalogue-only models separate.
+The XML root CVehiclePerformanceMaps supplies 285 stock model records with ten parameters per model. The two retained files are VehiclePerformanceData_nonWater.meta and VehiclePerformanceData_water.meta. All 251 non-water IDs match the stock rating table. The 34 water IDs add performance data where that table has none. 275 IDs match the model ordering list. The garage control offers 144 exact matches for selection, with all 34 water records available for comparison only. Keep catalogue-only models separate.
 
 Join by the exact model ID. Never derive performance from the model name, handling bars, tuning or standout label. Source units are undocumented. Zero is a recorded value and can occur for inapplicable parameters. These are comparison values, independent of stored modifications. No ownership or availability follows from the XML.
 
