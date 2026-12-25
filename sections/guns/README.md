@@ -1,5 +1,9 @@
 # Weapons, variants and ammo
 
+## Nested mission loadout reference
+
+LO_BIL_CONFR_GIORGIO_BASE uses LO_MISSION_DEFAULT_PISTOL_NO_EQUIP (34c4b39f) inside WeaponPreset with zero ammo. The named loadout lists WEAPONPRESET_PISTOL_POLYMER_STANDARD (25df60b3), a typed Klose K17 preset. Runtime expansion of the nested name is unverified. Keep it separate from loadouts that reference an actual preset directly. The five other unresolved IDs and names appear only in loadouts.meta among retained metadata. No corresponding definition is available.
+
 ## Weapon locations and component evidence
 
 30 item nodes reference 28 actual gun specifications across 24 named shop labels. These associations appear with scene position records. They do not prove that the weapon is for sale, fitted or unlocked. The other 85 weapon references are state identifiers.
