@@ -1,5 +1,11 @@
 # Garage, parts and paint
 
+## Base-spec option and dependency checks
+
+The consolidated spec table contains 478,315 relationships. There are 51,787 additional verified slot relationships from directly linked modsets on 266 base models, covering 368 distinct mods. These require the same mod in every applicable variant, one unconditional enabled path, an exact slot with existing editor support and a catalogue-confirmed engine item. Preserve separate spec-level conditions. The 48,899 stitching relationships describe 237 colours reused on multiple models.
+
+The direct spec list contains 104 model links for 103 distinct mods. Three IDs occur in both lists on different models. Across both sources there are 468 distinct mods on 267 models. This is catalogue coverage. Installed configuration and editor support still determine which choices appear for an individual car.
+
 ## Direct vehicle construction and compatibility evidence
 
 The 1,941 0DRP payloads contain 367 unique specs and 3,879 explicit presets after matching both copies of every definition. All 184 prior standout constructions reproduce the same ordered parts after status and tracker exclusions. The engine stock child builder matches the wear and trunk tuples of all 184, including the 56 empty tuples.
