@@ -164,8 +164,8 @@
     "sha256": "23a0124714c2bee6a2ac56b2989b36a813250e7233ffcf36d64d8ee5d5e3b248"
   },
   "engine/barber.py": {
-    "bytes": 51251,
-    "sha256": "d5c38a6401c5ced37da7445e2cb1f0b0854565b8e2397f5645b35933bca681c1"
+    "bytes": 52938,
+    "sha256": "39b496b63355929c03b5b6916841a135b69d9da0dfe3d58e2e34dffd33be7673"
   },
   "engine/barberdata.py": {
     "bytes": 36913,
@@ -5756,8 +5756,8 @@
     "sha256": "9ab9930b6f872a1ee2ca8e0e61bc54fd8c390e92653f92705bc6b8d7734d74d6"
   },
   "sections/characters/README.md": {
-    "bytes": 11210,
-    "sha256": "05a18fe806690c576ec1652423400f97c4f2b4bd3c027e382be347ffbe3474e0"
+    "bytes": 12293,
+    "sha256": "e0280c0cfbc4a840a27d06216507405c3a200864895b490bf2364a50d70b785c"
   },
   "sections/clothing/alien_reference.py.txt": {
     "bytes": 29926,
@@ -5917,7 +5917,7 @@
   },
   "sections/format/packaged-engine.tsv": {
     "bytes": 13821,
-    "sha256": "dd8ce33f635fd7db186a0e1e28c4c330dcc9ae1709f00555c821df0471b6599a"
+    "sha256": "28bcb24816a289e5c765a51ce471867c1d4bf7f5db8ce37fc5436a624ce35ebe"
   },
   "sections/format/progress_compare.py.txt": {
     "bytes": 84676,
