@@ -5876,8 +5876,8 @@
     "sha256": "a065bc2190e4d502911800b03dc9f5bd8e6c4e0242b6e9ab19b29e0a84f1535e"
   },
   "sections/collectibles/README.md": {
-    "bytes": 6625,
-    "sha256": "e9153056a79a20c8413a5348ca96af14094e3d76722750104caf141167439739"
+    "bytes": 7740,
+    "sha256": "37f4a3686568d0a4af266e90ab76105f248048f1c9250bb7ce60ef9aad90d07a"
   },
   "sections/contacts/contact_progress.py.txt": {
     "bytes": 4441,
@@ -6040,8 +6040,8 @@
     "sha256": "92b3b746e7cf09b7d5209ecf0ea7293a004395562abdf9336d3962512624a937"
   },
   "sections/garage/README.md": {
-    "bytes": 22273,
-    "sha256": "bf04d3da8c62b0caebba663e846f8ea87a995a0208b9672d6321015a95f932be"
+    "bytes": 22304,
+    "sha256": "5f222350d8197cb0d7e29b0fe9aa1b9200d94d29a61d1da9c8523171a2898f97"
   },
   "sections/garage/studio_garagedata.py.txt": {
     "bytes": 173155,
